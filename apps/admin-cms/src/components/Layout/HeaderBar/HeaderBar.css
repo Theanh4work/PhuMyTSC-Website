@@ -1,0 +1,1300 @@
+/* ================================================================
+   HEADER BAR STYLES
+   Styles for the top header bar
+   Pallet: #197dd3, #77d4fb, #bdbcc4, #4b4344
+================================================================ */
+
+.header-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  padding: 0;
+  height: var(--header-total-height);
+  min-height: var(--header-total-height);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: relative;
+  top: auto;
+  left: auto;
+  right: auto;
+  z-index: 1000;
+}
+
+.header-top {
+  height: var(--header-top-height);
+  min-height: var(--header-top-height);
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  -webkit-app-region: no-drag;
+}
+
+.header-top button,
+.header-top a,
+.header-top .ant-dropdown-trigger,
+.header-top .ant-space,
+.header-top .header-center,
+.header-top .header-navigation-menu,
+.header-top .header-profile-actions,
+.header-top .header-right,
+.header-tabs,
+.header-tabs * {
+  -webkit-app-region: no-drag !important;
+  pointer-events: auto;
+}
+
+.header-tabs {
+  height: var(--header-tabs-height);
+  min-height: var(--header-tabs-height);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding-left: 24px;
+  min-width: 0;
+  grid-column: 1;
+  -webkit-app-region: drag;
+}
+
+.header-left .header-logo-section img {
+  width: 65px !important;
+  height: 65px !important;
+}
+
+.header-left .header-logo-section,
+.header-left button,
+.header-left .ant-btn,
+.header-left .ant-dropdown-trigger {
+  -webkit-app-region: no-drag !important;
+  pointer-events: auto;
+}
+
+.header-left .header-logo-section .ant-typography {
+  font-size: 18px !important;
+}
+
+.header-left .drag-region .ant-typography {
+  font-size: 16px !important;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+  display: flex;
+  align-items: center;
+  height: var(--header-top-height);
+  flex: 1;
+}
+
+.drag-region.no-drag {
+  -webkit-app-region: no-drag !important;
+}
+
+.drag-region * {
+  -webkit-app-region: no-drag;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  -webkit-app-region: no-drag;
+  margin: 0;
+  grid-column: 2;
+  width: auto;
+  min-width: 0;
+  justify-self: stretch;
+}
+
+.header-center > .ant-space {
+  width: auto;
+  max-width: 100%;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.header-profile-actions {
+  position: static;
+  transform: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+  flex: 0 0 auto;
+}
+
+/* Reserve space for Electron window controls when they are present. */
+.header-top:has(.window-controls) .header-profile-actions {
+  right: 118px;
+}
+
+.header-profile-actions .ant-avatar {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+}
+
+.header-profile-actions .user-info {
+  gap: 12px !important;
+}
+
+.header-profile-actions .ant-typography {
+  font-size: 14px !important;
+  line-height: 1.2;
+}
+
+.header-profile-actions .ant-typography-secondary {
+  font-size: 12px !important;
+}
+
+.header-profile-actions .notification-btn {
+  width: 32px;
+  height: 32px;
+  padding: 4px 8px;
+}
+
+.header-navigation-menu {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  position: static;
+  left: auto;
+  top: auto;
+  transform: none;
+  max-width: none;
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.header-menu-btn {
+  color: #000000 !important;
+  border-radius: 8px !important;
+  font-weight: 600;
+  white-space: nowrap;
+  font-size: 14px !important;
+}
+
+.header-menu-btn:hover {
+  background: rgba(25, 125, 211, 0.08) !important;
+  color: #000000 !important;
+}
+
+.header-menu-btn-active {
+  background: rgba(25, 125, 211, 0.12) !important;
+  box-shadow: inset 0 -2px 0 var(--primary-color, #197dd3);
+  color: #000000 !important;
+}
+
+.header-menu-btn-active:hover,
+.header-menu-btn-active:focus {
+  background: rgba(25, 125, 211, 0.16) !important;
+  color: #000000 !important;
+}
+
+.header-menu-dropdown .ant-dropdown-menu-item-selected,
+.header-menu-dropdown .ant-dropdown-menu-item-selected:hover {
+  color: #000000 !important;
+  background-color: rgba(25, 125, 211, 0.12) !important;
+}
+
+.header-menu-dropdown .ant-dropdown-menu-item-selected .ant-dropdown-menu-title-content,
+.header-menu-dropdown .ant-dropdown-menu-item-selected .anticon,
+.header-menu-dropdown .ant-dropdown-menu-item-selected svg {
+  color: #000000 !important;
+}
+
+.header-menu-btn:focus-visible {
+  outline: 2px solid rgba(25, 125, 211, 0.35);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1280px) {
+  .header-top {
+    grid-template-columns: minmax(220px, 1fr) auto minmax(150px, auto);
+  }
+
+  .header-navigation-menu {
+    max-width: calc(100% - 420px);
+  }
+
+  .header-menu-btn {
+    padding-inline: 6px !important;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(180px, 1fr) auto;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .header-left {
+    padding-left: 12px;
+  }
+
+  .header-navigation-menu {
+    max-width: calc(100vw - var(--sidebar-width) - 220px);
+    overflow-x: auto;
+  }
+}
+
+.notification-btn-alert {
+  color: #ff4d4f !important;
+  animation: header-notification-pulse 1.4s ease-in-out infinite;
+}
+
+.notification-list-item {
+  position: relative;
+  cursor: pointer;
+  padding: 12px 8px !important;
+  border-radius: 8px;
+}
+
+.notification-list-item-unread {
+  background: #f7fbff;
+}
+
+.notification-unread-dot {
+  position: static;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff4d4f;
+  box-shadow: 0 0 0 3px rgba(255, 77, 79, 0.14);
+  z-index: 1;
+}
+
+.notification-dropdown-card {
+  width: 390px;
+  padding: 0;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+}
+
+.notification-dropdown-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.notification-dropdown-list {
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.notification-day-label {
+  padding: 10px 8px 4px;
+  color: #8c8c8c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.notification-day-divider {
+  margin: 12px 0 0 !important;
+  color: #8c8c8c !important;
+  font-size: 12px !important;
+}
+
+.notification-list-item small {
+  color: #8c8c8c;
+}
+
+.notification-list-item:hover {
+  background: #f0f8ff;
+}
+
+.notification-loading {
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes header-notification-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.18); opacity: 0.6; }
+}
+
+.ant-table-tbody > tr.notification-highlight-row > td,
+.ant-table-tbody > tr.notification-highlight-row:hover > td,
+.ant-table-row.notification-highlight-row > td,
+.ant-table-row.notification-highlight-row:hover > td {
+  background: #fff1b8 !important;
+  animation: notification-row-highlight 2.2s ease-in-out 2;
+}
+
+tr.notification-highlight-row > td {
+  background: #fff1b8 !important;
+  box-shadow: inset 0 0 0 9999px rgba(255, 241, 184, 0.72);
+}
+
+@keyframes notification-row-highlight {
+  0%, 100% { background: #fff1b8 !important; }
+  50% { background: #ffe58f !important; }
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  -webkit-app-region: no-drag;
+  grid-column: 3;
+  justify-self: end;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: var(--header-top-height);
+  z-index: 20;
+  pointer-events: auto;
+}
+
+/* Keep the frameless Electron window usable: only the title area drags. */
+.header-top,
+.header-center,
+.header-right,
+.header-profile-actions,
+.window-controls {
+  -webkit-app-region: no-drag;
+}
+
+.header-left,
+.header-left .drag-region {
+  -webkit-app-region: drag;
+}
+
+.header-left .drag-region,
+.header-left .drag-region * {
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+/* The header's available width is smaller than the viewport because of the
+   sidebar. Use the real container width for compact desktop layouts. */
+.header-bar {
+  container-type: inline-size;
+  container-name: headerbar;
+}
+
+@container headerbar (max-width: 1200px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .header-menu-btn {
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    justify-content: center;
+    gap: 0 !important;
+    font-size: 0 !important;
+  }
+
+  .header-menu-btn .anticon,
+  .header-menu-btn .ant-btn-icon,
+  .header-menu-btn > svg {
+    margin: 0 !important;
+    font-size: 16px !important;
+    width: 16px;
+    height: 16px;
+  }
+
+  .header-profile-actions {
+    gap: 4px;
+  }
+
+  .header-profile-actions .user-details {
+    max-width: 120px;
+  }
+}
+
+@container headerbar (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .header-profile-actions .user-details {
+    display: none;
+  }
+
+  .header-left {
+    padding-left: 12px;
+  }
+}
+
+/* Simple, deterministic Electron header layout:
+   title | centered menu | notification/user | window controls. */
+.header-top {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) auto auto auto;
+  align-items: center;
+  overflow: visible;
+}
+
+.header-left {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  width: auto;
+  overflow: hidden;
+}
+
+.header-center,
+.header-center > .ant-space {
+  display: contents;
+}
+
+.header-navigation-menu {
+  grid-column: 2;
+  grid-row: 1;
+  position: static;
+  transform: none;
+  max-width: none;
+  min-width: 0;
+  overflow: visible;
+  justify-self: center;
+  flex: none;
+}
+
+.header-profile-actions {
+  grid-column: 3;
+  grid-row: 1;
+  position: static;
+  transform: none;
+  right: auto;
+  top: auto;
+  max-width: none;
+  padding: 0 10px;
+  background: #ffffff;
+  box-shadow: none;
+  white-space: nowrap;
+  justify-self: end;
+  z-index: 4;
+}
+
+.header-right {
+  grid-column: 4;
+  grid-row: 1;
+  position: static;
+  height: var(--header-top-height);
+  justify-self: end;
+  background: #ffffff;
+  z-index: 5;
+}
+
+.window-controls {
+  margin-left: 8px;
+  margin-right: 12px;
+}
+
+/* In a frameless Electron window, the complete left title area is draggable;
+   all actual actions remain explicitly non-draggable. */
+.header-left,
+.header-left *,
+.header-left .drag-region,
+.header-left .drag-region * {
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+.header-top button,
+.header-top .ant-dropdown-trigger,
+.header-profile-actions,
+.header-profile-actions *,
+.header-right,
+.header-right * {
+  -webkit-app-region: no-drag !important;
+}
+
+@container headerbar (max-width: 1200px) {
+  .header-top {
+    grid-template-columns: minmax(220px, 1fr) auto auto auto;
+  }
+
+  .header-menu-btn {
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    justify-content: center;
+    gap: 0 !important;
+    font-size: 0 !important;
+  }
+
+  .header-menu-btn .anticon,
+  .header-menu-btn .ant-btn-icon,
+  .header-menu-btn > svg {
+    width: 16px;
+    height: 16px;
+    margin: 0 !important;
+    font-size: 16px !important;
+  }
+
+  .header-profile-actions {
+    padding: 0 6px;
+  }
+
+  .header-profile-actions .user-details {
+    max-width: 130px;
+  }
+}
+
+@container headerbar (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(160px, 1fr) auto auto auto;
+  }
+
+  .header-profile-actions .user-details {
+    display: none;
+  }
+}
+
+/* Header structure: left title | centered navigation | right user tools and
+   Electron controls. These rules intentionally override the legacy placement
+   rules above so the three regions participate in normal layout. */
+.header-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  overflow: visible;
+  position: relative;
+}
+
+.header-left {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  justify-self: start;
+  width: 100%;
+  overflow: hidden;
+}
+
+.header-left .drag-region {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.header-left .drag-region .ant-typography {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.header-center {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  min-width: 0;
+  width: auto;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+.header-navigation-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  position: static;
+  transform: none;
+  min-width: 0;
+  max-width: none;
+  overflow: visible;
+  flex: 0 1 auto;
+}
+
+.header-right {
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  position: static;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.header-user-tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding-right: 18px;
+  flex: 0 1 auto;
+}
+
+.header-user-tools .ant-avatar {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+}
+
+.header-user-tools .user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  min-width: 0;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.header-user-tools .user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  line-height: 1;
+  min-width: 0;
+}
+
+.header-user-tools .user-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.header-user-tools .user-details .ant-typography:first-child {
+  color: #262626 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 18px !important;
+}
+
+.header-user-tools .user-details .ant-typography-secondary {
+  color: #7f8996 !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  line-height: 15px !important;
+}
+
+.header-user-tools .user-details .ant-typography {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+.header-user-tools .notification-btn {
+  width: 32px;
+  height: 32px;
+  padding: 4px 8px;
+}
+
+.header-profile-actions {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: none;
+  padding: 0;
+  transform: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.header-profile-actions .user-details {
+  min-width: 0;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.window-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  margin: 0 12px 0 0;
+  padding-left: 18px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.header-top button,
+.header-top a,
+.header-top .ant-dropdown-trigger,
+.header-top .header-right,
+.header-top .header-user-tools,
+.header-top .window-controls {
+  -webkit-app-region: no-drag !important;
+  pointer-events: auto;
+}
+
+.header-left,
+.header-left * {
+  -webkit-app-region: drag;
+  user-select: none;
+}
+
+@container headerbar (max-width: 1200px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .header-menu-btn {
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    justify-content: center;
+    gap: 0 !important;
+    font-size: 0 !important;
+  }
+
+  .header-menu-btn .anticon,
+  .header-menu-btn .ant-btn-icon,
+  .header-menu-btn > svg {
+    width: 16px;
+    height: 16px;
+    margin: 0 !important;
+    font-size: 16px !important;
+  }
+
+  .header-user-tools {
+    gap: 8px;
+    padding-right: 10px;
+  }
+
+  .window-controls {
+    gap: 4px;
+    padding-left: 10px;
+  }
+}
+
+@container headerbar (max-width: 900px) {
+  .header-user-tools .user-details {
+    display: none;
+  }
+}
+
+.window-controls {
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+  margin-left: 20px;
+  padding-left: 16px;
+  border-left: 1px solid #e8e8e8;
+  position: relative;
+  z-index: 6;
+}
+
+.window-control-btn {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 8px !important;
+  margin: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  font-size: 14px !important;
+}
+
+.window-control-btn svg {
+  stroke-width: 2.2px !important;
+  transition: transform 0.2s ease;
+}
+
+.minimize-btn,
+.maximize-btn {
+  background-color: rgba(25, 125, 211, 0.05) !important;
+  border: 1px solid rgba(25, 125, 211, 0.15) !important;
+  color: #197dd3 !important;
+}
+
+.close-btn {
+  background-color: rgba(239, 68, 68, 0.05) !important;
+  border: 1px solid rgba(239, 68, 68, 0.15) !important;
+  color: #ef4444 !important;
+}
+
+.window-control-btn:hover {
+  transform: translateY(-1px) scale(1.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.minimize-btn:hover,
+.maximize-btn:hover {
+  background-color: rgba(25, 125, 211, 0.15) !important;
+  border-color: rgba(25, 125, 211, 0.3) !important;
+  color: #197dd3 !important;
+}
+
+.close-btn:hover {
+  background-color: #ff4d4f !important;
+  border-color: #ff4d4f !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 10px rgba(255, 77, 79, 0.3) !important;
+}
+
+.close-btn:hover svg {
+  color: #ffffff !important;
+}
+
+/* Compact desktop windows: keep title, navigation and profile in separate areas. */
+@media (max-width: 1500px) {
+  .header-top {
+    grid-template-columns: minmax(210px, 34%) minmax(0, 1fr);
+  }
+
+  .header-left {
+    grid-column: 1;
+    overflow: hidden;
+  }
+
+  .header-center {
+    grid-column: 2;
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header-center > .ant-space {
+    justify-content: flex-start;
+    min-width: 0;
+  }
+
+  .header-navigation-menu {
+    left: 0;
+    max-width: calc(100% - 245px);
+    overflow: hidden;
+    flex-wrap: nowrap;
+  }
+
+  .header-menu-btn {
+    flex: 0 0 auto;
+    padding-inline: 7px !important;
+    font-size: 13px !important;
+  }
+
+  .header-profile-actions {
+    right: 6px;
+    max-width: 235px;
+    padding-left: 8px;
+    background: #ffffff;
+    box-shadow: -8px 0 10px rgba(255, 255, 255, 0.95);
+    white-space: nowrap;
+  }
+
+  .header-profile-actions .user-details {
+    max-width: 135px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .header-profile-actions .user-details .ant-typography {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .header-right {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: var(--header-top-height);
+    background: #ffffff;
+  }
+}
+
+@media (max-width: 1100px) {
+  .header-top {
+    grid-template-columns: minmax(180px, 29%) minmax(0, 1fr);
+  }
+
+  .header-left {
+    padding-left: 12px;
+  }
+
+  .header-left .drag-region .ant-typography {
+    font-size: 13px !important;
+  }
+
+  .header-navigation-menu {
+    max-width: calc(100% - 220px);
+  }
+
+  .header-profile-actions {
+    max-width: 215px;
+  }
+
+  .header-profile-actions .user-details {
+    max-width: 105px;
+  }
+}
+
+@media (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(150px, 25%) minmax(0, 1fr);
+  }
+
+  .header-left .header-logo-section {
+    gap: 4px !important;
+  }
+
+  .header-left .header-logo-section img {
+    width: 52px !important;
+    height: 52px !important;
+  }
+
+  .header-left .header-logo-section .ant-typography {
+    font-size: 14px !important;
+  }
+
+  .header-navigation-menu {
+    max-width: calc(100% - 190px);
+  }
+
+  .header-profile-actions .user-details {
+    display: none;
+  }
+
+  .header-profile-actions {
+    max-width: 95px;
+    gap: 4px;
+  }
+
+  .header-right {
+    display: flex;
+  }
+}
+
+/* When the window is narrow, keep every header menu available as an icon. */
+@media (max-width: 1200px) {
+  .header-navigation-menu {
+    gap: 4px;
+  }
+
+  .header-menu-btn {
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    justify-content: center;
+    gap: 0 !important;
+    font-size: 0 !important;
+  }
+
+  .header-menu-btn .anticon,
+  .header-menu-btn .ant-btn-icon,
+  .header-menu-btn > svg {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    font-size: 16px !important;
+    width: 16px;
+    height: 16px;
+  }
+
+  .header-menu-btn .ant-btn-icon svg,
+  .header-menu-btn .anticon svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.window-control-btn:active {
+  transform: translateY(0) scale(0.95);
+}
+
+.minimize-btn:hover svg,
+.maximize-btn:hover svg {
+  color: #197dd3 !important;
+}
+
+.header-search {
+  width: 300px;
+}
+
+.header-search .ant-input {
+  border-radius: 20px;
+  border-color: #e8e8e8;
+}
+
+.header-search .ant-input:focus {
+  border-color: #197dd3;
+  box-shadow: 0 0 0 2px rgba(25, 125, 211, 0.2);
+}
+
+.header-notifications {
+  position: relative;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.header-notifications:hover {
+  background-color: #f0f8ff;
+}
+
+.header-notification-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 8px;
+  height: 8px;
+  background-color: #ff4d4f;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.header-user-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.header-user-menu:hover {
+  background-color: #f0f8ff;
+}
+
+.header-user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #197dd3 0%, #77d4fb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.header-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header-user-name {
+  color: #4b4344;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.header-user-role {
+  color: #bdbcc4;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.header-time {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: #4b4344;
+  font-size: 12px;
+}
+
+.header-date {
+  font-weight: 600;
+}
+
+.header-clock {
+  color: #bdbcc4;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-action-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #4b4344;
+}
+
+.header-action-btn:hover {
+  border-color: #197dd3;
+  color: #197dd3;
+  background-color: #f0f8ff;
+}
+
+.header-quick-stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-right: 24px;
+}
+
+.header-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.header-stat-label {
+  color: #bdbcc4;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.header-stat-value {
+  color: #197dd3;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Final layout overrides: keep the profile and window controls in separate
+   non-overlapping grid columns at every desktop width. */
+.header-top {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+.header-center {
+  grid-column: 2;
+  position: static;
+  overflow: visible;
+  width: auto;
+}
+
+.header-center > .ant-space {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  height: var(--header-top-height);
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.header-navigation-menu {
+  position: static;
+  left: auto;
+  top: auto;
+  transform: none;
+  max-width: none;
+  min-width: 0;
+  flex: 0 1 auto;
+  overflow: visible;
+}
+
+.header-profile-actions {
+  position: static;
+  right: auto;
+  top: auto;
+  transform: none;
+  max-width: 240px;
+  z-index: 4;
+}
+
+.header-right {
+  position: static;
+  grid-column: 3;
+  height: var(--header-top-height);
+  background: #ffffff;
+}
+
+.header-top,
+.header-center,
+.header-right,
+.header-profile-actions,
+.window-controls {
+  -webkit-app-region: no-drag;
+}
+
+.header-left,
+.header-left .drag-region {
+  -webkit-app-region: drag;
+}
+
+@container headerbar (max-width: 1200px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .header-menu-btn {
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    justify-content: center;
+    gap: 0 !important;
+    font-size: 0 !important;
+  }
+
+  .header-menu-btn .anticon,
+  .header-menu-btn .ant-btn-icon,
+  .header-menu-btn > svg {
+    margin: 0 !important;
+    font-size: 16px !important;
+    width: 16px;
+    height: 16px;
+  }
+
+  .header-profile-actions {
+    gap: 4px;
+  }
+
+  .header-profile-actions .user-details {
+    max-width: 120px;
+  }
+}
+
+@container headerbar (max-width: 900px) {
+  .header-top {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .header-profile-actions .user-details {
+    display: none;
+  }
+
+  .header-left {
+    padding-left: 12px;
+  }
+}

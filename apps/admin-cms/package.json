@@ -1,0 +1,67 @@
+{
+  "name": "sof-cms",
+  "version": "1.8.6",
+  "private": true,
+  "homepage": "./",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "dev-web": "npm start",
+    "swagger": "node proxy-server.js",
+    "i18n:scan": "node scripts/i18n-scan.js",
+    "i18n:check": "node scripts/i18n-check.js",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "docx": "^9.5.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "file-saver": "^2.0.0",
+    "helmet": "^8.1.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.0.0",
+    "jspdf-autotable": "^5.0.7",
+    "morgan": "^1.10.1",
+    "react-quill": "^2.0.0",
+    "react-to-print": "^3.3.0",
+    "uuid": "^11.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "@tanstack/react-query": "^5.90.2",
+    "antd": "^5.12.8",
+    "axios": "^1.7.9",
+    "crypto-js": "^4.2.0",
+    "http-proxy-middleware": "^3.0.0",
+    "lodash": "^4.17.21",
+    "lucide-react": "^0.542.0",
+    "moment": "^2.29.4",
+    "qrcode.react": "^4.2.0",
+    "qs": "^6.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.1",
+    "react-scripts": "^5.0.1",
+    "react-window": "^2.1.0",
+    "react-window-infinite-loader": "^2.0.0",
+    "recharts": "^2.15.4",
+    "styled-components": "^6.1.6",
+    "typescript": "^4.9.5"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

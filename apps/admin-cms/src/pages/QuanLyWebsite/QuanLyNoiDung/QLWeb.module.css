@@ -1,0 +1,1029 @@
+/* ==========================================================================
+   Premium Design System - CongTy
+   ========================================================================== */
+
+/* Main Container */
+.khoContainer {
+    padding: 24px;
+    background: var(--primary-bg-color);
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    transition: background 0.3s ease;
+}
+
+/* Breadcrumb Styling */
+.pageBreadcrumb {
+    margin-bottom: 20px;
+    font-size: 13px;
+    padding: 8px 0;
+    color: #4b4344;
+}
+
+.solutionDataRow > td {
+    height: 64px;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+}
+
+.solutionImageBox {
+    width: 56px;
+    height: 44px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid #d9e2ec;
+    border-radius: 4px;
+    background: #f8fafc;
+}
+
+.noImageBox {
+    color: #94a3b8;
+    font-size: 10px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.inlineImageEditor {
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.inlineImageEditor :global(.ant-space) {
+    justify-content: center;
+}
+
+.pageBreadcrumb :global(.ant-breadcrumb-link) {
+    color: #4b4344;
+    transition: color 0.2s;
+}
+
+.pageBreadcrumb :global(.ant-breadcrumb-link:hover) {
+    color: var(--primary-color);
+}
+
+/* Premium Header with Gradient */
+.khoHeader {
+    background: var(--primary-header-gradient);
+    padding: 24px 28px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--primary-border-color);
+    box-shadow: 0 18px 36px rgba(var(--primary-color-rgb), 0.12);
+    color: #4b4344;
+    transition: all 0.3s ease;
+}
+
+.khoTitle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.khoTitle svg {
+    color: var(--primary-color);
+}
+
+.khoTitleText {
+    margin: 0 !important;
+    color: #4b4344 !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em;
+}
+
+.khoActions {
+    display: flex;
+    gap: 12px;
+}
+
+.khoSearch {
+    width: 300px;
+}
+
+.khoSearch :global(.ant-input-affix-wrapper) {
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--primary-border-color);
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.khoActions :global(.ant-btn) {
+    height: 44px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.khoActions :global(.ant-btn-primary) {
+    border: none;
+    background: var(--color-primary-gradient);
+    box-shadow: 0 14px 28px rgba(var(--primary-color-rgb), 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Batch Action Bar */
+.batchActionBar {
+    background: #ffffff;
+    padding: 12px 24px;
+    border: 1px solid var(--primary-border-color);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 12px 0;
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.05);
+    animation: slideDown 0.3s ease-out;
+    transition: all 0.3s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Content Card */
+.mainCard {
+    border-radius: 18px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    background-color: #ffffff;
+    box-shadow: 0 18px 36px rgba(var(--primary-color-rgb), 0.12) !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.structuredJsonEditor {
+    border: 1px solid #d6e8ff;
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.structuredJsonEditor :global(.ant-card-small) {
+    border-radius: 12px;
+    border-color: #dbeafe;
+}
+
+.structuredJsonEditor :global(.ant-card-head) {
+    min-height: 40px;
+    background: #f4f9ff;
+    border-radius: 12px 12px 0 0;
+}
+
+.structuredJsonEditor :global(.ant-form-item-label > label) {
+    font-weight: 600;
+    color: #164a75;
+}
+
+.mainCard :global(.ant-card-body) {
+    padding: 0 !important;
+}
+
+/* Table Customization */
+.mainCard :global(.ant-table-thead > tr > th) {
+    background: var(--primary-table-header-bg) !important;
+    color: #4b4344 !important;
+    font-weight: 600 !important;
+    text-transform: none;
+    font-size: 14px;
+    padding: 16px !important;
+    transition: background 0.3s ease;
+}
+
+.mainCard :global(.ant-table-tbody > tr > td) {
+    padding: 12px 16px !important;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.mainCard :global(.ant-table-tbody > tr:nth-child(odd) > td) {
+    background: var(--primary-table-row-odd);
+    transition: background 0.3s ease;
+}
+
+.mainCard :global(.ant-table-row:hover > td) {
+    background-color: var(--primary-table-row-hover) !important;
+    transition: background-color 0.2s ease;
+}
+
+/* Modal Styling */
+.khoModal :global(.ant-modal-content) {
+    border-radius: 16px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    box-shadow: 0 20px 40px rgba(var(--primary-color-rgb), 0.16) !important;
+    padding: 0 !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-modal-header) {
+    padding: 16px 24px !important;
+    background: var(--primary-header-bg) !important;
+    border-bottom: 1px solid var(--primary-border-color) !important;
+    margin: 0 !important;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-modal-title) {
+    color: #4b4344 !important;
+    font-weight: 700 !important;
+}
+
+.khoModal :global(.ant-modal-body) {
+    padding: 32px !important;
+}
+
+.khoModal :global(.ant-modal-footer) {
+    padding: 12px 24px !important;
+    background: #f6f9fe !important;
+    border-top: 1px solid var(--primary-border-color) !important;
+    margin: 0 !important;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-btn-primary) {
+    border: none !important;
+    background: var(--color-primary-gradient) !important;
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.2) !important;
+    transition: all 0.3s ease;
+}
+
+/* Form Sections */
+.cardShadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 8px !important;
+    margin-bottom: 24px;
+}
+
+.cardShadow :global(.ant-card-head) {
+    background-color: #fafafa !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.cardShadow :global(.ant-card-head-title) {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #1f1f1f !important;
+}
+
+/* Input Styling */
+.customForm :global(.ant-input),
+.customForm :global(.ant-input-number),
+.customForm :global(.ant-select-selector),
+.customForm :global(.ant-input-textarea) {
+    border-radius: 10px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    transition: all 0.3s ease;
+}
+
+.customForm :global(.ant-form-item-label > label) {
+    font-weight: 600 !important;
+    color: #4b4344 !important;
+    font-size: 13px;
+}
+
+/* Divider Styling */
+.dividerSolid {
+    margin: 16px 0 !important;
+}
+
+.dividerSolid::before,
+.dividerSolid::after {
+    border-top: 1px solid var(--primary-color) !important;
+    transition: border-top 0.3s ease;
+}
+
+.dividerSolid :global(.ant-divider-inner-text) {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0 10px;
+    transition: color 0.3s ease;
+}
+
+/* Drawer Styling */
+.khoDrawer :global(.ant-drawer-content) {
+    font-family: 'Inter', sans-serif !important;
+}
+
+.khoDrawer :global(.ant-drawer-header) {
+    border-bottom: 1px solid var(--primary-border-color);
+    background: var(--primary-header-bg);
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+}
+
+.khoDrawer :global(.ant-drawer-header-title) {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 12px;
+}
+
+.khoDrawer :global(.ant-drawer-close) {
+    width: 42px;
+    height: 42px;
+    margin-inline-end: 0;
+    border-radius: 12px;
+    color: #64748b;
+    transition: all 0.2s ease;
+}
+
+.khoDrawer :global(.ant-drawer-close:hover) {
+    background: rgba(255, 255, 255, 0.7);
+    color: #334155;
+}
+
+.khoDrawer :global(.ant-drawer-title) {
+    color: #4b4344;
+    font-weight: 700;
+    flex: 1;
+}
+
+.khoDrawer :global(.ant-drawer-body) {
+    padding: 12px 16px;
+    overflow-y: auto;
+}
+
+.khoDrawer :global(.ant-tabs-nav) {
+    margin-bottom: 12px;
+}
+
+.drawerTabContent {
+    max-height: calc(100vh - 220px);
+    overflow-y: auto;
+    padding: 0 2px 4px;
+}
+
+.drawerTabContent :global(.ant-form-item) {
+    margin-bottom: 10px;
+}
+
+.parentSummary {
+    margin-bottom: 12px;
+    background: #f8fafc;
+}
+
+.parentSummaryValue {
+    margin-top: 4px;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.khoDrawer :global(.ant-drawer-footer) {
+    border-top: 1px solid var(--primary-border-color);
+    background: #f6f9fe;
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+}
+
+.khoDrawer :global(.ant-btn-primary) {
+    border: none;
+    background: var(--color-primary-gradient);
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.2);
+    transition: all 0.3s ease;
+}
+
+.drawerHeaderTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.drawerHeaderLeft {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.drawerHeaderLabel {
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.drawerHeaderBackButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.72);
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.drawerHeaderBackButton:hover {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.drawerHeaderActionButton {
+    min-height: 40px;
+    padding: 0 14px !important;
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+}
+
+.fullContentDrawer :global(.ant-drawer-mask) {
+    left: var(--sidebar-width, 270px);
+    width: calc(100vw - var(--sidebar-width, 270px));
+}
+
+.fullContentDrawer :global(.ant-drawer-content-wrapper) {
+    width: calc(100vw - var(--sidebar-width, 270px)) !important;
+    max-width: calc(100vw - var(--sidebar-width, 270px));
+    box-shadow: -16px 0 36px rgba(15, 23, 42, 0.12);
+}
+
+.fullContentDrawer :global(.ant-drawer-body) {
+    padding: 28px 32px;
+}
+
+.fullContentDrawer :global(.ant-form-item) {
+    margin-bottom: 18px;
+}
+
+/* ==========================================================================
+   HTML Cell Preview - normalize rendered HTML inside table cells
+   ========================================================================== */
+:global(.html-cell-preview) p {
+    margin: 0 0 4px 0 !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+
+:global(.html-cell-preview) ul,
+:global(.html-cell-preview) ol {
+    margin: 0 0 4px 0 !important;
+    padding-left: 16px !important;
+}
+
+:global(.html-cell-preview) li {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 2px !important;
+}
+
+:global(.html-cell-preview) h1,
+:global(.html-cell-preview) h2,
+:global(.html-cell-preview) h3,
+:global(.html-cell-preview) h4,
+:global(.html-cell-preview) h5,
+:global(.html-cell-preview) h6 {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    margin: 0 0 4px 0 !important;
+    line-height: 1.4 !important;
+}
+
+:global(.html-cell-preview) strong,
+:global(.html-cell-preview) b {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+:global(.html-cell-preview) img {
+    max-width: 100%;
+    height: auto;
+}
+
+.mainCard :global(.ant-table-tbody) > tr.editableRow > td {
+    background-color: #d9f7be !important;
+}
+
+.mainCard :global(.ant-table-tbody) > tr.disabledRow > td {
+    background-color: #f5f5f5 !important;
+    color: #8c8c8c !important;
+}
+
+.mainCard :global(.ant-table-tbody) > tr.disabledRow:hover > td {
+    background-color: #e8e8e8 !important;
+}
+
+/* ERP_TABLE_STANDARD_SYNC_START */
+.khoContainer {
+    padding: 8px 16px 16px 16px !important;
+    background: #edf3fb !important;
+    min-height: 100vh !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+}
+
+.compactToolbar,
+.khoHeader,
+.batchActionBar {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 8px 16px !important;
+    background: #ffffff !important;
+    border: 1px solid #c1d9f3 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 8px rgba(25, 125, 211, 0.07) !important;
+    margin: 0 !important;
+    min-height: 40px !important;
+    height: auto !important;
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+}
+
+.pageBreadcrumb {
+    display: none !important;
+}
+
+.khoHeader {
+    grid-column: 1 / -1 !important;
+    border-radius: 10px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    justify-content: space-between !important;
+}
+
+.batchActionBar {
+    grid-column: 1 / -1 !important;
+    border-radius: 10px !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    justify-content: flex-start !important;
+    box-shadow: none !important;
+}
+
+.compactToolbar {
+    grid-column: 1 / -1 !important;
+    border-radius: 10px !important;
+    margin: 0 !important;
+}
+
+.mainCard,
+.tableCard {
+    grid-column: 1 / -1 !important;
+}
+
+.khoTitleText + *,
+.khoTitle :global(.ant-typography-secondary),
+.khoHeader :global(.ant-typography-secondary) {
+    display: none !important;
+}
+
+.khoHeader svg,
+.toolbarTitle svg {
+    width: 15px !important;
+    height: 15px !important;
+}
+
+.toolbarDivider {
+    width: 1px !important;
+    height: 18px !important;
+    background: #c1d9f3 !important;
+    flex-shrink: 0 !important;
+}
+
+.toolbarTitle,
+.khoHeader h1,
+.khoHeader :global(.ant-typography) {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    white-space: nowrap !important;
+    color: #197dd3 !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+.toolbarSearch,
+.khoSearch {
+    width: 200px !important;
+    flex: 0 0 200px !important;
+}
+
+.khoHeader .khoSearch {
+    display: none !important;
+}
+
+.filterSection :global(.ant-input-affix-wrapper) {
+    height: 32px !important;
+    max-width: 360px !important;
+}
+
+.khoActions,
+.actionGroup,
+.toolbarActions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    flex-wrap: nowrap !important;
+}
+
+.khoActions :global(.ant-space-item),
+.batchActionBar :global(.ant-space-item),
+.toolbarActions :global(.ant-space-item) {
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+.khoHeader :global(.ant-btn),
+.batchActionBar :global(.ant-btn),
+.compactToolbar :global(.ant-btn) {
+    height: 34px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    box-shadow: none !important;
+}
+
+.khoHeader :global(.ant-btn-primary),
+.batchActionBar :global(.ant-btn-primary),
+.compactToolbar :global(.ant-btn-primary) {
+    background: #1677ff !important;
+    border-color: #1677ff !important;
+}
+
+.whitePrimaryButton,
+.whitePrimaryButton:hover,
+.whitePrimaryButton:focus {
+    color: #ffffff !important;
+}
+
+.whitePrimaryButton :global(svg),
+.whitePrimaryButton:hover :global(svg),
+.whitePrimaryButton:focus :global(svg) {
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+}
+
+.batchActionBar > :last-child {
+    margin-left: auto !important;
+}
+
+.mainCard,
+.tableCard {
+    border-radius: 18px !important;
+    border: 1px solid #c1d9f3 !important;
+    box-shadow: 0 12px 28px rgba(31, 108, 186, 0.08) !important;
+    overflow: hidden !important;
+}
+
+.mainCard :global(.ant-card-body),
+.tableCard :global(.ant-card-body) {
+    padding: 0 !important;
+}
+
+.mainCard :global(.ant-table),
+.tableCard :global(.ant-table),
+.mainTable :global(.ant-table),
+.customTable :global(.ant-table) {
+    font-size: 13px !important;
+}
+
+.mainCard :global(.ant-table-thead > tr > th),
+.tableCard :global(.ant-table-thead > tr > th),
+.mainTable :global(.ant-table-thead > tr > th),
+.customTable :global(.ant-table-thead > tr > th) {
+    background: #f3f8ff !important;
+    color: #315e8c !important;
+    font-weight: 700 !important;
+    padding: 6px 8px !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    border-bottom: 1px solid #c1d9f3 !important;
+    border-inline-end: 1px solid #c1d9f3 !important;
+}
+
+.mainCard :global(.ant-table-tbody > tr > td),
+.tableCard :global(.ant-table-tbody > tr > td),
+.mainTable :global(.ant-table-tbody > tr > td),
+.customTable :global(.ant-table-tbody > tr > td) {
+    padding: 5px 8px !important;
+    color: #243b53 !important;
+    line-height: 22px !important;
+    vertical-align: middle !important;
+    border-bottom: 1px solid #d6e6f7 !important;
+    border-inline-end: 1px solid #d6e6f7 !important;
+}
+
+.mainCard :global(.ant-table-container),
+.tableCard :global(.ant-table-container),
+.mainTable :global(.ant-table-container),
+.customTable :global(.ant-table-container) {
+    border-inline-start: 1px solid #c1d9f3 !important;
+    border-top: 1px solid #c1d9f3 !important;
+}
+
+.mainCard :global(.ant-table-tbody > tr:nth-child(odd) > td),
+.tableCard :global(.ant-table-tbody > tr:nth-child(odd) > td),
+.mainTable :global(.ant-table-tbody > tr:nth-child(odd) > td),
+.customTable :global(.ant-table-tbody > tr:nth-child(odd) > td) {
+    background: #fbfdff !important;
+}
+
+.mainCard :global(.ant-table-row:hover > td),
+.tableCard :global(.ant-table-row:hover > td),
+.mainTable :global(.ant-table-row:hover > td),
+.customTable :global(.ant-table-row:hover > td) {
+    background: #eaf4ff !important;
+}
+
+.mainCard :global(.ant-table-cell),
+.tableCard :global(.ant-table-cell),
+.mainTable :global(.ant-table-cell),
+.customTable :global(.ant-table-cell) {
+    max-width: 280px;
+}
+
+.mainCard :global(.ant-table-cell:not(.ant-table-selection-column)),
+.tableCard :global(.ant-table-cell:not(.ant-table-selection-column)),
+.mainTable :global(.ant-table-cell:not(.ant-table-selection-column)),
+.customTable :global(.ant-table-cell:not(.ant-table-selection-column)) {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mainCard :global(.ant-table-body),
+.tableCard :global(.ant-table-body),
+.mainTable :global(.ant-table-body),
+.customTable :global(.ant-table-body) {
+    min-height: calc(100vh - 420px) !important;
+}
+
+.mainCard :global(.ant-table-placeholder),
+.tableCard :global(.ant-table-placeholder),
+.mainTable :global(.ant-table-placeholder),
+.customTable :global(.ant-table-placeholder) {
+    min-height: calc(100vh - 420px) !important;
+}
+
+.mainCard :global(.ant-table-placeholder .ant-table-cell),
+.tableCard :global(.ant-table-placeholder .ant-table-cell),
+.mainTable :global(.ant-table-placeholder .ant-table-cell),
+.customTable :global(.ant-table-placeholder .ant-table-cell) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.mainCard :global(.ant-pagination),
+.tableCard :global(.ant-pagination),
+.mainTable :global(.ant-pagination),
+.customTable :global(.ant-pagination) {
+    margin: 8px 12px !important;
+}
+
+.filterSection {
+    padding: 12px 16px !important;
+    border-bottom: 1px solid #c1d9f3 !important;
+    background: #ffffff !important;
+    min-height: 45px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.orderFilterSection {
+    align-items: stretch !important;
+    gap: 0 !important;
+}
+
+.orderFilterControls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.orderFilterExpansion {
+    display: grid;
+    grid-template-rows: minmax(0, 0fr);
+    margin-top: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+        grid-template-rows 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        margin-top 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 200ms ease,
+        visibility 0s linear 320ms;
+}
+
+.orderFilterExpansionExpanded {
+    grid-template-rows: minmax(0, 1fr);
+    margin-top: 12px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition:
+        grid-template-rows 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        margin-top 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 240ms ease,
+        visibility 0s;
+}
+
+.orderFilterExpansionContent {
+    min-height: 0;
+    overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orderFilterExpansion,
+    .orderFilterExpansionExpanded {
+        transition: none;
+    }
+}
+
+.filterSection:empty::before {
+    content: "";
+    display: block;
+}
+
+.voucherDetailDrawer :global(.ant-drawer-close) {
+    background: #cf1322 !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+    margin: 12px !important;
+}
+
+.voucherDetailDrawer :global(.ant-drawer-close:hover) {
+    background: #a8071a !important;
+    color: #fff !important;
+}
+
+.currentTimePlaceholder :global(.ant-picker-input > input::placeholder) {
+    color: #000 !important;
+    opacity: 1 !important;
+}
+
+/* Compact QR creation drawer */
+.qrCreateDrawer :global(.ant-drawer-content-wrapper) {
+    max-width: 100vw;
+}
+
+.qrCreateDrawer :global(.ant-drawer-header) {
+    padding: 14px 20px;
+}
+
+.qrCreateDrawer :global(.ant-drawer-body) {
+    padding: 14px 20px;
+}
+
+.qrCreateDrawer :global(.ant-drawer-footer) {
+    padding: 12px 20px;
+}
+
+.qrModeTabs :global(.ant-tabs-nav) {
+    margin-bottom: 10px;
+}
+
+.qrCompactForm :global(.ant-form-item) {
+    min-width: 0;
+    margin-bottom: 12px;
+}
+
+.qrCompactForm :global(.ant-form-item-label) {
+    padding: 0 0 4px;
+    line-height: 1.2;
+}
+
+.qrCompactForm :global(.ant-form-item-label > label) {
+    height: auto;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.qrCompactForm :global(.ant-form-item-explain),
+.qrCompactForm :global(.ant-form-item-extra) {
+    min-height: 0;
+    font-size: 12px;
+    line-height: 1.25;
+}
+
+.qrCompactForm :global(.ant-input),
+.qrCompactForm :global(.ant-select-selector),
+.qrCompactForm :global(.ant-picker),
+.qrCompactForm :global(.ant-input-number) {
+    min-height: 34px;
+    font-size: 14px;
+}
+
+.qrCompactForm :global(.ant-select-selector),
+.qrCompactForm :global(.ant-picker),
+.qrCompactForm :global(.ant-input-number) {
+    height: 34px;
+}
+
+.qrCompactForm :global(.ant-select-selection-item),
+.qrCompactForm :global(.ant-select-selection-placeholder),
+.qrCompactForm :global(.ant-picker-input > input) {
+    line-height: 32px;
+    font-size: 14px;
+}
+
+.qrCompactForm :global(.ant-input-number-input) {
+    height: 32px;
+}
+
+.qrFieldGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 16px;
+    align-items: start;
+}
+
+.qrFieldPair,
+.qrFieldPairEqual {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    gap: 0 16px;
+}
+
+.qrFieldPair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+}
+
+.qrFieldPairEqual {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.qrFieldPair :global(.ant-form-item),
+.qrFieldPairEqual :global(.ant-form-item) {
+    min-width: 0;
+    margin-bottom: 12px;
+}
+
+.qrGridFull {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+.qrGridSpan2 {
+    grid-column: span 2;
+    min-width: 0;
+}
+
+@media (max-width: 1024px) {
+    .khoContainer {
+        grid-template-columns: 1fr !important;
+    }
+
+    .khoHeader,
+    .batchActionBar,
+    .compactToolbar,
+    .mainCard,
+    .tableCard {
+        grid-column: 1 !important;
+        border: 1px solid #c1d9f3 !important;
+        border-radius: 8px !important;
+    }
+}
+
+@media (max-width: 760px) {
+    .qrFieldGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .qrCreateDrawer :global(.ant-drawer-body) {
+        padding: 10px 12px;
+    }
+
+    .qrFieldGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .qrGridSpan2,
+    .qrGridFull {
+        grid-column: 1 / -1;
+    }
+
+    .qrFieldPair,
+    .qrFieldPairEqual {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+/* ERP_TABLE_STANDARD_SYNC_END */

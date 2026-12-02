@@ -1,0 +1,301 @@
+/* ==========================================================================
+   Premium Design System - Dashboard
+   ========================================================================== */
+
+.container {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    background: radial-gradient(at 0% 0%, rgba(244, 247, 254, 1) 0%, rgba(229, 237, 253, 1) 50%, rgba(243, 232, 255, 1) 100%);
+    padding: 24px;
+    min-height: calc(100vh - 104px);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.headerArea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    padding-bottom: 16px;
+}
+
+.pageTitle {
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    color: #1e293b !important;
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pageSubTitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+/* Statistics Cards */
+.statsRow {
+    margin-bottom: 8px;
+}
+
+.statCard {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.statCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(25, 125, 211, 0.08) !important;
+    border-color: rgba(25, 125, 211, 0.3) !important;
+}
+
+.statIconWrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.statValue {
+    font-size: 28px !important;
+    font-weight: 850 !important;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.statLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+/* Main Dashboard Panel layout */
+.layoutContainer {
+    display: flex;
+    gap: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    min-height: 600px;
+}
+
+/* Inner Left Sidebar */
+.sidebar {
+    width: 300px;
+    min-width: 300px;
+    border-right: 1px solid #f1f5f9;
+    padding-right: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: 800px;
+    overflow-y: auto;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebarCollapsed {
+    width: 80px !important;
+    min-width: 80px !important;
+    padding-right: 0 !important;
+    align-items: center;
+}
+
+.sidebarHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-bottom: 1px solid rgba(241, 245, 249, 0.8);
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+.sidebarTitle {
+    font-size: 13px;
+    font-weight: 750;
+    text-transform: uppercase;
+    color: #94a3b8;
+    letter-spacing: 0.05em;
+}
+
+.collapseBtn {
+    background: transparent;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #64748b;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.collapseBtn:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+    border-color: #cbd5e1;
+}
+
+.sidebarCollapsed .sidebarHeader {
+    justify-content: center;
+    padding: 8px 0;
+}
+
+.sidebarCollapsed .menuItem {
+    justify-content: center !important;
+    padding: 12px !important;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+}
+
+.sidebarCollapsed .menuItemActive {
+    border-left: none !important;
+    border-right: 3px solid #197dd3;
+    border-radius: 10px 0 0 10px !important;
+}
+
+/* Inner Right Content Area */
+.contentArea {
+    flex-grow: 1;
+    overflow-x: auto;
+    padding-left: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Categories List */
+.categoryGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.categoryTitle {
+    font-size: 11px;
+    font-weight: 750;
+    text-transform: uppercase;
+    color: #94a3b8;
+    letter-spacing: 0.05em;
+    padding: 8px 12px 4px 12px;
+    user-select: none;
+}
+
+/* Menu Items inside Left Sidebar */
+.menuItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    color: #475569;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.menuItem:hover {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.menuItemActive {
+    background: linear-gradient(135deg, rgba(25, 125, 211, 0.08) 0%, rgba(25, 125, 211, 0.03) 100%) !important;
+    color: #197dd3 !important;
+    border-left: 3px solid #197dd3;
+    border-radius: 0 10px 10px 0;
+    padding-left: 11px; /* compensate for border-left */
+}
+
+.menuItemLabel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Badges / Indicators */
+.badgeDot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.statusIndicator {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.statusIndicatorDeveloping {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.statusIndicatorReady {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Coming Soon Component Page Layout */
+.comingSoonContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 32px;
+    text-align: center;
+    min-height: 400px;
+}
+
+.comingSoonIcon {
+    width: 80px;
+    height: 80px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(239, 68, 68, 0.1) 100%);
+    color: #d97706;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 16px rgba(217, 119, 6, 0.1);
+}
+
+.comingSoonTitle {
+    font-size: 20px !important;
+    font-weight: 750 !important;
+    color: #0f172a !important;
+    margin-bottom: 12px !important;
+}
+
+.comingSoonDescription {
+    font-size: 14px;
+    color: #64748b;
+    max-width: 420px;
+    line-height: 1.6;
+}
+
+/* Inner Scrollable Panel wrapper */
+.scrollWrapper {
+    height: 100%;
+    width: 100%;
+}

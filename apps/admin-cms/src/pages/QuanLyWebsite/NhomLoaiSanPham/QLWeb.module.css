@@ -1,0 +1,329 @@
+﻿/* ==========================================================================
+   Premium Design System - CongTy
+   ========================================================================== */
+
+/* Main Container */
+.khoContainer {
+    padding: 24px;
+    background: var(--primary-bg-color);
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    transition: background 0.3s ease;
+}
+
+/* Breadcrumb Styling */
+.pageBreadcrumb {
+    margin-bottom: 20px;
+    font-size: 13px;
+    padding: 8px 0;
+    color: #4b4344;
+}
+
+.pageBreadcrumb :global(.ant-breadcrumb-link) {
+    color: #4b4344;
+    transition: color 0.2s;
+}
+
+.pageBreadcrumb :global(.ant-breadcrumb-link:hover) {
+    color: var(--primary-color);
+}
+
+/* Premium Header with Gradient */
+.khoHeader {
+    background: var(--primary-header-gradient);
+    padding: 24px 28px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--primary-border-color);
+    box-shadow: 0 18px 36px rgba(var(--primary-color-rgb), 0.12);
+    color: #4b4344;
+    transition: all 0.3s ease;
+}
+
+.khoTitle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.khoTitle svg {
+    color: var(--primary-color);
+}
+
+.khoTitleText {
+    margin: 0 !important;
+    color: #4b4344 !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em;
+}
+
+.khoActions {
+    display: flex;
+    gap: 12px;
+}
+
+.khoSearch {
+    width: 300px;
+}
+
+.khoSearch :global(.ant-input-affix-wrapper) {
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--primary-border-color);
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.khoActions :global(.ant-btn) {
+    height: 44px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.khoActions :global(.ant-btn-primary) {
+    border: none;
+    background: var(--color-primary-gradient);
+    box-shadow: 0 14px 28px rgba(var(--primary-color-rgb), 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Batch Action Bar */
+.batchActionBar {
+    background: #ffffff;
+    padding: 12px 24px;
+    border: 1px solid var(--primary-border-color);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 12px 0;
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.05);
+    animation: slideDown 0.3s ease-out;
+    transition: all 0.3s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Content Card */
+.mainCard {
+    border-radius: 18px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    background-color: #ffffff;
+    box-shadow: 0 18px 36px rgba(var(--primary-color-rgb), 0.12) !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.mainCard :global(.ant-card-body) {
+    padding: 0 !important;
+}
+
+/* Table Customization */
+.mainCard :global(.ant-table-thead > tr > th) {
+    background: var(--primary-table-header-bg) !important;
+    color: #4b4344 !important;
+    font-weight: 600 !important;
+    text-transform: none;
+    font-size: 14px;
+    padding: 16px !important;
+    transition: background 0.3s ease;
+}
+
+.mainCard :global(.ant-table-tbody > tr > td) {
+    padding: 12px 16px !important;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.mainCard :global(.ant-table-tbody > tr:nth-child(odd) > td) {
+    background: var(--primary-table-row-odd);
+    transition: background 0.3s ease;
+}
+
+.mainCard :global(.ant-table-row:hover > td) {
+    background-color: var(--primary-table-row-hover) !important;
+    transition: background-color 0.2s ease;
+}
+
+/* Modal Styling */
+.khoModal :global(.ant-modal-content) {
+    border-radius: 16px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    box-shadow: 0 20px 40px rgba(var(--primary-color-rgb), 0.16) !important;
+    padding: 0 !important;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-modal-header) {
+    padding: 16px 24px !important;
+    background: var(--primary-header-bg) !important;
+    border-bottom: 1px solid var(--primary-border-color) !important;
+    margin: 0 !important;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-modal-title) {
+    color: #4b4344 !important;
+    font-weight: 700 !important;
+}
+
+.khoModal :global(.ant-modal-body) {
+    padding: 32px !important;
+}
+
+.khoModal :global(.ant-modal-footer) {
+    padding: 12px 24px !important;
+    background: #f6f9fe !important;
+    border-top: 1px solid var(--primary-border-color) !important;
+    margin: 0 !important;
+    transition: all 0.3s ease;
+}
+
+.khoModal :global(.ant-btn-primary) {
+    border: none !important;
+    background: var(--color-primary-gradient) !important;
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.2) !important;
+    transition: all 0.3s ease;
+}
+
+/* Form Sections */
+.cardShadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #f0f0f0 !important;
+    border-radius: 8px !important;
+    margin-bottom: 24px;
+}
+
+.cardShadow :global(.ant-card-head) {
+    background-color: #fafafa !important;
+    border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.cardShadow :global(.ant-card-head-title) {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #1f1f1f !important;
+}
+
+/* Input Styling */
+.customForm :global(.ant-input),
+.customForm :global(.ant-input-number),
+.customForm :global(.ant-select-selector),
+.customForm :global(.ant-input-textarea) {
+    border-radius: 10px !important;
+    border: 1px solid var(--primary-border-color) !important;
+    transition: all 0.3s ease;
+}
+
+.customForm :global(.ant-form-item-label > label) {
+    font-weight: 600 !important;
+    color: #4b4344 !important;
+    font-size: 13px;
+}
+
+/* Divider Styling */
+.dividerSolid {
+    margin: 16px 0 !important;
+}
+
+.dividerSolid::before,
+.dividerSolid::after {
+    border-top: 1px solid var(--primary-color) !important;
+    transition: border-top 0.3s ease;
+}
+
+.dividerSolid :global(.ant-divider-inner-text) {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0 10px;
+    transition: color 0.3s ease;
+}
+
+/* Drawer Styling */
+.khoDrawer :global(.ant-drawer-content) {
+    font-family: 'Inter', sans-serif !important;
+}
+
+.khoDrawer :global(.ant-drawer-header) {
+    border-bottom: 1px solid var(--primary-border-color);
+    background: var(--primary-header-bg);
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+}
+
+.khoDrawer :global(.ant-drawer-title) {
+    color: #4b4344;
+    font-weight: 700;
+}
+
+.khoDrawer :global(.ant-drawer-body) {
+    padding: 24px;
+}
+
+.khoDrawer :global(.ant-drawer-footer) {
+    border-top: 1px solid var(--primary-border-color);
+    background: #f6f9fe;
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+}
+
+.khoDrawer :global(.ant-btn-primary) {
+    border: none;
+    background: var(--color-primary-gradient);
+    box-shadow: 0 4px 12px rgba(var(--primary-color-rgb), 0.2);
+    transition: all 0.3s ease;
+}
+
+/* ==========================================================================
+   HTML Cell Preview - normalize rendered HTML inside table cells
+   ========================================================================== */
+:global(.html-cell-preview) p {
+    margin: 0 0 4px 0 !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+
+:global(.html-cell-preview) ul,
+:global(.html-cell-preview) ol {
+    margin: 0 0 4px 0 !important;
+    padding-left: 16px !important;
+}
+
+:global(.html-cell-preview) li {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 2px !important;
+}
+
+:global(.html-cell-preview) h1,
+:global(.html-cell-preview) h2,
+:global(.html-cell-preview) h3,
+:global(.html-cell-preview) h4,
+:global(.html-cell-preview) h5,
+:global(.html-cell-preview) h6 {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    margin: 0 0 4px 0 !important;
+    line-height: 1.4 !important;
+}
+
+:global(.html-cell-preview) strong,
+:global(.html-cell-preview) b {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+:global(.html-cell-preview) img {
+    max-width: 100%;
+    height: auto;
+}

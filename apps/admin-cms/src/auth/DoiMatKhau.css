@@ -1,0 +1,345 @@
+.password-page {
+  --password-primary: var(--color-primary, #197dd3);
+  --password-surface: var(--color-surface, #ffffff);
+  --password-text: var(--color-text-primary, #1f2937);
+
+  width: 100%;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 12px 10px 28px;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--password-primary) 5%, #ffffff),
+    color-mix(in srgb, var(--password-primary) 2%, #f7fafd) 58%,
+    #f6f9fc
+  );
+}
+
+.password-card.ant-card {
+  position: relative;
+  width: min(100%, 820px);
+  margin: 4px auto 0;
+  overflow: hidden;
+  color: var(--password-text) !important;
+  background: var(--password-surface) !important;
+  border: 1px solid rgba(123, 151, 178, 0.2) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 34px rgba(28, 67, 104, 0.1) !important;
+}
+
+.password-card.ant-card .ant-card-body {
+  padding: 0 !important;
+  color: var(--password-text) !important;
+}
+
+.password-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 26px 32px 22px;
+  background: linear-gradient(
+    120deg,
+    color-mix(in srgb, var(--password-primary) 9%, var(--password-surface)),
+    var(--password-surface) 78%
+  );
+  border-bottom: 1px solid rgba(123, 151, 178, 0.16);
+}
+
+.password-header::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--color-primary-gradient, linear-gradient(90deg, #197dd3, #77d4fb));
+  content: "";
+}
+
+.password-header-icon {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #ffffff;
+  background: var(--color-primary-gradient, linear-gradient(135deg, #197dd3, #77d4fb));
+  border-radius: 14px;
+  box-shadow: 0 7px 16px color-mix(in srgb, var(--password-primary) 26%, transparent);
+  place-items: center;
+}
+
+.password-header-copy {
+  min-width: 0;
+}
+
+.password-title.ant-typography {
+  margin: 0 0 3px !important;
+  color: var(--password-text) !important;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.35px;
+}
+
+.password-subtitle.ant-typography {
+  display: block;
+  color: var(--color-gray-600, #64748b);
+  font-size: 13px;
+}
+
+.password-account {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 5px 10px;
+  color: var(--color-gray-700, #475569);
+  background: color-mix(in srgb, var(--password-primary) 7%, var(--password-surface));
+  border: 1px solid color-mix(in srgb, var(--password-primary) 16%, transparent);
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.password-account strong {
+  color: var(--password-primary);
+  font-weight: 700;
+}
+
+.password-content {
+  padding: 24px 32px 30px;
+}
+
+.password-steps.ant-steps {
+  margin-bottom: 24px;
+  padding: 16px 18px 13px;
+  background: color-mix(in srgb, var(--password-primary) 4%, var(--password-surface));
+  border: 1px solid color-mix(in srgb, var(--password-primary) 12%, transparent);
+  border-radius: 13px;
+}
+
+.password-steps .ant-steps-item-title {
+  color: var(--password-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-steps .ant-steps-item-description {
+  color: var(--color-gray-600, #64748b);
+  font-size: 12px;
+}
+
+.password-steps .ant-steps-item-process .ant-steps-item-icon {
+  background: var(--password-primary);
+  border-color: var(--password-primary);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--password-primary) 14%, transparent);
+}
+
+.password-steps .ant-steps-item-process .ant-steps-icon {
+  color: #ffffff;
+}
+
+.password-form .ant-form-item {
+  margin-bottom: 17px;
+}
+
+.password-form .ant-form-item-label > label {
+  color: var(--password-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-form .ant-input-affix-wrapper {
+  min-height: 44px;
+  border-color: #dbe4ed;
+  border-radius: 10px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.password-form .ant-input-affix-wrapper:hover {
+  border-color: color-mix(in srgb, var(--password-primary) 58%, #dbe4ed);
+}
+
+.password-form .ant-input-affix-wrapper-focused,
+.password-form .ant-input-affix-wrapper:focus-within {
+  border-color: var(--password-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--password-primary) 14%, transparent);
+}
+
+.password-form .ant-input-prefix {
+  margin-right: 9px;
+  color: var(--password-primary);
+}
+
+.password-rules {
+  margin: 2px 0 20px;
+  padding: 14px 16px 12px;
+  color: var(--color-gray-700, #475569);
+  background: color-mix(in srgb, var(--password-primary) 4%, var(--password-surface));
+  border: 1px solid color-mix(in srgb, var(--password-primary) 14%, transparent);
+  border-radius: 12px;
+}
+
+.password-rules-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  color: var(--password-primary);
+  font-size: 13px;
+}
+
+.password-rules ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.password-rules li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-gray-700, #475569);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.password-rules li::before {
+  display: inline-grid;
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  color: var(--password-primary);
+  background: color-mix(in srgb, var(--password-primary) 12%, var(--password-surface));
+  border-radius: 50%;
+  content: "✓";
+  font-size: 11px;
+  font-weight: 700;
+  place-items: center;
+}
+
+.password-actions-item.ant-form-item {
+  margin: 0;
+}
+
+.password-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.password-actions .ant-btn {
+  flex: 1;
+  height: 42px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-reset.ant-btn {
+  color: var(--color-gray-700, #475569);
+  background: var(--password-surface);
+  border-color: #d7e0e9;
+}
+
+.password-reset.ant-btn:hover {
+  color: var(--password-primary);
+  background: color-mix(in srgb, var(--password-primary) 4%, var(--password-surface));
+  border-color: var(--password-primary);
+}
+
+.password-submit.ant-btn-primary {
+  color: #ffffff;
+  background: var(--color-primary-gradient, linear-gradient(110deg, #197dd3, #096dd9));
+  border: none;
+  box-shadow: 0 5px 12px color-mix(in srgb, var(--password-primary) 22%, transparent);
+}
+
+.password-submit.ant-btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.password-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 12px 10px;
+  text-align: center;
+}
+
+.password-success-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 12px;
+  color: #168a55;
+  background: #e9f8f0;
+  border-radius: 50%;
+  place-items: center;
+}
+
+.password-success .ant-typography {
+  color: var(--password-text);
+}
+
+.password-success .ant-typography + .ant-typography {
+  max-width: 480px;
+  color: var(--color-gray-600, #64748b);
+}
+
+.password-repeat.ant-btn {
+  min-width: 210px;
+  height: 40px;
+  margin-top: 20px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .password-page {
+    padding: 4px 0 18px;
+    background: transparent;
+  }
+
+  .password-card.ant-card {
+    border-radius: 14px !important;
+  }
+
+  .password-header {
+    gap: 12px;
+    padding: 22px 18px 18px;
+  }
+
+  .password-header-icon {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .password-title.ant-typography {
+    font-size: 20px;
+  }
+
+  .password-content {
+    padding: 18px 18px 22px;
+  }
+
+  .password-steps.ant-steps {
+    margin-bottom: 20px;
+    padding: 13px 12px 10px;
+  }
+
+  .password-steps .ant-steps-item-description {
+    display: none;
+  }
+
+  .password-rules ul {
+    grid-template-columns: 1fr;
+  }
+
+  .password-actions {
+    flex-direction: column-reverse;
+    gap: 9px;
+  }
+}

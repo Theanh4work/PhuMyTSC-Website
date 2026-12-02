@@ -1,0 +1,11 @@
+**/node_modules/
+**/.next/
+**/build/
+**/dist/
+**/coverage/
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env.example
+**/electron-dist/
+/apps/website/docs/HO SO NANG LUC CONG TY PHU MY NĂM 2026.doc
