@@ -256,3 +256,21 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 @keyframes home-carousel-left{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.home-carousel{overflow-x:auto;mask-image:none}.home-carousel-track{animation:none}.home-carousel-group[aria-hidden="true"]{display:none}}
 @media(max-width:680px){.home-carousel-card{width:270px}.home-carousel-image{height:170px}.footer-map{height:170px}}
+
+/* Footer hierarchy, contact placement and map column. */
+.footer-grid{grid-template-columns:minmax(290px,1.45fr) minmax(145px,.9fr) minmax(165px,1fr) minmax(230px,1.1fr);gap:34px}
+.footer-brand{max-width:360px;margin-bottom:14px;color:#fff;font-size:clamp(17px,1.45vw,21px);line-height:1.4;letter-spacing:.055em;text-transform:uppercase}
+.footer-grid h2{margin:2px 0 17px;color:#fff;font-size:14px;letter-spacing:.1em}
+.footer-grid a,.footer-grid p{font-size:14px;line-height:1.8;color:#d0d9e3}
+.footer-grid>div:not(.footer-company)>a{width:max-content;max-width:100%;margin:0 0 7px}
+.footer-contact-line{margin:0 0 8px!important}
+.footer-company-summary{max-width:390px;margin:16px 0 0!important;color:#aebbc9!important}
+.footer-map{height:190px;margin-top:0;border-radius:10px}
+.copyright{font-size:13px;line-height:1.6;color:#aab6c3}
+@media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
+@media(max-width:580px){.footer-grid{grid-template-columns:1fr;gap:26px}.footer-brand{font-size:19px}.footer-grid h2{margin-bottom:12px}.footer-map{height:210px}}
+
+/* Main navigation hover treatment: soft highlight with an orange underline. */
+.site-header .main-nav>a.nav-item:not(.nav-contact):hover,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible{position:relative;background:#fff5eb!important;color:#a95612!important;box-shadow:none!important;outline:none}
+.site-header .main-nav>a.nav-item:not(.nav-contact):hover::after,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--orange)}
+@media(max-width:900px){.site-header .main-nav>a.nav-item:not(.nav-contact):hover::after,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible::after{left:12px;right:auto;bottom:2px;width:28px}}
