@@ -215,3 +215,44 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .service-card h2 a:hover{color:var(--orange)}
 .service-card>.text-link{display:inline-block;margin-top:8px}
 @media(max-width:680px){.content-pagination{gap:9px;justify-content:space-between;font-size:11px}.content-pagination button{padding:8px 10px}.catalog-card-image{height:230px}}
+
+/* Contact navigation stays prominent across every route. */
+.site-header .main-nav>a.nav-item.nav-contact:link,.site-header .main-nav>a.nav-item.nav-contact:visited{gap:8px;padding:0 15px;border-radius:6px;background:#f28b32;color:#fff!important;box-shadow:0 5px 14px #f28b3230}
+.site-header .main-nav>a.nav-item.nav-contact:hover,.site-header .main-nav>a.nav-item.nav-contact:focus-visible{background:#dd741e!important;color:#fff!important}
+.site-header .main-nav>a.nav-item.nav-contact::after{display:none}
+.nav-contact-arrow{font-size:15px;line-height:1}
+@media(max-width:900px){.site-header .main-nav>a.nav-item.nav-contact:link,.site-header .main-nav>a.nav-item.nav-contact:visited{justify-content:flex-start;margin:5px 0;padding:10px 14px}}
+
+/* Give filter chips room inside their section and soften card corners. */
+.content-filters{display:grid;gap:18px}
+.filter-tabs{gap:10px;padding:4px 1px}
+.filter-tab{min-height:42px;padding:9px 18px;border-radius:999px}
+.service-card,.certificate-card,.news-card{border-radius:12px;overflow:hidden}
+.catalog-card-image{margin:0 0 18px;border-radius:11px}
+.catalog-card-category,.service-card>h2,.service-card>p,.service-card>.text-link{margin-left:22px;margin-right:22px}
+.catalog-card-category{display:inline-flex;align-items:center;min-height:29px;padding:5px 11px;border:1px solid #f5d5b8;border-radius:999px;background:#fff7f0}
+.service-card>h2{margin-top:9px}
+.service-card>.text-link{display:inline-flex;margin-top:10px}
+@media(max-width:680px){.filter-tab{min-height:40px;padding:8px 15px}.content-filters{gap:14px}}
+
+/* Verified dossier assets displayed in a continuous, accessible home carousel. */
+.home-carousel{overflow:hidden;position:relative;padding:4px 1px 16px;mask-image:linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent)}
+.home-carousel-track{display:flex;width:max-content;animation:home-carousel-left 70s linear infinite}
+.home-carousel:hover .home-carousel-track,.home-carousel:focus-within .home-carousel-track{animation-play-state:paused}
+.home-carousel-group{display:flex;flex:0 0 auto;gap:18px;padding-right:18px}
+.home-carousel-card{width:clamp(250px,27vw,320px);overflow:hidden;background:#fff;border:1px solid #dfe5eb;border-radius:12px;box-shadow:0 8px 24px #14263b0d}
+.home-carousel-image{position:relative;display:block;height:190px;overflow:hidden;background:#edf1f4}
+.home-carousel-image img{object-fit:cover;transition:transform .3s ease}
+.home-carousel-card:hover .home-carousel-image img{transform:scale(1.04)}
+.certificate-carousel .home-carousel-image img{object-fit:contain;padding:12px;background:#f8f9fa}
+.home-carousel-copy{padding:16px 18px 19px}
+.home-carousel-copy>span{color:#a95612;font-size:10px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.home-carousel-copy h3{margin:8px 0;color:#101f32;font-size:16px;line-height:1.4}
+.home-carousel-copy h3 a{color:inherit;text-decoration:none}
+.home-carousel-copy h3 a:hover{color:#f28b32}
+.home-carousel-copy p{display:-webkit-box;overflow:hidden;margin:0;color:#667487;font-size:12px;line-height:1.6;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.home-carousel-section .section-heading{margin-bottom:24px}
+.footer-map{display:block;width:100%;height:150px;margin-top:14px;border:1px solid #ffffff26;border-radius:9px;filter:saturate(.82)}
+@keyframes home-carousel-left{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.home-carousel{overflow-x:auto;mask-image:none}.home-carousel-track{animation:none}.home-carousel-group[aria-hidden="true"]{display:none}}
+@media(max-width:680px){.home-carousel-card{width:270px}.home-carousel-image{height:170px}.footer-map{height:170px}}

@@ -29,10 +29,11 @@ export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteC
           {menu.map((item) => {
             const href = internalHref(item.content.href);
             const active = href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
-            return <Link className={`nav-item${active ? " active" : ""}`} key={item.id} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}</Link>;
+            const isContact = href.replace(/\/$/, "") === "/lien-he";
+            return <Link className={`nav-item${active ? " active" : ""}${isContact ? " nav-contact" : ""}`} key={item.id} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}{isContact && <span className="nav-contact-arrow" aria-hidden="true">↗</span>}</Link>;
           })}
         </nav>
-        {!hasContactMenuItem && <Link className="button button-orange header-cta" href="/lien-he" onClick={() => setMenuOpen(false)}>LIÊN HỆ ↗</Link>}
+        {!hasContactMenuItem && <Link className="button button-orange header-cta" href="/lien-he" onClick={() => setMenuOpen(false)}>LIÊN HỆ <span aria-hidden="true">↗</span></Link>}
       </div></header>
     </>
   );
