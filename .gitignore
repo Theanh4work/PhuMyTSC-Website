@@ -1,9 +1,11 @@
 **/node_modules/
 **/.next/
 **/build/
+/apps/website/out/
 **/dist/
 **/coverage/
 **/*.tsbuildinfo
+**/.codex-*.log
 **/.env
 **/.env.*
 !**/.env.example

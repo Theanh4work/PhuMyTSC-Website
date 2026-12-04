@@ -1,10 +1,15 @@
 import Link from "next/link";
+import type { SiteContent } from "@/lib/types";
+import { contentString } from "@/lib/types";
 
-export function SiteFooter() {
+export function SiteFooter({ company }: { company: SiteContent | null }) {
+  const address = contentString(company, "headOffice");
+  const phone = contentString(company, "phone");
+  const email = contentString(company, "email");
   return <footer className="site-footer"><div className="container footer-grid">
-    <div><div className="footer-brand">PHU MY TSC</div><p>Đồng hành cùng chất lượng công trình bằng năng lực khảo sát, thí nghiệm và dịch vụ kỹ thuật chuyên ngành.</p></div>
-    <div><h2>KHÁM PHÁ</h2><Link href="/ve-chung-toi">Về chúng tôi</Link><Link href="/linh-vuc">Lĩnh vực hoạt động</Link><Link href="/du-an">Dự án</Link></div>
-    <div><h2>THÔNG TIN</h2><Link href="/tin-tuc">Tin tức & sự kiện</Link><Link href="/chung-chi">Chứng chỉ</Link><Link href="/tuyen-dung">Tuyển dụng</Link></div>
-    <div><h2>LIÊN HỆ</h2><p>740/1 Bình Giã, Vũng Tàu<br />0254 3622 233<br />phumytsc@gmail.com</p></div>
-  </div><div className="container copyright">© 2026 PHU MY TSC · ENGINEERING & SERVICES</div></footer>;
+    <div><div className="footer-brand">{company?.title || "PHU MY TSC"}</div><p>{company?.summary || ""}</p></div>
+    <div><h2>KHÁM PHÁ</h2><Link href="/gioi-thieu">Giới thiệu</Link><Link href="/linh-vuc-hoat-dong">Lĩnh vực hoạt động</Link><Link href="/du-an">Dự án</Link><Link href="/nang-luc-thiet-bi">Năng lực thiết bị</Link></div>
+    <div><h2>THÔNG TIN</h2><Link href="/tin-tuc">Tin tức</Link><Link href="/chung-chi-phap-ly">Chứng chỉ & pháp lý</Link><Link href="/tuyen-dung">Tuyển dụng</Link><Link href="/tai-ho-so-nang-luc">Hồ sơ năng lực</Link></div>
+    <div><h2>LIÊN HỆ</h2>{address && <p>{address}</p>}{phone && <p>{phone}</p>}{email && <p>{email}</p>}</div>
+  </div><div className="container copyright">© {new Date().getFullYear()} {company?.title || "PHU MY TSC"}</div></footer>;
 }

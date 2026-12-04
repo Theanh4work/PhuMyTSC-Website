@@ -1,8 +1,9 @@
 {
-  "name": "sof-cms",
+  "name": "ta-cms",
   "version": "1.8.6",
   "private": true,
   "homepage": "./",
+  "proxy": "http://127.0.0.1:8080",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",

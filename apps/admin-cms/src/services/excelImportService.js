@@ -303,7 +303,7 @@ export const exportExcelTemplateFromColumns = async ({
   const titleRow = worksheet.getRow(1);
   titleRow.height = 35;
   const titleCell = titleRow.getCell(1);
-  titleCell.value = "MẪU NHẬP LIỆU SẢN PHẨM WEBSITE - SOF CMS";
+  titleCell.value = "MẪU NHẬP LIỆU SẢN PHẨM WEBSITE - TA CMS";
   titleCell.font = { name: "Segoe UI", size: 14, bold: true, color: { argb: "FF1F4E78" } };
   titleCell.alignment = { horizontal: "center", vertical: "middle" };
   titleCell.fill = {
@@ -897,7 +897,7 @@ export const exportImportErrorWorkbook = async (result, schema, fileName) => {
   const titleRow = worksheet.getRow(1);
   titleRow.height = 35;
   const titleCell = titleRow.getCell(1);
-  titleCell.value = "BÁO CÁO LỖI NHẬP LIỆU SẢN PHẨM - SOF CMS";
+  titleCell.value = "BÁO CÁO LỖI NHẬP LIỆU SẢN PHẨM - TA CMS";
   titleCell.font = { name: "Segoe UI", size: 14, bold: true, color: { argb: "FFC00000" } };
   titleCell.alignment = { horizontal: "center", vertical: "middle" };
   titleCell.fill = {

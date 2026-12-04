@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:cloudflare": "node scripts/build-cloudflare.mjs",
+    "content:snapshot": "node scripts/snapshot-public-content.mjs",
     "start": "next start",
     "lint": "eslint ."
   },

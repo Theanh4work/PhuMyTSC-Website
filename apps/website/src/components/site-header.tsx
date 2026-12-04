@@ -1,36 +1,38 @@
-import Link from "next/link";
-import type { MenuItem } from "@/lib/types";
+"use client";
 
-function internalHref(href: string) {
+import Link from "next/link";
+import Image from "next/image";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import type { MenuItem, SiteContent } from "@/lib/types";
+import { contentString } from "@/lib/types";
+
+function internalHref(href?: string) {
   if (!href || href === "#") return "/";
-  if (href.startsWith("/")) return href;
-  if (/^(https?:|mailto:|tel:)/i.test(href)) return href;
+  if (href.startsWith("/") || /^(https?:|mailto:|tel:)/i.test(href)) return href;
   return `/${href.replace(/^\/+/, "")}`;
 }
 
-export function SiteHeader({ menu }: { menu: MenuItem[] }) {
-  const activeMenu = menu.length ? menu : [
-    { id: -1, label: "Trang chủ", href: "/", children: [] },
-    { id: -2, label: "Về chúng tôi", href: "/ve-chung-toi", children: [] },
-    { id: -3, label: "Lĩnh vực", href: "/linh-vuc", children: [] },
-    { id: -4, label: "Dự án", href: "/du-an", children: [] },
-    { id: -5, label: "Tin tức", href: "/tin-tuc", children: [] },
-    { id: -6, label: "Chứng chỉ", href: "/chung-chi", children: [] },
-    { id: -7, label: "Đối tác", href: "/doi-tac", children: [] },
-    { id: -8, label: "Tuyển dụng", href: "/tuyen-dung", children: [] },
-  ];
+export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteContent | null }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
+  const email = contentString(company, "email");
+  const phone = contentString(company, "phone");
+  const hasContactMenuItem = menu.some((item) => internalHref(item.content.href).replace(/\/$/, "") === "/lien-he");
   return (
     <>
-      <div className="topbar"><div className="container topbar-inner"><span>✉ phumytsc@gmail.com · ☎ 0254 3622 233</span><span>VŨNG TÀU · ENGINEERING & TECHNICAL SERVICES</span></div></div>
+      {(email || phone) && <div className="topbar"><div className="container topbar-inner"><span>{email && <>✉ {email}</>}{email && phone && " · "}{phone && <>☎ {phone}</>}</span><span>{company?.title || ""}</span></div></div>}
       <header className="site-header"><div className="container header-inner">
-        <Link className="brand" href="/"><span className="brand-mark">PM</span><span>PHU MY TSC<small>ENGINEERING & SERVICES</small></span></Link>
-        <nav className="main-nav" aria-label="Điều hướng chính">
-          {activeMenu.map((item) => <div className="nav-item" key={item.id}>
-            <Link href={internalHref(item.href)}>{item.label}</Link>
-            {item.children.length > 0 && <div className="nav-dropdown">{item.children.map((child) => <Link key={child.id} href={internalHref(child.href)}>{child.label}</Link>)}</div>}
-          </div>)}
+        <Link className="brand" href="/" aria-label="Phú Mỹ TSC - Trang chủ"><Image className="brand-logo" src="/logo-phumy-tsc.png" alt="Phú Mỹ TSC Corp" width={255} height={190} priority unoptimized /></Link>
+        <button className="mobile-menu-toggle" type="button" aria-label={menuOpen ? "Đóng điều hướng" : "Mở điều hướng"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>{menuOpen ? "×" : "☰"}</button>
+        <nav className={`main-nav${menuOpen ? " mobile-open" : ""}`} aria-label="Điều hướng chính">
+          {menu.map((item) => {
+            const href = internalHref(item.content.href);
+            const active = href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+            return <Link className={`nav-item${active ? " active" : ""}`} key={item.id} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}</Link>;
+          })}
         </nav>
-        <Link className="button button-orange header-cta" href="/lien-he">LIÊN HỆ NGAY ↗</Link>
+        {!hasContactMenuItem && <Link className="button button-orange header-cta" href="/lien-he" onClick={() => setMenuOpen(false)}>LIÊN HỆ ↗</Link>}
       </div></header>
     </>
   );

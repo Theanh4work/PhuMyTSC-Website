@@ -1,0 +1,2170 @@
+{
+  "MENU": [
+    {
+      "id": 37,
+      "contentType": "MENU",
+      "slug": "trang-chu",
+      "title": "Trang chủ",
+      "content": {
+        "href": "/",
+        "sortOrder": 1
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 38,
+      "contentType": "MENU",
+      "slug": "gioi-thieu",
+      "title": "Giới thiệu",
+      "content": {
+        "href": "/gioi-thieu",
+        "sortOrder": 2
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 39,
+      "contentType": "MENU",
+      "slug": "linh-vuc-hoat-dong",
+      "title": "Lĩnh vực hoạt động",
+      "content": {
+        "href": "/linh-vuc-hoat-dong",
+        "sortOrder": 3
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 40,
+      "contentType": "MENU",
+      "slug": "du-an",
+      "title": "Dự án",
+      "content": {
+        "href": "/du-an",
+        "sortOrder": 4
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 41,
+      "contentType": "MENU",
+      "slug": "nang-luc-thiet-bi",
+      "title": "Năng lực thiết bị",
+      "content": {
+        "href": "/nang-luc-thiet-bi",
+        "sortOrder": 5
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 42,
+      "contentType": "MENU",
+      "slug": "chung-chi-phap-ly",
+      "title": "Chứng chỉ & pháp lý",
+      "content": {
+        "href": "/chung-chi-phap-ly",
+        "sortOrder": 6
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 43,
+      "contentType": "MENU",
+      "slug": "tin-tuc",
+      "title": "Tin tức",
+      "content": {
+        "href": "/tin-tuc",
+        "sortOrder": 7
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 44,
+      "contentType": "MENU",
+      "slug": "tuyen-dung",
+      "title": "Tuyển dụng",
+      "content": {
+        "href": "/tuyen-dung",
+        "sortOrder": 8
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    },
+    {
+      "id": 45,
+      "contentType": "MENU",
+      "slug": "lien-he",
+      "title": "Liên hệ",
+      "content": {
+        "href": "/lien-he",
+        "sortOrder": 9
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Dac_ta_thiet_ke_website_Phu_My_TSC_Codex.md",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T09:48:40Z"
+    }
+  ],
+  "COMPANY": [
+    {
+      "id": 1,
+      "contentType": "COMPANY",
+      "slug": "phu-my-tsc",
+      "title": "Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ",
+      "summary": "Thông tin trích từ Hồ sơ năng lực công ty năm 2026; cần công ty xác nhận trước khi công bố.",
+      "content": {
+        "email": "phumytsc@gmail.com",
+        "phone": "(0254) 3 62 22 55",
+        "vision": "Hướng tới vị thế là một trong những đơn vị hàng đầu về lĩnh vực Tư vấn Quy hoạch - Xây dựng tại Việt Nam và khu vực.",
+        "mission": "Phát triển hoạt động nghiên cứu và ứng dụng công nghệ tiên tiến trong Địa kỹ thuật và Xây dựng nhằm mang lại giải pháp tối ưu về kỹ thuật và kinh tế cho công trình.",
+        "website": "phumytsc.com",
+        "tradeName": "PHU MY TSC CORP",
+        "businessId": "3501735681",
+        "headOffice": "Số 740/1 đường Bình Giã, Phường Rạch Dừa, TP. Hồ Chí Minh",
+        "hanoiOffice": "Số 16 Ngõ 236, phố Lê Trọng Tấn, Phường Phương Liệt, Thành phố Hà Nội",
+        "coverImageAlt": "Đội ngũ Phú Mỹ TSC thực hiện hoạt động khảo sát, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image37.webp",
+        "establishedOn": "2010-11-18",
+        "businessFields": "Hoạt động theo hồ sơ năng lực công ty năm 2026: tư vấn quy hoạch; tư vấn thiết kế, giám sát và thi công công trình; khảo sát địa kỹ thuật, địa hình, thủy hải văn và địa vật lý; thí nghiệm đất, đá và vật liệu xây dựng; kiểm định chất lượng công trình; xử lý nền móng.",
+        "companyOverview": "Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ được thành lập ngày 18 tháng 11 năm 2010. Doanh nghiệp xây dựng năng lực trong các lĩnh vực tư vấn quy hoạch, khảo sát và tư vấn xây dựng, thí nghiệm chuyên ngành, kiểm định chất lượng công trình và xử lý nền móng.",
+        "sourcePageRange": "3-5",
+        "businessPhilosophy": "Đặt chất lượng, tiến độ và an toàn làm trọng tâm; đầu tư thiết bị hiện đại và công nghệ tiên tiến."
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:50:21Z"
+    }
+  ],
+  "PAGE": [],
+  "SERVICE": [
+    {
+      "id": 2,
+      "contentType": "SERVICE",
+      "slug": "khao-sat-dia-ky-thuat",
+      "title": "Khảo sát địa kỹ thuật",
+      "summary": "Khảo sát địa chất công trình và địa kỹ thuật theo phạm vi hồ sơ năng lực.",
+      "content": {
+        "sortOrder": 1,
+        "description": "Khảo sát địa chất công trình và địa kỹ thuật phục vụ các công trình xây dựng.",
+        "coverImageAlt": "Hoạt động khoan khảo sát địa chất trên bờ, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image30.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 3,
+      "contentType": "SERVICE",
+      "slug": "khao-sat-dia-hinh",
+      "title": "Khảo sát địa hình",
+      "summary": "Khảo sát địa hình, đo đạc và lập bản đồ.",
+      "content": {
+        "sortOrder": 2,
+        "description": "Khảo sát địa hình, đo đạc và lập bản đồ phục vụ quy hoạch và xây dựng.",
+        "coverImageAlt": "Đội ngũ đo đạc khảo sát địa hình, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image54.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 4,
+      "contentType": "SERVICE",
+      "slug": "khao-sat-thuy-hai-van",
+      "title": "Khảo sát thủy hải văn",
+      "summary": "Khảo sát thủy hải văn, đo sâu và khảo sát khu vực sông, biển, cảng.",
+      "content": {
+        "sortOrder": 3,
+        "description": "Khảo sát thủy hải văn, đo sâu, rà quét chướng ngại vật và khảo sát khu vực sông, biển, cảng.",
+        "coverImageAlt": "Hoạt động khảo sát trên biển, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image53.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 5,
+      "contentType": "SERVICE",
+      "slug": "thi-nghiem-vat-lieu",
+      "title": "Thí nghiệm vật liệu",
+      "summary": "Thí nghiệm cơ học đất, đá và vật liệu xây dựng.",
+      "content": {
+        "sortOrder": 4,
+        "description": "Thí nghiệm cơ học đất, đá và vật liệu xây dựng theo hồ sơ năng lực.",
+        "coverImageAlt": "Thiết bị và hoạt động trong phòng thí nghiệm, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image48.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 6,
+      "contentType": "SERVICE",
+      "slug": "kiem-dinh-chat-luong",
+      "title": "Kiểm định chất lượng",
+      "summary": "Kiểm định chất lượng công trình, vật liệu và cấu kiện.",
+      "content": {
+        "sortOrder": 5,
+        "description": "Kiểm định chất lượng công trình xây dựng, vật liệu và cấu kiện.",
+        "coverImageAlt": "Thiết bị thí nghiệm phục vụ kiểm tra chuyên ngành, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image41.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 7,
+      "contentType": "SERVICE",
+      "slug": "tu-van-xay-dung",
+      "title": "Tư vấn xây dựng và xử lý nền móng",
+      "summary": "Tư vấn xây dựng, thiết kế và giải pháp xử lý nền móng theo phạm vi được xác minh.",
+      "content": {
+        "sortOrder": 6,
+        "description": "Tư vấn quy hoạch, tư vấn xây dựng, thiết kế và thi công giải pháp xử lý nền móng trong phạm vi chứng chỉ hiện hành.",
+        "coverImageAlt": "Hoạt động kỹ thuật tại hiện trường, ảnh trích Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image32.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    }
+  ],
+  "PROJECT": [
+    {
+      "id": 8,
+      "contentType": "PROJECT",
+      "slug": "cau-can-gio",
+      "title": "Dự án thành phần 02 — Xây dựng cầu Cần Giờ",
+      "summary": "Khảo sát địa chất; năm 2026 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2026,
+        "workScope": "Khảo sát địa chất",
+        "yearStart": 2026,
+        "coverImageAlt": "Hình ảnh dự án cầu Cần Giờ trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image121.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 9,
+      "contentType": "PROJECT",
+      "slug": "cau-cat-lai-ppp",
+      "title": "Đầu tư xây dựng cầu Cát Lái theo phương thức PPP",
+      "summary": "Khảo sát địa chất; năm 2026 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2026,
+        "workScope": "Khảo sát địa chất",
+        "yearStart": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:46Z"
+    },
+    {
+      "id": 10,
+      "contentType": "PROJECT",
+      "slug": "cao-toc-bien-hoa-vung-tau-gd1",
+      "title": "Dự án thành phần 3 — Cao tốc Biên Hòa – Vũng Tàu giai đoạn 1",
+      "summary": "Khảo sát địa chất, địa hình; năm 2026 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2026,
+        "workScope": "Khảo sát địa chất, địa hình",
+        "yearStart": 2026,
+        "coverImageAlt": "Hình ảnh cao tốc Biên Hòa – Vũng Tàu trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image120.webp",
+        "galleryImages": [
+          {
+            "alt": "Sơ đồ tuyến cao tốc Biên Hòa – Vũng Tàu trong hồ sơ năng lực 2026",
+            "src": "dossier/image119.webp",
+            "caption": "Sơ đồ hướng tuyến trích từ hồ sơ năng lực."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 11,
+      "contentType": "PROJECT",
+      "slug": "duong-991-vanh-dai-4",
+      "title": "Nâng cấp đường 991 từ Quốc lộ 51 tới Vành đai 4 TP.HCM",
+      "summary": "Khảo sát địa chất, địa hình; năm 2026 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2026,
+        "workScope": "Khảo sát địa chất, địa hình",
+        "yearStart": 2026,
+        "coverImageAlt": "Hình ảnh nâng cấp đường 991 trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image124.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 12,
+      "contentType": "PROJECT",
+      "slug": "duong-sat-lao-cai-ha-noi-hai-phong",
+      "title": "Tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng",
+      "summary": "Khảo sát địa chất; năm 2026 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2026,
+        "workScope": "Khảo sát địa chất",
+        "yearStart": 2026,
+        "coverImageAlt": "Hình ảnh tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image118.webp",
+        "galleryImages": [
+          {
+            "alt": "Sơ đồ tuyến đường sắt Lào Cai – Hà Nội – Hải Phòng trong hồ sơ năng lực 2026",
+            "src": "dossier/image117.webp",
+            "caption": "Sơ đồ hướng tuyến trích từ hồ sơ năng lực."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 13,
+      "contentType": "PROJECT",
+      "slug": "duong-noi-cao-toc-bien-hoa-vung-tau",
+      "title": "Đường nối cao tốc Biên Hòa – Vũng Tàu",
+      "summary": "Khảo sát địa chất, địa hình; giai đoạn 2023–2024 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2024,
+        "workScope": "Khảo sát địa chất, địa hình",
+        "yearStart": 2023,
+        "coverImageAlt": "Hình ảnh đường nối cao tốc Biên Hòa – Vũng Tàu trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image112.webp",
+        "galleryImages": [
+          {
+            "alt": "Sơ đồ đường nối cao tốc Biên Hòa – Vũng Tàu trong hồ sơ năng lực 2026",
+            "src": "dossier/image111.webp",
+            "caption": "Sơ đồ tuyến trích từ hồ sơ năng lực."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 14,
+      "contentType": "PROJECT",
+      "slug": "quy-hoach-phuoc-hai-2050",
+      "title": "Quy hoạch chung đô thị mới Phước Hải đến năm 2050",
+      "summary": "Khảo sát địa hình và tư vấn quy hoạch; quy mô 2.892 ha theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2025,
+        "workScope": "Khảo sát địa hình và tư vấn quy hoạch",
+        "yearStart": 2025,
+        "areaHectares": 2892
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:46Z"
+    },
+    {
+      "id": 15,
+      "contentType": "PROJECT",
+      "slug": "khu-nuoc-cang-phu-my-cai-mep",
+      "title": "Khảo sát khu nước trước cảng Phú Mỹ Cái Mép",
+      "summary": "Đo sâu, rà quét chướng ngại vật; năm 2025 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2025,
+        "workScope": "Đo sâu, rà quét chướng ngại vật",
+        "yearStart": 2025
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:46Z"
+    },
+    {
+      "id": 16,
+      "contentType": "PROJECT",
+      "slug": "khu-cong-nghiep-long-duc-3",
+      "title": "Khu công nghiệp Long Đức 3",
+      "summary": "Khảo sát địa hình; năm 2024 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2024,
+        "workScope": "Khảo sát địa hình",
+        "yearStart": 2024
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:46Z"
+    },
+    {
+      "id": 17,
+      "contentType": "PROJECT",
+      "slug": "dic-phoenix",
+      "title": "DIC Phoenix",
+      "summary": "Quan trắc lún công trình; giai đoạn 2020–2021 theo hồ sơ năng lực.",
+      "content": {
+        "yearEnd": 2021,
+        "workScope": "Quan trắc lún công trình",
+        "yearStart": 2020,
+        "coverImageAlt": "Hình ảnh dự án DIC Phoenix trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image105.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:46Z",
+      "publishedAt": "2026-12-02T07:07:46Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 46,
+      "contentType": "PROJECT",
+      "slug": "toa-an-nhan-dan-cai-be",
+      "title": "Tòa án nhân dân huyện Cái Bè",
+      "summary": "Khảo sát địa chất, địa hình tại huyện Cái Bè, Tiền Giang theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Huyện Cái Bè, Tiền Giang",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Tòa án nhân dân huyện Cái Bè trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image97.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 47,
+      "contentType": "PROJECT",
+      "slug": "vien-kiem-sat-nhan-dan-ben-tre",
+      "title": "Viện kiểm sát nhân dân tỉnh Bến Tre",
+      "summary": "Khảo sát địa chất, địa hình tại tỉnh Bến Tre theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Tỉnh Bến Tre",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Viện kiểm sát nhân dân tỉnh Bến Tre trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image98.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 48,
+      "contentType": "PROJECT",
+      "slug": "cuc-hai-quan-long-an",
+      "title": "Cục Hải quan Long An",
+      "summary": "Khảo sát địa chất, địa hình tại tỉnh Long An theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Tỉnh Long An",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Cục Hải quan Long An trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image99.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 49,
+      "contentType": "PROJECT",
+      "slug": "toa-an-nhan-dan-binh-duong",
+      "title": "Tòa án nhân dân tỉnh Bình Dương",
+      "summary": "Khảo sát địa chất, địa hình tại tỉnh Bình Dương theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Tỉnh Bình Dương",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Tòa án nhân dân tỉnh Bình Dương trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image100.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 50,
+      "contentType": "PROJECT",
+      "slug": "toa-an-nhan-dan-long-dien",
+      "title": "Tòa án nhân dân huyện Long Điền",
+      "summary": "Khảo sát địa chất, địa hình tại huyện Long Điền, Bà Rịa – Vũng Tàu theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Huyện Long Điền, Bà Rịa – Vũng Tàu",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Tòa án nhân dân huyện Long Điền trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image101.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 51,
+      "contentType": "PROJECT",
+      "slug": "vien-kiem-sat-thanh-phu",
+      "title": "Viện kiểm sát nhân dân huyện Thạnh Phú",
+      "summary": "Khảo sát địa chất, địa hình tại huyện Thạnh Phú, Bến Tre theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Huyện Thạnh Phú, Bến Tre",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Viện kiểm sát nhân dân huyện Thạnh Phú trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image102.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 52,
+      "contentType": "PROJECT",
+      "slug": "vien-kiem-sat-bac-binh",
+      "title": "Viện kiểm sát nhân dân huyện Bắc Bình",
+      "summary": "Khảo sát địa chất, địa hình tại huyện Bắc Bình, Bình Thuận theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Huyện Bắc Bình, Bình Thuận",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Viện kiểm sát nhân dân huyện Bắc Bình trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image103.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 53,
+      "contentType": "PROJECT",
+      "slug": "vien-kiem-sat-cai-lay",
+      "title": "Viện kiểm sát nhân dân huyện Cai Lậy",
+      "summary": "Khảo sát địa chất, địa hình tại huyện Cai Lậy, Tiền Giang theo hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Huyện Cai Lậy, Tiền Giang",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh công trình Viện kiểm sát nhân dân huyện Cai Lậy trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image104.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 54,
+      "contentType": "PROJECT",
+      "slug": "chi-linh-center",
+      "title": "Chí Linh Center",
+      "summary": "Hình ảnh dự án Chí Linh Center được đưa vào phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh dự án Chí Linh Center trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image106.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 55,
+      "contentType": "PROJECT",
+      "slug": "chung-cu-a2",
+      "title": "Chung cư A2",
+      "summary": "Hình ảnh dự án Chung cư A2 được đưa vào phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh dự án Chung cư A2 trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image107.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 56,
+      "contentType": "PROJECT",
+      "slug": "mermaid-seaside-hotel",
+      "title": "Khách sạn Mermaid Seaside",
+      "summary": "Hình ảnh dự án Mermaid Seaside Hotel được đưa vào phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh khách sạn Mermaid Seaside trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image108.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 57,
+      "contentType": "PROJECT",
+      "slug": "khu-do-thi-moi-bac-vung-tau",
+      "title": "Khu đô thị mới Bắc Vũng Tàu",
+      "summary": "Hình ảnh dự án Khu đô thị mới Bắc Vũng Tàu được đưa vào phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh Khu đô thị mới Bắc Vũng Tàu trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image109.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 58,
+      "contentType": "PROJECT",
+      "slug": "novaworld-phan-thiet",
+      "title": "Tổ hợp khu du lịch thung lũng đại dương Novaworld Phan Thiết",
+      "summary": "Hình ảnh dự án Novaworld Phan Thiết được đưa vào phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Phan Thiết, Bình Thuận",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh dự án Novaworld Phan Thiết trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image110.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 59,
+      "contentType": "PROJECT",
+      "slug": "cao-toc-ben-luc-long-thanh",
+      "title": "Đường cao tốc Bến Lức – Long Thành",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Long Thành, Đồng Nai",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh cao tốc Bến Lức – Long Thành trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image113.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 60,
+      "contentType": "PROJECT",
+      "slug": "duong-tuan-tra-rung-con-dao",
+      "title": "Đường tuần tra kết nối cột mốc ranh giới rừng Vườn quốc gia Côn Đảo",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Côn Đảo, Bà Rịa – Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh đường tuần tra rừng Côn Đảo trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image114.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 61,
+      "contentType": "PROJECT",
+      "slug": "duong-lien-cang-cai-mep-thi-vai",
+      "title": "Đường liên cảng Cái Mép – Thị Vải, đoạn 7",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Tân Thành, Bà Rịa – Vũng Tàu",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh đường liên cảng Cái Mép – Thị Vải đoạn 7 trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image115.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 62,
+      "contentType": "PROJECT",
+      "slug": "duong-lang-cat-long-son",
+      "title": "Đường Láng Cát – Long Sơn (đường Hoàng Sa)",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Long Sơn, Vũng Tàu",
+        "workScope": "Khảo sát địa chất, địa hình",
+        "coverImageAlt": "Hình ảnh đường Láng Cát – Long Sơn trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image116.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 63,
+      "contentType": "PROJECT",
+      "slug": "cao-toc-vinh-thanh-thuy",
+      "title": "Cao tốc Vinh – Thanh Thủy",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Nghệ An",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh cao tốc Vinh – Thanh Thủy trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image122.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    },
+    {
+      "id": 64,
+      "contentType": "PROJECT",
+      "slug": "cao-toc-ho-tram-long-thanh-ppp",
+      "title": "Đường cao tốc đô thị Hồ Tràm – Cảng hàng không quốc tế Long Thành theo PPP",
+      "summary": "Hình ảnh dự án được trích từ phần dự án tiêu biểu của hồ sơ năng lực 2026.",
+      "content": {
+        "location": "Hồ Tràm – Long Thành",
+        "workScope": "Khảo sát địa chất",
+        "coverImageAlt": "Hình ảnh dự án Hồ Tràm – Long Thành theo PPP trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image123.webp",
+        "sourcePageRange": "Phần IV, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T14:46:02Z"
+    }
+  ],
+  "EQUIPMENT": [
+    {
+      "id": 18,
+      "contentType": "EQUIPMENT",
+      "slug": "gnss-rtk-chc-i80",
+      "title": "GNSS RTK CHC I80",
+      "summary": "3 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "CHC I80",
+        "category": "Khảo sát địa hình",
+        "quantity": 3,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 19,
+      "contentType": "EQUIPMENT",
+      "slug": "gnss-comnav-t300-se",
+      "title": "GNSS Comnav T300 SE",
+      "summary": "3 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "T300 SE",
+        "category": "Khảo sát địa hình",
+        "quantity": 3,
+        "sourceYear": 2026,
+        "manufacturer": "Comnav"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 20,
+      "contentType": "EQUIPMENT",
+      "slug": "leica-ls10",
+      "title": "Leica LS10",
+      "summary": "3 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "LS10",
+        "category": "Khảo sát địa hình",
+        "quantity": 3,
+        "sourceYear": 2026,
+        "manufacturer": "Leica"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 21,
+      "contentType": "EQUIPMENT",
+      "slug": "odom-hydrotrac-ii",
+      "title": "Odom Hydrotrac II",
+      "summary": "2 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "Hydrotrac II",
+        "category": "Khảo sát thủy hải văn",
+        "quantity": 2,
+        "sourceYear": 2026,
+        "manufacturer": "Odom"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 22,
+      "contentType": "EQUIPMENT",
+      "slug": "side-scan-sonar",
+      "title": "Side Scan Sonar",
+      "summary": "1 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "category": "Khảo sát thủy hải văn",
+        "quantity": 1,
+        "sourceYear": 2026,
+        "coverImageAlt": "Thiết bị Side Scan Sonar trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image75.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 23,
+      "contentType": "EQUIPMENT",
+      "slug": "dgps",
+      "title": "DGPS",
+      "summary": "5 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "category": "Khảo sát thủy hải văn",
+        "quantity": 5,
+        "sourceYear": 2026,
+        "coverImageAlt": "Thiết bị định vị DGPS trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image72.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 24,
+      "contentType": "EQUIPMENT",
+      "slug": "kongsberg-geoswath-plus-125khz",
+      "title": "Kongsberg Geoswath Plus 125 kHz",
+      "summary": "1 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "Geoswath Plus 125 kHz",
+        "category": "Khảo sát thủy hải văn",
+        "quantity": 1,
+        "sourceYear": 2026,
+        "manufacturer": "Kongsberg"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 25,
+      "contentType": "EQUIPMENT",
+      "slug": "jack-up",
+      "title": "Giàn Jack-up",
+      "summary": "6 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "category": "Địa chất",
+        "quantity": 6,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 26,
+      "contentType": "EQUIPMENT",
+      "slug": "may-khoan-xy-1a-4",
+      "title": "Máy khoan XY-1A-4",
+      "summary": "40 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "XY-1A-4",
+        "category": "Địa chất",
+        "quantity": 40,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 27,
+      "contentType": "EQUIPMENT",
+      "slug": "may-cat-canh-geonor",
+      "title": "Máy cắt cánh hiện trường Geonor",
+      "summary": "6 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "category": "Địa chất",
+        "quantity": 6,
+        "sourceYear": 2026,
+        "manufacturer": "Geonor"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 28,
+      "contentType": "EQUIPMENT",
+      "slug": "cptu-geomil",
+      "title": "Thiết bị xuyên tĩnh CPTu Geomil",
+      "summary": "5 bộ theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "bộ",
+        "model": "CPTu",
+        "category": "Địa chất",
+        "quantity": 5,
+        "sourceYear": 2026,
+        "manufacturer": "Geomil"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 29,
+      "contentType": "EQUIPMENT",
+      "slug": "may-nen-tam-lien",
+      "title": "Máy nén tam liên",
+      "summary": "30 máy theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "máy",
+        "category": "Phòng thí nghiệm",
+        "quantity": 30,
+        "sourceYear": 2026,
+        "coverImageAlt": "Thiết bị nén mẫu đất trong hồ sơ năng lực Phú Mỹ TSC 2026",
+        "coverImageUrl": "dossier/image81.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 30,
+      "contentType": "EQUIPMENT",
+      "slug": "dong-ho-so",
+      "title": "Đồng hồ so",
+      "summary": "90 cái theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "cái",
+        "category": "Phòng thí nghiệm",
+        "quantity": 90,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 31,
+      "contentType": "EQUIPMENT",
+      "slug": "may-nen-be-tong-2000kn",
+      "title": "Máy nén bê tông 2000 kN",
+      "summary": "1 máy theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "máy",
+        "model": "2000 kN",
+        "category": "Phòng thí nghiệm",
+        "quantity": 1,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 32,
+      "contentType": "EQUIPMENT",
+      "slug": "kich-thuy-luc-300-tan",
+      "title": "Kích thủy lực 300 tấn",
+      "summary": "6 cái theo hồ sơ năng lực 2026; số lượng hiện có cần xác minh.",
+      "content": {
+        "unit": "cái",
+        "model": "300 tấn",
+        "category": "Phòng thí nghiệm",
+        "quantity": 6,
+        "sourceYear": 2026
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T07:07:47Z"
+    },
+    {
+      "id": 66,
+      "contentType": "EQUIPMENT",
+      "slug": "topcon-os-101",
+      "title": "Máy toàn đạc điện tử Topcon OS 101",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "OS 101",
+        "category": "Khảo sát địa hình",
+        "manufacturer": "Topcon",
+        "coverImageAlt": "Máy toàn đạc điện tử Topcon OS 101, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image66.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 67,
+      "contentType": "EQUIPMENT",
+      "slug": "leica-na730-plus",
+      "title": "Máy thủy chuẩn Leica NA730 Plus",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "NA730 Plus",
+        "category": "Khảo sát địa hình",
+        "manufacturer": "Leica",
+        "coverImageAlt": "Máy thủy chuẩn Leica NA730 Plus, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image67.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 68,
+      "contentType": "EQUIPMENT",
+      "slug": "gnss-rtk-chc-i50",
+      "title": "Máy định vị vệ tinh RTK GNSS I50 CHC",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "I50",
+        "category": "Khảo sát địa hình",
+        "manufacturer": "CHC",
+        "coverImageAlt": "Bộ định vị vệ tinh RTK GNSS I50 CHC, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image68.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 69,
+      "contentType": "EQUIPMENT",
+      "slug": "flycam-matrice-350-rtk-dji",
+      "title": "Máy bay không người lái khảo sát Matrice 350 RTK DJI",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "Matrice 350 RTK",
+        "category": "Khảo sát địa hình",
+        "manufacturer": "DJI",
+        "coverImageAlt": "Máy bay không người lái khảo sát Matrice 350 RTK DJI, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image69.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 70,
+      "contentType": "EQUIPMENT",
+      "slug": "flycam-phantom-4-rtk",
+      "title": "Máy bay Flycam Phantom 4 RTK",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "Phantom 4 RTK",
+        "category": "Khảo sát địa hình",
+        "manufacturer": "DJI",
+        "coverImageAlt": "Flycam Phantom 4 RTK, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image70.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 71,
+      "contentType": "EQUIPMENT",
+      "slug": "tss-dms-10",
+      "title": "Thiết bị bù sóng TSS DMS-10",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình dưới nước của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "DMS-10",
+        "category": "Khảo sát thủy hải văn",
+        "manufacturer": "TSS",
+        "coverImageAlt": "Thiết bị bù sóng TSS DMS-10, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image71.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 72,
+      "contentType": "EQUIPMENT",
+      "slug": "edgetech-6205",
+      "title": "Máy đo sâu đa tia Edgetech 6205",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình dưới nước của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "6205",
+        "category": "Khảo sát thủy hải văn",
+        "manufacturer": "Edgetech",
+        "coverImageAlt": "Máy đo sâu đa tia Edgetech 6205, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image73.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 73,
+      "contentType": "EQUIPMENT",
+      "slug": "may-do-sau-hoi-am-don-tia",
+      "title": "Máy đo sâu hồi âm đơn tia",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình dưới nước của hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Khảo sát thủy hải văn",
+        "coverImageAlt": "Thiết bị đo sâu hồi âm đơn tia, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image74.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 74,
+      "contentType": "EQUIPMENT",
+      "slug": "sub-bottom-profiler-applied-geoacoustics",
+      "title": "Thiết bị Sub-bottom profiler Applied Geoacoustics",
+      "summary": "Thiết bị được liệt kê trong phần khảo sát địa hình dưới nước của hồ sơ năng lực 2026.",
+      "content": {
+        "model": "Sub-bottom profiler",
+        "category": "Khảo sát thủy hải văn",
+        "manufacturer": "Applied Geoacoustics",
+        "coverImageAlt": "Thiết bị Sub-bottom profiler Applied Geoacoustics, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image76.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 75,
+      "contentType": "EQUIPMENT",
+      "slug": "humboldt-5030-may-nen-ba-truc",
+      "title": "Máy nén ba trục HUMBOLDT 5030",
+      "summary": "Thiết bị thí nghiệm đất được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "model": "5030",
+        "category": "Phòng thí nghiệm",
+        "manufacturer": "HUMBOLDT",
+        "coverImageAlt": "Máy nén ba trục HUMBOLDT 5030, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image77.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 76,
+      "contentType": "EQUIPMENT",
+      "slug": "may-nen-ba-truc-trung-quoc",
+      "title": "Máy nén ba trục (Trung Quốc)",
+      "summary": "Thiết bị thí nghiệm đất được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "origin": "Trung Quốc",
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy nén ba trục xuất xứ Trung Quốc, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image78.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 77,
+      "contentType": "EQUIPMENT",
+      "slug": "humboldt-5750-may-cat-truc-tiep",
+      "title": "Máy cắt trực tiếp HUMBOLDT 5750",
+      "summary": "Thiết bị thí nghiệm đất được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "model": "5750",
+        "category": "Phòng thí nghiệm",
+        "manufacturer": "HUMBOLDT",
+        "coverImageAlt": "Máy cắt trực tiếp HUMBOLDT 5750, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image79.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 78,
+      "contentType": "EQUIPMENT",
+      "slug": "tu-say-thi-nghiem",
+      "title": "Tủ sấy thí nghiệm",
+      "summary": "Thiết bị được liệt kê trong phần thiết bị thí nghiệm đất của hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Tủ sấy thí nghiệm, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image80.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 79,
+      "contentType": "EQUIPMENT",
+      "slug": "may-keo-nen-van-nang",
+      "title": "Máy kéo nén vạn năng (máy kéo thép)",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy kéo nén vạn năng dùng thí nghiệm thép, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image85.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 80,
+      "contentType": "EQUIPMENT",
+      "slug": "may-nen-be-tong",
+      "title": "Máy nén bê tông",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy nén bê tông, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image86.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 81,
+      "contentType": "EQUIPMENT",
+      "slug": "may-nen-vua-xi-mang",
+      "title": "Máy nén vữa xi măng",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy nén vữa xi măng, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image87.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 82,
+      "contentType": "EQUIPMENT",
+      "slug": "may-sieu-am-be-tong",
+      "title": "Máy siêu âm bê tông",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy siêu âm bê tông, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image88.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 83,
+      "contentType": "EQUIPMENT",
+      "slug": "may-sieu-am-cot-thep",
+      "title": "Máy siêu âm cốt thép",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Máy siêu âm cốt thép, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image89.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    },
+    {
+      "id": 84,
+      "contentType": "EQUIPMENT",
+      "slug": "dung-cu-rua-bui-bun-set-cot-lieu",
+      "title": "Dụng cụ rửa bụi bùn sét cốt liệu",
+      "summary": "Thiết bị thí nghiệm vật liệu xây dựng được liệt kê trong hồ sơ năng lực 2026.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "coverImageAlt": "Dụng cụ rửa bụi bùn sét cốt liệu, ảnh trong hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image90.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:52:39Z",
+      "publishedAt": "2026-12-02T14:52:39Z",
+      "createdAt": "2026-12-02T14:52:39Z",
+      "updatedAt": "2026-12-02T14:52:39Z"
+    }
+  ],
+  "CERTIFICATE": [
+    {
+      "id": 33,
+      "contentType": "CERTIFICATE",
+      "slug": "dang-ky-doanh-nghiep",
+      "title": "Xác nhận thay đổi nội dung đăng ký doanh nghiệp",
+      "summary": "Giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp, cấp ngày 08/06/2026.",
+      "content": {
+        "category": "Pháp lý",
+        "issueDate": "2026-06-08",
+        "expiryDate": null,
+        "coverImageAlt": "Bản scan giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp ngày 08/06/2026 của Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ",
+        "coverImageUrl": "dossier/legal/business-registration-update.webp",
+        "issuingAuthority": "Phòng Đăng ký kinh doanh và tài chính doanh nghiệp, Sở Tài chính TP. Hồ Chí Minh",
+        "certificateNumber": "3501735681"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:33:55Z"
+    },
+    {
+      "id": 34,
+      "contentType": "CERTIFICATE",
+      "slug": "nang-luc-hoat-dong-xay-dung",
+      "title": "Chứng chỉ năng lực hoạt động xây dựng",
+      "summary": "Chứng chỉ năng lực hoạt động xây dựng; phạm vi khảo sát xây dựng địa chất công trình và địa hình hạng I, theo hồ sơ năng lực 2026.",
+      "content": {
+        "scope": "Khảo sát xây dựng: địa chất công trình, địa hình — Hạng I",
+        "category": "Năng lực xây dựng",
+        "issueDate": "2018-11-23",
+        "expiryDate": "2028-11-23",
+        "scanPageUrls": [
+          "dossier/legal/construction-capacity-certificate.webp",
+          "dossier/legal/construction-capacity-certificate-back.webp"
+        ],
+        "coverImageAlt": "Bản scan chứng chỉ năng lực hoạt động xây dựng số BXD-00005020 của Phú Mỹ TSC",
+        "coverImageUrl": "dossier/legal/construction-capacity-certificate.webp",
+        "issuingAuthority": "Cục Quản lý hoạt động xây dựng, Bộ Xây dựng",
+        "certificateNumber": "BXD-00005020"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:45:14Z"
+    },
+    {
+      "id": 35,
+      "contentType": "CERTIFICATE",
+      "slug": "giay-phep-do-dac-ban-do",
+      "title": "Giấy phép hoạt động đo đạc và bản đồ",
+      "summary": "Giấy phép hoạt động đo đạc và bản đồ số 01562; phạm vi toàn quốc, hiệu lực đến 06/02/2029.",
+      "content": {
+        "scope": "Đo đạc, thành lập bản đồ địa hình tỷ lệ 1:500, 1:1.000, 1:2.000 và 1:5.000; phạm vi toàn quốc",
+        "category": "Đo đạc và bản đồ",
+        "issueDate": "2024-02-06",
+        "expiryDate": "2029-02-06",
+        "scanPageUrls": [
+          "dossier/legal/survey-mapping-license.webp",
+          "dossier/legal/survey-mapping-license-back.webp"
+        ],
+        "coverImageAlt": "Bản scan giấy phép hoạt động đo đạc và bản đồ số 01562 của Phú Mỹ TSC",
+        "coverImageUrl": "dossier/legal/survey-mapping-license.webp",
+        "issuingAuthority": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam",
+        "certificateNumber": "01562"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:45:14Z"
+    },
+    {
+      "id": 36,
+      "contentType": "CERTIFICATE",
+      "slug": "chung-nhan-thi-nghiem-chuyen-nganh",
+      "title": "Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng",
+      "summary": "Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng; phòng thí nghiệm LAS-XD 02.015.",
+      "content": {
+        "scope": "Giấy chứng nhận nêu 136 chỉ tiêu thí nghiệm chuyên ngành xây dựng; danh mục chi tiết trong hồ sơ nguồn",
+        "category": "Thí nghiệm chuyên ngành xây dựng",
+        "issueDate": "2024-11-22",
+        "expiryDate": null,
+        "scanPageUrls": [
+          "dossier/legal/laboratory-conditions-certificate.webp",
+          "dossier/legal/laboratory-scope-1.webp",
+          "dossier/legal/laboratory-scope-2.webp",
+          "dossier/legal/laboratory-scope-3.webp",
+          "dossier/legal/laboratory-scope-4.webp",
+          "dossier/legal/laboratory-scope-5.webp",
+          "dossier/legal/laboratory-scope-6.webp",
+          "dossier/legal/laboratory-scope-7.webp"
+        ],
+        "coverImageAlt": "Bản scan giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng, mã LAS-XD 02.015",
+        "coverImageUrl": "dossier/legal/laboratory-conditions-certificate.webp",
+        "issuingAuthority": "Sở Xây dựng tỉnh Bà Rịa – Vũng Tàu",
+        "certificateNumber": "LAS-XD 02.015"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T07:07:47Z",
+      "publishedAt": "2026-12-02T07:07:47Z",
+      "createdAt": "2026-12-02T09:48:40Z",
+      "updatedAt": "2026-12-02T16:45:14Z"
+    },
+    {
+      "id": 88,
+      "contentType": "CERTIFICATE",
+      "slug": "quyet-dinh-iso-17025-ban-chi-dao",
+      "title": "Quyết định thành lập Ban chỉ đạo hệ thống ISO/IEC 17025:2017",
+      "summary": "Quyết định ngày 12/08/2024 về việc thành lập Ban chỉ đạo thực hiện xây dựng hệ thống quản lý chất lượng theo tiêu chuẩn ISO/IEC 17025:2017.",
+      "content": {
+        "category": "Quyết định phòng thí nghiệm",
+        "issueDate": "2024-08-12",
+        "scanPageUrls": [
+          "dossier/legal/iso-17025-committee-decision-1.webp",
+          "dossier/legal/iso-17025-committee-decision-2.webp"
+        ],
+        "coverImageAlt": "Trang 1 quyết định thành lập Ban chỉ đạo ISO/IEC 17025:2017 của Phú Mỹ TSC",
+        "coverImageUrl": "dossier/legal/iso-17025-committee-decision-1.webp",
+        "certificateNumber": "17/2024/QĐ-PM"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "http://phumytsc.com.vn/gioi-thieu.html",
+      "verifiedAt": "2026-12-02T09:50:21Z",
+      "publishedAt": "2026-12-02T09:50:21Z",
+      "createdAt": "2026-12-02T09:50:21Z",
+      "updatedAt": "2026-12-02T09:50:21Z"
+    },
+    {
+      "id": 89,
+      "contentType": "CERTIFICATE",
+      "slug": "quyet-dinh-thanh-lap-phong-thi-nghiem",
+      "title": "Quyết định thành lập Phòng Thí nghiệm VLXD & Địa kỹ thuật",
+      "summary": "Quyết định thành lập Phòng Thí nghiệm VLXD và Địa kỹ thuật của Công ty CP Xây dựng Dịch vụ Thương mại Phú Mỹ.",
+      "content": {
+        "category": "Quyết định phòng thí nghiệm",
+        "issueDate": "2010-12-10",
+        "scanPageUrls": [
+          "dossier/legal/laboratory-establishment-decision.webp"
+        ],
+        "coverImageAlt": "Quyết định thành lập Phòng Thí nghiệm VLXD và Địa kỹ thuật Phú Mỹ TSC",
+        "coverImageUrl": "dossier/legal/laboratory-establishment-decision.webp"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "http://phumytsc.com.vn/gioi-thieu.html",
+      "verifiedAt": "2026-12-02T09:50:21Z",
+      "publishedAt": "2026-12-02T09:50:21Z",
+      "createdAt": "2026-12-02T09:50:21Z",
+      "updatedAt": "2026-12-02T09:50:21Z"
+    },
+    {
+      "id": 90,
+      "contentType": "CERTIFICATE",
+      "slug": "quyet-dinh-ap-dung-tcvn-iso-17025",
+      "title": "Quyết định áp dụng TCVN ISO/IEC 17025:2017",
+      "summary": "Quyết định ngày 25/11/2024 về việc ban hành và áp dụng hệ thống tiêu chuẩn quốc gia TCVN ISO/IEC 17025:2017 cho phòng thí nghiệm LAS-XD 02.015.",
+      "content": {
+        "category": "Quyết định phòng thí nghiệm",
+        "issueDate": "2024-11-25",
+        "scanPageUrls": [
+          "dossier/legal/iso-17025-adoption-decision.webp"
+        ],
+        "coverImageAlt": "Quyết định áp dụng TCVN ISO/IEC 17025:2017 cho phòng thí nghiệm LAS-XD 02.015",
+        "coverImageUrl": "dossier/legal/iso-17025-adoption-decision.webp",
+        "certificateNumber": "23/2024/QĐ-PM"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "http://phumytsc.com.vn/gioi-thieu.html",
+      "verifiedAt": "2026-12-02T09:50:21Z",
+      "publishedAt": "2026-12-02T09:50:21Z",
+      "createdAt": "2026-12-02T09:50:21Z",
+      "updatedAt": "2026-12-02T09:50:21Z"
+    },
+    {
+      "id": 91,
+      "contentType": "CERTIFICATE",
+      "slug": "quyet-dinh-bo-nhiem-truong-phong-thi-nghiem",
+      "title": "Quyết định bổ nhiệm Trưởng Phòng thí nghiệm VLXD & Địa kỹ thuật",
+      "summary": "Quyết định ngày 01/03/2025 về việc bổ nhiệm Trưởng Phòng thí nghiệm vật liệu xây dựng và địa kỹ thuật LAS-XD 02.015.",
+      "content": {
+        "category": "Quyết định phòng thí nghiệm",
+        "issueDate": "2025-03-01",
+        "scanPageUrls": [
+          "dossier/legal/laboratory-manager-appointment.webp"
+        ],
+        "coverImageAlt": "Quyết định bổ nhiệm Trưởng Phòng thí nghiệm VLXD và Địa kỹ thuật LAS-XD 02.015",
+        "coverImageUrl": "dossier/legal/laboratory-manager-appointment.webp",
+        "certificateNumber": "04/2025/QĐ-PM"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "http://phumytsc.com.vn/gioi-thieu.html",
+      "verifiedAt": "2026-12-02T09:50:21Z",
+      "publishedAt": "2026-12-02T09:50:21Z",
+      "createdAt": "2026-12-02T09:50:21Z",
+      "updatedAt": "2026-12-02T09:50:21Z"
+    }
+  ],
+  "PARTNER": [],
+  "NEWS": [
+    {
+      "id": 65,
+      "contentType": "NEWS",
+      "slug": "hinh-anh-hoat-dong-cong-ty",
+      "title": "Hoạt động khảo sát địa chất công trình",
+      "summary": "Album ảnh hoạt động khảo sát địa chất công trình trên bờ; tư liệu trích từ Phần III hồ sơ năng lực Phú Mỹ TSC năm 2026.",
+      "content": {
+        "bodyHtml": "<p>Album ảnh ghi lại các hoạt động khảo sát địa chất công trình trên bờ, trích từ Phần III “Hình ảnh hoạt động công ty” trong hồ sơ năng lực Phú Mỹ TSC năm 2026.</p>",
+        "category": "Album hoạt động",
+        "coverImageAlt": "Khoan khảo sát địa chất tại hiện trường, tư liệu Phần III hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image30.webp",
+        "galleryImages": [
+          {
+            "alt": "Khoan khảo sát địa chất tại hiện trường",
+            "src": "dossier/image30.webp"
+          },
+          {
+            "alt": "Đội ngũ khảo sát làm việc tại hiện trường",
+            "src": "dossier/image32.webp"
+          },
+          {
+            "alt": "Thiết bị được sử dụng trong hoạt động khảo sát",
+            "src": "dossier/image34.webp"
+          },
+          {
+            "alt": "Thiết bị đo kiểm trong quá trình khảo sát",
+            "src": "dossier/image35.webp"
+          },
+          {
+            "alt": "Đội ngũ Phú Mỹ TSC thực hiện khảo sát",
+            "src": "dossier/image37.webp"
+          },
+          {
+            "alt": "Hoạt động kiểm tra mẫu khảo sát",
+            "src": "dossier/image39.webp"
+          },
+          {
+            "alt": "Thiết bị khảo sát địa kỹ thuật tại hiện trường",
+            "src": "dossier/image40.webp"
+          },
+          {
+            "alt": "Đội ngũ làm việc tại khu vực khảo sát",
+            "src": "dossier/image42.webp"
+          },
+          {
+            "alt": "Hoạt động khảo sát ngoài hiện trường",
+            "src": "dossier/image43.webp"
+          },
+          {
+            "alt": "Thiết bị đo kiểm chuyên ngành tại hiện trường",
+            "src": "dossier/image44.webp"
+          },
+          {
+            "alt": "Kỹ thuật viên kiểm tra thiết bị khảo sát",
+            "src": "dossier/image45.webp"
+          },
+          {
+            "alt": "Hoạt động khảo sát địa kỹ thuật",
+            "src": "dossier/image46.webp"
+          },
+          {
+            "alt": "Kỹ thuật viên vận hành thiết bị khảo sát",
+            "src": "dossier/image47.webp"
+          }
+        ],
+        "sourcePageRange": "Phần III, hồ sơ năng lực 2026"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T14:46:02Z",
+      "publishedAt": "2026-12-02T14:46:02Z",
+      "createdAt": "2026-12-02T14:46:02Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 85,
+      "contentType": "NEWS",
+      "slug": "thi-nghiem-dia-ky-thuat",
+      "title": "Hoạt động thí nghiệm địa kỹ thuật",
+      "summary": "Album ảnh phòng thí nghiệm và thiết bị thử nghiệm; tư liệu trích từ Phần III hồ sơ năng lực Phú Mỹ TSC năm 2026.",
+      "content": {
+        "bodyHtml": "<p>Album ảnh phòng thí nghiệm và thiết bị thử nghiệm, trích từ Phần III “Hình ảnh hoạt động công ty” trong hồ sơ năng lực Phú Mỹ TSC năm 2026.</p>",
+        "category": "Album hoạt động",
+        "coverImageAlt": "Phòng thí nghiệm Phú Mỹ TSC, ảnh trích từ hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image48.webp",
+        "galleryImages": [
+          {
+            "alt": "Mẫu vật liệu trong quá trình thử nghiệm",
+            "src": "dossier/image38.webp"
+          },
+          {
+            "alt": "Thiết bị thí nghiệm chuyên ngành",
+            "src": "dossier/image41.webp"
+          },
+          {
+            "alt": "Thiết bị và không gian phòng thí nghiệm",
+            "src": "dossier/image48.webp"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T16:06:19Z",
+      "publishedAt": "2026-12-02T16:06:19Z",
+      "createdAt": "2026-12-02T16:06:19Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 86,
+      "contentType": "NEWS",
+      "slug": "khao-sat-dia-hinh-uav",
+      "title": "Hoạt động khảo sát địa hình và UAV",
+      "summary": "Album ảnh đo đạc địa hình và thiết bị bay khảo sát; tư liệu trích từ Phần III hồ sơ năng lực Phú Mỹ TSC năm 2026.",
+      "content": {
+        "bodyHtml": "<p>Album ảnh hoạt động đo đạc địa hình và thiết bị bay khảo sát, trích từ Phần III “Hình ảnh hoạt động công ty” trong hồ sơ năng lực Phú Mỹ TSC năm 2026.</p>",
+        "category": "Album hoạt động",
+        "coverImageAlt": "Đo đạc địa hình tại hiện trường, ảnh trích từ hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image54.webp",
+        "galleryImages": [
+          {
+            "alt": "Kỹ thuật viên thực hiện đo đạc địa hình",
+            "src": "dossier/image54.webp"
+          },
+          {
+            "alt": "Thiết bị bay khảo sát tại hiện trường",
+            "src": "dossier/image55.webp"
+          },
+          {
+            "alt": "Thiết bị định vị và dữ liệu khảo sát",
+            "src": "dossier/image56.webp"
+          },
+          {
+            "alt": "Bộ điều khiển thiết bị khảo sát",
+            "src": "dossier/image57.webp"
+          },
+          {
+            "alt": "Đội ngũ khảo sát tại khu vực làm việc",
+            "src": "dossier/image58.webp"
+          },
+          {
+            "alt": "Thiết bị bay phục vụ khảo sát",
+            "src": "dossier/image59.webp"
+          },
+          {
+            "alt": "Màn hình điều khiển thiết bị bay khảo sát",
+            "src": "dossier/image60.webp"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T16:06:19Z",
+      "publishedAt": "2026-12-02T16:06:19Z",
+      "createdAt": "2026-12-02T16:06:19Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    },
+    {
+      "id": 87,
+      "contentType": "NEWS",
+      "slug": "khao-sat-thuy-hai-van-do-sau",
+      "title": "Hoạt động khảo sát thủy hải văn và đo sâu",
+      "summary": "Album ảnh khảo sát trên sông, biển và thiết bị đo sâu; tư liệu trích từ Phần III hồ sơ năng lực Phú Mỹ TSC năm 2026.",
+      "content": {
+        "bodyHtml": "<p>Album ảnh hoạt động khảo sát thủy hải văn và đo sâu, trích từ Phần III “Hình ảnh hoạt động công ty” trong hồ sơ năng lực Phú Mỹ TSC năm 2026.</p>",
+        "category": "Album hoạt động",
+        "coverImageAlt": "Thiết bị khảo sát và đo sâu dưới nước, ảnh trích từ hồ sơ năng lực 2026",
+        "coverImageUrl": "dossier/image64.webp",
+        "galleryImages": [
+          {
+            "alt": "Tư liệu hoạt động khảo sát trên sông và biển",
+            "src": "dossier/image29.webp"
+          },
+          {
+            "alt": "Đội ngũ làm việc trên biển",
+            "src": "dossier/image31.webp"
+          },
+          {
+            "alt": "Thiết bị khảo sát đặt trên phương tiện thủy",
+            "src": "dossier/image33.webp"
+          },
+          {
+            "alt": "Hoạt động khảo sát ngoài khơi",
+            "src": "dossier/image36.webp"
+          },
+          {
+            "alt": "Đội ngũ trên phương tiện phục vụ khảo sát",
+            "src": "dossier/image49.webp"
+          },
+          {
+            "alt": "Hoạt động đo đạc tại khu vực ven sông",
+            "src": "dossier/image50.webp"
+          },
+          {
+            "alt": "Kỹ thuật viên thao tác thiết bị khảo sát dưới nước",
+            "src": "dossier/image51.webp"
+          },
+          {
+            "alt": "Hoạt động khảo sát tại khu vực thủy vực",
+            "src": "dossier/image52.webp"
+          },
+          {
+            "alt": "Đội ngũ khảo sát làm việc trên biển",
+            "src": "dossier/image53.webp"
+          },
+          {
+            "alt": "Kỹ thuật viên vận hành thiết bị đo sâu",
+            "src": "dossier/image61.webp"
+          },
+          {
+            "alt": "Thiết bị định vị phục vụ khảo sát thủy hải văn",
+            "src": "dossier/image62.webp"
+          },
+          {
+            "alt": "Màn hình thu nhận dữ liệu khảo sát dưới nước",
+            "src": "dossier/image63.webp"
+          },
+          {
+            "alt": "Hình ảnh thiết bị đo sâu và dữ liệu đáy biển",
+            "src": "dossier/image64.webp"
+          },
+          {
+            "alt": "Bộ thiết bị khảo sát thủy hải văn",
+            "src": "dossier/image65.webp"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "HO SO NANG LUC CONG TY PHU MY NAM 2026.doc",
+      "verifiedAt": "2026-12-02T16:06:19Z",
+      "publishedAt": "2026-12-02T16:06:19Z",
+      "createdAt": "2026-12-02T16:06:19Z",
+      "updatedAt": "2026-12-02T16:06:19Z"
+    }
+  ],
+  "JOB": []
+}

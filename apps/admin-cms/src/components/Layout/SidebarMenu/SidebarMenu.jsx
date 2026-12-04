@@ -17,7 +17,7 @@ import "./SidebarMenu.css";
 import { useTabs } from "../../../contexts/TabContext";
 import { useAuth } from "../../../contexts/AuthContext";
 import { useRestrictedModules } from "../../../contexts/RestrictedModulesContext";
-import authLogo from "../../../auth/logo.png";
+import authLogo from "../../../auth/ta-logo.svg";
 
 const { Option } = Select;
 
@@ -402,7 +402,7 @@ const SidebarMenu = ({ isCollapsed = false, onCollapseChange }) => {
           <div className="logo-icon">
             <img src={authLogo} alt="Logo" className="sidebar-logo-image" />
           </div>
-          <span className="logo-text"><span style={{ color: "#ff4d4f" }}>SOF</span> CMS</span>
+          <span className="logo-text">TA</span>
         </div>
         <button
           type="button"

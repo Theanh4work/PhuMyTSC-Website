@@ -5,11 +5,9 @@ import {
   Button,
   Checkbox,
   Alert,
-  Divider,
   Typography,
   message,
   Modal,
-  Carousel,
 } from "antd";
 import {
   User,
@@ -21,33 +19,16 @@ import {
   Clock,
   Minus,
   Square,
-  ArrowUpRight,
   Moon,
   Sun,
 } from "lucide-react";
 import { useAuth } from "../contexts/AuthContext";
 import { getElectronAPI } from "../utils/environment";
-import { getImageUrlFromToken } from "../services/apiServices";
-import authLogo from "./logo.png";
+import authLogo from "./ta-logo.svg";
 import "../styles/pages/DangNhap.css";
-import axios from "axios";
-import { url_api } from "../services/url";
 import SliderVerify from "../components/Auth/SliderVerify";
 
 const { Title, Text } = Typography;
-
-const defaultSlides = [
-  {
-    order: 1,
-    imageToken: "2026062314484794YCjBDZtbuAOGPoKR",
-    link: "https://sof.com.vn/san-pham/nhansu",
-  },
-  {
-    order: 2,
-    imageToken: "2026062314484717PZXLmJ4esNnvToWU",
-    link: "https://sof.com.vn/san-pham/nhansu",
-  },
-];
 
 const DangNhap = () => {
   const [loading, setLoading] = useState(false);
@@ -74,7 +55,6 @@ const DangNhap = () => {
   const { login: authLogin, completeWarningLogin } = useAuth();
   const electronAPI = getElectronAPI();
   const isElectronRuntime = Boolean(electronAPI);
-  const [promoSlides, setPromoSlides] = useState(defaultSlides);
   const [credentialWarnings, setCredentialWarnings] = useState({
     usernameSpace: false,
     passwordSpace: false,
@@ -92,29 +72,6 @@ const DangNhap = () => {
         : {}),
     }));
   };
-
-  const getSlideImageUrl = (slide) => {
-    if (slide.image) return slide.image;
-    if (slide.imageToken) return getImageUrlFromToken(slide.imageToken);
-    return "";
-  };
-
-  React.useEffect(() => {
-    const fetchPromoSlides = async () => {
-      try {
-        const endpoint = `${url_api}/quang-cao/index.php`;
-        const response = await axios.post(endpoint, {}, { timeout: 10000 });
-        if (response.data && Array.isArray(response.data)) {
-          const sorted = [...response.data].sort((a, b) => (a.order || 0) - (b.order || 0));
-          setPromoSlides(sorted);
-        }
-      } catch (error) {
-        console.error("Lỗi khi tải slideshow quảng cáo:", error);
-      }
-    };
-    fetchPromoSlides();
-  }, []);
-
 
   const handleExitApp = () => {
     electronAPI?.exitApp?.();
@@ -437,31 +394,10 @@ const DangNhap = () => {
       {/* Left Side - Introduction Slide Show */}
       <div className={`login-intro-wrapper ${isLoginCardDark ? "login-intro-wrapper-dark" : ""}`}>
         <div className="login-intro-section">
-          <div className="login-carousel-container">
-            <Carousel autoplay effect="fade" speed={800} autoplaySpeed={3500} arrows={true}>
-              {promoSlides.map((slide, index) => (
-                <div key={index} className="promo-slide">
-                  <a
-                    href={slide.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="promo-link"
-                  >
-                    <div className="promo-image-wrapper">
-                      <div
-                        className="promo-image-blur-bg"
-                        style={{ backgroundImage: `url(${getSlideImageUrl(slide)})` }}
-                      />
-                      <img
-                        src={getSlideImageUrl(slide)}
-                        alt={`SOF CMS Promo ${slide.order || index + 1}`}
-                        className="promo-image"
-                      />
-                    </div>
-                  </a>
-                </div>
-              ))}
-            </Carousel>
+          <div className="ta-login-brand-panel">
+            <img src={authLogo} alt="TA" />
+            <strong>TA</strong>
+            <span>Hệ thống quản trị nội dung website</span>
           </div>
         </div>
       </div>
@@ -493,11 +429,8 @@ const DangNhap = () => {
                 <img src={authLogo} alt="Logo" className="login-logo-image" />
               </div>
               <Title level={2} className="login-title login-brand-title">
-                <span className="brand-sof">SOF</span> CMS
+                CMS - Hệ thống quản trị nội dung website
               </Title>
-              <Text className="login-subtitle">
-                SOF CMS - Hệ thống quản trị nội dung Website
-              </Text>
               <Title level={2} className="login-title">
                 Đăng nhập
               </Title>
@@ -603,29 +536,6 @@ const DangNhap = () => {
                 </Button>
               </div>
 
-              <Divider className="login-purchase-divider">Hoặc</Divider>
-
-              <div className="login-purchase-card">
-                <div className="login-purchase-content">
-                  <Text className="login-purchase-title">MUA TÀI KHOẢN SOF</Text>
-                  <Text className="login-purchase-subtitle">
-                    Trải nghiệm đầy đủ tính năng
-                  </Text>
-                  <Text className="login-purchase-link">
-                    Khám phá ngay tại sof.com.vn
-                  </Text>
-                </div>
-                <Button
-                  type="primary"
-                  href="https://sof.com.vn/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="login-purchase-button"
-                  icon={<ArrowUpRight size={15} />}
-                >
-                  Khám phá
-                </Button>
-              </div>
             </Form>
 
             {/* Footer - Component riêng */}
@@ -633,19 +543,6 @@ const DangNhap = () => {
               <Text className="login-footer-text">Phiên bản 1.0.0</Text>
             </div>
 
-            <div className="login-intro-footer">
-              <Text className="login-copyright-text">
-                © 2026 POWERED BY{" "}
-                <a
-                  href="https://sof.com.vn/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="login-copyright-link"
-                >
-                  SOF.COM.VN
-                </a>
-              </Text>
-            </div>
           </div>
         </div>
       </div>

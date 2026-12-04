@@ -1,0 +1,33 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { CertificateCard } from "@/components/certificate-card";
+import { ContentPagination, PAGE_SIZE } from "@/components/content-pagination";
+import { FilterTabs } from "@/components/filter-tabs";
+import { contentString, type SiteContent } from "@/lib/types";
+
+export function CertificateExplorer({ items }: { items: SiteContent[] }) {
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("Tất cả");
+  const [page, setPage] = useState(1);
+  const categories = useMemo(() => Array.from(new Set(items.map((item) => contentString(item, "category") || "Hồ sơ khác"))).sort((a, b) => a.localeCompare(b, "vi")), [items]);
+  const filtered = items.filter((item) => {
+    const itemCategory = contentString(item, "category") || "Hồ sơ khác";
+    const searchable = `${item.title} ${item.summary || ""} ${itemCategory} ${contentString(item, "certificateNumber")} ${contentString(item, "issuingAuthority")}`.toLocaleLowerCase("vi");
+    return (!query || searchable.includes(query.toLocaleLowerCase("vi"))) && (category === "Tất cả" || itemCategory === category);
+  });
+  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const visibleItems = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const updateQuery = (value: string) => { setQuery(value); setPage(1); };
+  const updateCategory = (value: string) => { setCategory(value); setPage(1); };
+
+  return <>
+    <div className="container content-filters">
+      <label className="content-search">Tìm hồ sơ<input type="search" value={query} onChange={(event) => updateQuery(event.target.value)} placeholder="Tên hồ sơ, số hiệu hoặc cơ quan cấp" /></label>
+      <FilterTabs label="Lọc hồ sơ theo nhóm" options={["Tất cả", ...categories]} value={category} onChange={updateCategory} />
+      <p className="filter-result-count">{filtered.length} hồ sơ</p>
+    </div>
+    <div className="container certificate-grid">{visibleItems.map((item) => <CertificateCard item={item} key={item.id} />)}{filtered.length === 0 && <p className="empty-state">{items.length === 0 ? "Chưa có hồ sơ được xác minh và phê duyệt để công bố." : "Không tìm thấy hồ sơ phù hợp."}</p>}</div>
+    <div className="container"><ContentPagination page={page} pageCount={pageCount} totalItems={filtered.length} onPageChange={setPage} /></div>
+  </>;
+}

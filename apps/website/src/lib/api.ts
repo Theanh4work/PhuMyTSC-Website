@@ -1,41 +1,59 @@
 import "server-only";
-import type { Banner, Certificate, ContentPage, MenuItem, NewsDetail, NewsItem } from "@/lib/types";
+import type { MenuItem, SiteContent } from "@/lib/types";
+import snapshotJson from "@/data/site-content.json";
 
 const apiBase = (process.env.API_BASE_URL || "http://127.0.0.1:8080").replace(/\/$/, "");
+const staticBuild = process.env.NEXT_STATIC_EXPORT === "true";
+type ContentType = "COMPANY" | "PAGE" | "SERVICE" | "PROJECT" | "EQUIPMENT" | "CERTIFICATE" | "PARTNER" | "NEWS" | "JOB" | "MENU";
+type PublicSnapshot = Record<ContentType, SiteContent[]>;
+const snapshot = snapshotJson as unknown as PublicSnapshot;
 
-async function get<T>(path: string): Promise<T | null> {
+async function get<T>(path: string): Promise<{ available: boolean; data: T | null }> {
+  if (staticBuild) return { available: false, data: null };
   try {
     const response = await fetch(`${apiBase}${path}`, {
       headers: { accept: "application/json" },
-      next: { revalidate: 60 },
+      next: { revalidate: 60, tags: ["site-content"] },
     });
-    if (!response.ok) return null;
-    return (await response.json()) as T;
+    if (!response.ok) return { available: response.status === 404, data: null };
+    return { available: true, data: (await response.json()) as T };
   } catch {
-    return null;
+    return { available: false, data: null };
   }
 }
 
+export async function getContent(type: ContentType) {
+  const routes: Record<ContentType, string> = {
+    COMPANY: "/company", PAGE: "/site/pages", SERVICE: "/services", PROJECT: "/projects",
+    EQUIPMENT: "/equipment", CERTIFICATE: "/certificates", PARTNER: "/partners", NEWS: "/news", JOB: "/jobs", MENU: "/site/menu",
+  };
+  const result = await get<SiteContent[]>(`/api/v1${routes[type]}`);
+  return result.available ? result.data ?? [] : snapshot[type] ?? [];
+}
+
+export async function getStaticContentParams(type: ContentType, parameterName: "slug" | "id" = "slug") {
+  const rows = await getContent(type);
+  const params = rows.map((item) => ({ [parameterName]: item.slug }));
+  // Next's static export requires one generated route even for an empty dataset.
+  // The reserved route resolves to notFound() and is never shown as business content.
+  return params.length ? params : [{ [parameterName]: "__no-public-content__" }];
+}
+
 export async function getMenu() {
-  return (await get<MenuItem[]>("/api/v1/site/menu")) ?? [];
+  const items = await getContent("MENU") as MenuItem[];
+  return items.sort((left, right) => Number(left.content.sortOrder ?? 999) - Number(right.content.sortOrder ?? 999));
 }
 
-export async function getNews() {
-  return (await get<NewsItem[]>("/api/v1/news")) ?? [];
+export async function getCompany() {
+  const items = await getContent("COMPANY");
+  return items[0] ?? null;
 }
 
-export async function getNewsDetail(id: string) {
-  return get<NewsDetail>(`/api/v1/news/${encodeURIComponent(id)}`);
-}
-
-export async function getCertificates() {
-  return (await get<Certificate[]>("/api/v1/certificates")) ?? [];
-}
-
-export async function getBanners() {
-  return (await get<Banner[]>("/api/v1/banners")) ?? [];
-}
-
-export async function getContentPage(action: string) {
-  return get<ContentPage>(`/api/v1/site/pages/${encodeURIComponent(action)}`);
+export async function getContentBySlug(type: "PAGE" | "SERVICE" | "PROJECT" | "EQUIPMENT" | "NEWS" | "JOB", slug: string) {
+  const route: Record<typeof type, string> = {
+    PAGE: "/site/pages", SERVICE: "/services", PROJECT: "/projects", EQUIPMENT: "/equipment", NEWS: "/news", JOB: "/jobs",
+  };
+  const result = await get<SiteContent>(`/api/v1${route[type]}/${encodeURIComponent(slug)}`);
+  if (result.available) return result.data;
+  return (snapshot[type] ?? []).find((item) => item.slug === slug) ?? null;
 }

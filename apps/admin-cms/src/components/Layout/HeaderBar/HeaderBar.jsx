@@ -50,7 +50,7 @@ import {
   saveStoredNotifications,
 } from "../../../utils/notificationStorage";
 import "./HeaderBar.css";
-import authLogo from "../../../auth/logo.png";
+import authLogo from "../../../auth/ta-logo.svg";
 
 const { Header } = Layout;
 const { Text } = Typography;
@@ -490,14 +490,14 @@ const HeaderBar = ({ isCollapsed }) => {
           <div className="header-logo-section" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <img src={authLogo} alt="Logo" style={{ height: "65px", width: "65px", objectFit: "contain" }} />
             <Text strong style={{ fontSize: "18px", whiteSpace: "nowrap", color: "var(--primary-color)" }}>
-              <span style={{ color: "#ff4d4f" }}>SOF</span> CMS
+              CMS
             </Text>
             <span style={{ color: "#d9d9d9", margin: "0 8px" }}>|</span>
           </div>
         )}
         <div className={`drag-region ${hasOverlay ? "no-drag" : ""}`}>
           <Text strong style={{ fontSize: "16px", color: "var(--primary-color)" }}>
-            Hệ Thống Quản Trị Nội Dung Website - <span style={{ color: "#ff4d4f" }}>SOF</span>
+            CMS - Hệ thống quản trị nội dung website
           </Text>
         </div>
       </div>

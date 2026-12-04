@@ -1,8 +1,8 @@
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { getMenu } from "@/lib/api";
+import { getCompany, getMenu } from "@/lib/api";
 
 export default async function SiteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const menu = await getMenu();
-  return <><SiteHeader menu={menu} /><main>{children}</main><SiteFooter /></>;
+  const [menu, company] = await Promise.all([getMenu(), getCompany()]);
+  return <><SiteHeader menu={menu} company={company} /><main>{children}</main><SiteFooter company={company} /></>;
 }

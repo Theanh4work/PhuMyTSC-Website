@@ -539,7 +539,7 @@ const ThongTinCaNhan = () => {
                         label="Mã công ty / Company code"
                         rules={[{ required: true, message: 'Nhập mã công ty!' }]}
                       >
-                        <Input placeholder="Ví dụ: SOF, ELH" prefix={<User size={14} style={{ opacity: 0.5 }} />} />
+                        <Input placeholder="Ví dụ: TA, ELH" prefix={<User size={14} style={{ opacity: 0.5 }} />} />
                       </Form.Item>
                     </Col>
                     <Col xs={24} sm={12}>
@@ -548,7 +548,7 @@ const ThongTinCaNhan = () => {
                         label="Tên viết tắt / Thương hiệu"
                         rules={[{ required: true, message: 'Nhập tên viết tắt!' }]}
                       >
-                        <Input placeholder="Ví dụ: SOF" />
+                        <Input placeholder="Ví dụ: TA" />
                       </Form.Item>
                     </Col>
                     <Col xs={24}>
@@ -557,7 +557,7 @@ const ThongTinCaNhan = () => {
                         label="Tên công ty"
                         rules={[{ required: true, message: 'Nhập tên công ty!' }]}
                       >
-                        <Input placeholder="Ví dụ: Công ty TNHH SOF" />
+                        <Input placeholder="Ví dụ: Công ty TNHH TA" />
                       </Form.Item>
                     </Col>
                     <Col xs={24}>
@@ -565,7 +565,7 @@ const ThongTinCaNhan = () => {
                         name="lv006"
                         label="Tên pháp lý / Legal name"
                       >
-                        <Input placeholder="Ví dụ: Công ty TNHH SOF" />
+                        <Input placeholder="Ví dụ: Công ty TNHH TA" />
                       </Form.Item>
                     </Col>
                     <Col xs={24}>
@@ -662,7 +662,7 @@ const ThongTinCaNhan = () => {
                     label="Địa chỉ Website"
                     rules={[{ required: true, message: 'Nhập website!' }]}
                   >
-                    <Input placeholder="Ví dụ: https://www.sof.com.vn" prefix={<Globe size={14} style={{ opacity: 0.5 }} />} />
+                    <Input placeholder="Ví dụ: https://www.ta.com.vn" prefix={<Globe size={14} style={{ opacity: 0.5 }} />} />
                   </Form.Item>
                 </Col>
                 <Col xs={24} sm={12} md={12}>

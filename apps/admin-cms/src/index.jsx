@@ -8,6 +8,8 @@ import App from './App';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { AuthProvider } from './contexts/AuthContext';
 import { CartProvider } from './contexts/CartContext';
+import SiteAdminApp from './siteAdmin/SiteAdminApp';
+import { isElectron } from './utils/environment';
 import './styles/index.css';
 
 const queryClient = new QueryClient({
@@ -23,7 +25,11 @@ const queryClient = new QueryClient({
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
-root.render(
+// Browser deployments serve the Spring-backed website CMS by default.
+// Keep the legacy SOF/ERP login inside its Electron desktop runtime only.
+const isNewWebsiteCms = !isElectron || window.location.hash.startsWith('#/site-admin');
+
+root.render(isNewWebsiteCms ? <ConfigProvider locale={viVN}><SiteAdminApp /></ConfigProvider> :
   // <React.StrictMode>
     <HashRouter
       future={{

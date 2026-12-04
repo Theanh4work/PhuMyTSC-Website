@@ -1,12 +1,12 @@
 {
-  "short_name": "SOF CMS",
-  "name": "SOF CMS - Hệ thống quản trị nội dung Website",
-  "description": "SOF CMS - Hệ thống quản trị nội dung Website",
+  "short_name": "TA CMS",
+  "name": "CMS - Hệ thống quản trị nội dung website",
+  "description": "TA - Hệ thống quản trị nội dung website",
   "icons": [
     {
-      "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "ta-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ],
   "start_url": ".",

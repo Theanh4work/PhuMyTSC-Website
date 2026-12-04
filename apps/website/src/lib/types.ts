@@ -1,33 +1,26 @@
-export type MenuItem = {
-  id: number;
-  label: string;
-  href: string;
-  children: MenuItem[];
-};
+export type ContentData = Record<string, unknown>;
 
-export type NewsItem = {
+export type SiteContent = {
   id: number;
+  contentType: string;
+  slug: string;
   title: string;
-  summary: string;
+  summary: string | null;
+  content: ContentData;
+  status: "DRAFT" | "PUBLISHED" | "ARCHIVED";
+  verificationStatus: "PENDING" | "VERIFIED" | "REJECTED";
+  visibility: "PUBLIC" | "INTERNAL";
   publishedAt: string | null;
-  category: string | null;
-  imageUrl: string | null;
 };
 
-export type NewsDetail = NewsItem & { bodyHtml: string };
+export type MenuItem = SiteContent & { content: ContentData & { href?: string; sortOrder?: number } };
 
-export type Certificate = {
-  id: number;
-  name: string;
-  issuer: string | null;
-  description: string | null;
-  imageUrl: string | null;
-};
+export function contentString(item: SiteContent | null | undefined, key: string): string {
+  const value = item?.content?.[key];
+  return typeof value === "string" ? value : "";
+}
 
-export type Banner = { id: number; title: string; description: string | null; imageUrl: string | null; href: string | null };
-
-export type ContentPage = {
-  action: string;
-  title: string;
-  items: Array<{ id: number; title: string; summary: string; bodyHtml: string; imageUrl: string | null }>;
-};
+export function contentNumber(item: SiteContent | null | undefined, key: string): number | null {
+  const value = item?.content?.[key];
+  return typeof value === "number" && Number.isFinite(value) ? value : null;
+}

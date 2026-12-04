@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
-import { getNews } from "@/lib/api";
-import { NewsCard } from "@/components/news-card";
+import { getContent } from "@/lib/api";
+import { NewsExplorer } from "@/components/news-explorer";
 
-export const metadata: Metadata = { title: "Tin tức" };
-
+export const metadata: Metadata = { title: "Tin tức & hoạt động" };
 export default async function NewsPage() {
-  const news = await getNews();
-  return <><section className="page-hero"><div className="container"><div className="eyebrow">PHU MY TSC · MEDIA</div><h1>Tin tức & hoạt động</h1><p>Cập nhật từ hệ thống nội dung của Phú Mỹ.</p></div></section><section className="section"><div className="container news-grid">{news.map((item) => <NewsCard key={item.id} item={item} />)}{news.length === 0 && <p className="empty-state">Chưa có bài viết được cấu hình để hiển thị.</p>}</div></section></>;
+  const news = await getContent("NEWS");
+  return <><section className="page-hero"><div className="container"><div className="eyebrow">TIN TỨC</div><h1>Tin tức & hoạt động</h1><p>Tìm kiếm và lọc các bài viết, album hoạt động của Phú Mỹ TSC.</p></div></section><section className="section"><NewsExplorer items={news} /></section></>;
 }

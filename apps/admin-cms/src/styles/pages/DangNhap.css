@@ -129,6 +129,34 @@
   opacity: 0.3;
 }
 
+.ta-login-brand-panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  color: #155e9a;
+  text-align: center;
+}
+
+.ta-login-brand-panel img {
+  width: clamp(120px, 18vw, 220px);
+  height: auto;
+  filter: drop-shadow(0 16px 24px rgba(21, 94, 154, 0.18));
+}
+
+.ta-login-brand-panel strong {
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: 0.12em;
+}
+
+.ta-login-brand-panel span {
+  color: #526579;
+  font-size: clamp(14px, 1.7vw, 20px);
+}
+
 .login-intro-content {
   position: relative;
   z-index: 2;
