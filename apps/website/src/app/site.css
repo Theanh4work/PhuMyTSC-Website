@@ -269,6 +269,9 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .copyright{font-size:13px;line-height:1.6;color:#aab6c3}
 @media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
 @media(max-width:580px){.footer-grid{grid-template-columns:1fr;gap:26px}.footer-brand{font-size:19px}.footer-grid h2{margin-bottom:12px}.footer-map{height:210px}}
+.footer-grid a{border-bottom:1px solid transparent;text-decoration:none;transition:color .18s ease,border-color .18s ease,transform .18s ease}
+.footer-grid a:hover,.footer-grid a:focus-visible{color:#ffad62!important;border-bottom-color:var(--orange);text-decoration:none;transform:translateX(3px)}
+.footer-grid a:focus-visible{outline:2px solid var(--orange);outline-offset:4px;border-radius:2px}
 
 /* Main navigation hover treatment: soft highlight with an orange underline. */
 .site-header .main-nav>a.nav-item:not(.nav-contact):hover,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible{position:relative;background:#fff5eb!important;color:#a95612!important;box-shadow:none!important;outline:none}
