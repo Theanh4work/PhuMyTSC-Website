@@ -1,8 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { CmsImage } from "@/components/cms-image";
 import { getCompany, getContent, getContentBySlug } from "@/lib/api";
 import { contentString } from "@/lib/types";
 import { HomeContentCarousel } from "@/components/home-content-carousel";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default async function HomePage() {
   const [company, home, services, projects, equipment, certificates, news] = await Promise.all([

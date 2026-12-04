@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import "./site.css";
 
-const siteTitle = "Phú Mỹ TSC | Engineering & Services";
+const siteTitle = "Phú Mỹ TSC | Khảo sát · Thí nghiệm · Tư vấn kỹ thuật";
 const siteDescription = "Khảo sát xây dựng, thí nghiệm chuyên ngành và tư vấn kỹ thuật công trình.";
-const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://phumytsc-website.pages.dev");
+const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.phumytsc.vn/");
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
