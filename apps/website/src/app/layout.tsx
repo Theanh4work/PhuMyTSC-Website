@@ -1,9 +1,29 @@
 import type { Metadata } from "next";
 import "./site.css";
 
+const siteTitle = "Phú Mỹ TSC | Engineering & Services";
+const siteDescription = "Khảo sát xây dựng, thí nghiệm chuyên ngành và tư vấn kỹ thuật công trình.";
+const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://phumytsc-website.pages.dev");
+
 export const metadata: Metadata = {
-  title: { default: "Phú Mỹ TSC | Engineering & Services", template: "%s | Phú Mỹ TSC" },
-  description: "Khảo sát xây dựng, thí nghiệm chuyên ngành và tư vấn kỹ thuật công trình.",
+  metadataBase: siteUrl,
+  applicationName: "Phú Mỹ TSC",
+  title: { default: siteTitle, template: "%s | Phú Mỹ TSC" },
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    locale: "vi_VN",
+    siteName: "Phú Mỹ TSC",
+    url: siteUrl.toString(),
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  robots: { index: true, follow: true },
   icons: {
     icon: "/logo-phumy-tsc.png",
     shortcut: "/logo-phumy-tsc.png",
