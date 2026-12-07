@@ -13,7 +13,7 @@ const modules = [
   {type:"CERTIFICATE",label:"Chứng chỉ & pháp lý",roles:["ADMIN","PROJECT_MANAGER"],fields:[["certificateNumber","Số hiệu"],["issuingAuthority","Cơ quan cấp"],["issueDate","Ngày cấp","date"],["expiryDate","Ngày hết hạn","date"],["scope","Phạm vi","long"],["coverImageUrl","Ảnh R2"]]},
   {type:"PARTNER",label:"Đối tác",roles:["ADMIN","CONTENT_EDITOR"],fields:[["website","Website"],["description","Mô tả","long"],["logoUrl","Logo R2"]]},
   {type:"NEWS",label:"Tin tức",roles:["ADMIN","CONTENT_EDITOR"],fields:[["category","Danh mục"],["publishedAt","Ngày xuất bản","date"],["coverImageUrl","Ảnh bìa R2"],["galleryImages","Bộ ảnh (JSON)","json"],["bodyHtml","Nội dung HTML","long"]]},
-  {type:"JOB",label:"Tuyển dụng",roles:["ADMIN","HR"],fields:[["department","Phòng ban"],["location","Địa điểm"],["employmentType","Hình thức"],["quantity","Số lượng","number"],["deadline","Hạn ứng tuyển","date"],["description","Mô tả","long"],["requirements","Yêu cầu","long"],["benefits","Quyền lợi","long"]]},
+  {type:"JOB",label:"Tuyển dụng",roles:["ADMIN","HR"],fields:[["department","Phòng ban"],["location","Địa điểm"],["employmentType","Hình thức"],["quantity","Số lượng"],["salary","Mức lương"],["otherIncome","Thu nhập khác","long"],["deadline","Hạn ứng tuyển","date"],["imageUrl","Ảnh tuyển dụng (URL R2)"],["contactName","Người liên hệ"],["contactPhone","Điện thoại liên hệ"],["description","Mô tả","long"],["requirements","Yêu cầu","long"],["benefits","Quyền lợi","long"]]},
   {type:"MENU",label:"Menu website",roles:["ADMIN","CONTENT_EDITOR"],fields:[["href","Đường dẫn"],["sortOrder","Thứ tự","number"]]},
 ];
 const roles = ["ADMIN","CONTENT_EDITOR","PROJECT_MANAGER","HR","VIEWER"];

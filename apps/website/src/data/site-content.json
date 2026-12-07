@@ -2166,5 +2166,56 @@
       "updatedAt": "2026-12-02T16:06:19Z"
     }
   ],
-  "JOB": []
+  "JOB": [
+    {
+      "id": 9001,
+      "contentType": "JOB",
+      "slug": "ky-thuat-vien-thi-nghiem-hien-truong",
+      "title": "Kỹ thuật viên thí nghiệm – hiện trường địa chất",
+      "summary": "Tuyển 10–15 kỹ thuật viên làm công tác khảo sát tại công trường và thí nghiệm địa kỹ thuật tại phòng lab. Mức lương thỏa thuận từ 9–18 triệu đồng/tháng.",
+      "content": {
+        "department": "Phòng thí nghiệm & Khảo sát",
+        "location": "TP. Hồ Chí Minh và công trình theo dự án",
+        "quantity": "10–15",
+        "salary": "Thỏa thuận, từ 9–18 triệu đồng/tháng",
+        "otherIncome": "Theo năng lực và hiệu quả công việc; có phụ cấp khi làm việc tại công trường.",
+        "imageUrl": "/jobs/ky-thuat-vien-thi-nghiem-hien-truong.webp",
+        "contactName": "Anh Khanh",
+        "contactPhone": "0965.883.388",
+        "description": "<h3>Công việc tại hiện trường và công trường</h3><ul><li>Giám sát, theo dõi công tác khoan khảo sát địa chất; lấy mẫu đất, đá ngoài hiện trường.</li><li>Tham gia thí nghiệm địa kỹ thuật và kiểm định chất lượng công trình ngoài hiện trường.</li><li>Lập báo cáo ngày, ghi chép nhật ký khảo sát ngoài hiện trường.</li></ul><h3>Công việc tại phòng thí nghiệm LAS-XD hoặc lab chuyên ngành</h3><ul><li>Thực hiện thí nghiệm cơ lý đất, vật liệu xây dựng trong phòng.</li><li>Kiểm tra, bảo dưỡng trang thiết bị thí nghiệm.</li><li>Ghi chép, tổng hợp số liệu và kết quả thí nghiệm.</li></ul>",
+        "requirements": "<ul><li>Trung cấp hoặc cao đẳng các ngành Địa chất, Địa kỹ thuật, Xây dựng, Giao thông, Dầu khí hoặc ngành xây dựng liên quan.</li><li>Ứng viên tốt nghiệp PTTH có thể được đào tạo.</li><li>Không yêu cầu kinh nghiệm; công ty có chính sách đào tạo, bồi dưỡng.</li></ul>",
+        "benefits": "<ul><li>Đóng BHXH, BHTN, BHYT.</li><li>Hỗ trợ đi lại và hỗ trợ đào tạo.</li><li>Thu nhập khác theo năng lực, hiệu quả công việc và phụ cấp khi làm việc tại công trường.</li></ul><p>Văn phòng tại số 740/1 đường Bình Giã, Phường Rạch Dừa, TP. Hồ Chí Minh; chi nhánh miền Bắc tại số 16 Ngõ 236 Lê Trọng Tấn, Phường Phương Liệt, TP. Hà Nội. Địa điểm dự án linh hoạt theo công việc, gồm TP. Hồ Chí Minh, Đồng Nai, Hà Nội và các tỉnh lân cận.</p>"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Ấn phẩm tuyển dụng kỹ thuật viên địa chất do công ty cung cấp",
+      "publishedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "id": 9002,
+      "contentType": "JOB",
+      "slug": "ky-su-dia-chat-cong-trinh",
+      "title": "Kỹ sư địa chất công trình",
+      "summary": "Tuyển 10–15 kỹ sư địa chất công trình, tham gia khảo sát, thí nghiệm địa kỹ thuật và quản lý công tác tại dự án. Mức lương thỏa thuận từ 15–30 triệu đồng/tháng.",
+      "content": {
+        "department": "Khảo sát địa chất",
+        "location": "TP. Hồ Chí Minh và công trình theo dự án",
+        "quantity": "10–15",
+        "salary": "Thỏa thuận, từ 15–30 triệu đồng/tháng",
+        "otherIncome": "Theo năng lực và hiệu quả công việc; có phụ cấp khi làm việc tại công trường.",
+        "imageUrl": "/jobs/ky-su-dia-chat.webp",
+        "contactName": "Anh Khanh",
+        "contactPhone": "0965.883.388",
+        "description": "<ul><li>Lập phương án, tổ chức và giám sát công tác khảo sát địa chất công trình.</li><li>Tổ chức, tham gia công tác thí nghiệm địa kỹ thuật và kiểm định chất lượng công trình ngoài hiện trường.</li><li>Quản lý nhân lực, thiết bị và tiến độ thực hiện các dự án.</li><li>Tổng hợp, xử lý số liệu thí nghiệm hiện trường và trong phòng.</li><li>Lập nhiệm vụ, phương án kỹ thuật và báo cáo kết quả khảo sát địa chất công trình.</li><li>Phối hợp thực hiện thí nghiệm thu khối lượng, bàn giao sản phẩm cho khách hàng, chủ đầu tư và đối tác.</li></ul>",
+        "requirements": "<ul><li>Tốt nghiệp đại học chuyên ngành Địa chất công trình, Địa kỹ thuật hoặc các ngành kỹ thuật xây dựng liên quan.</li><li>Thành thạo AutoCAD, phần mềm chuyên ngành địa kỹ thuật/địa chất và tin học văn phòng.</li><li>Siêng năng, cẩn thận, trung thực, có trách nhiệm và chịu được áp lực công việc; sẵn sàng đi công tác xa.</li><li>Không yêu cầu kinh nghiệm; công ty có chính sách đào tạo, bồi dưỡng.</li></ul>",
+        "benefits": "<ul><li>Đóng BHXH, BHTN, BHYT.</li><li>Hỗ trợ đi lại và hỗ trợ đào tạo.</li><li>Thu nhập khác theo năng lực, hiệu quả công việc và phụ cấp khi làm việc tại công trường.</li></ul><p>Văn phòng tại số 740/1 đường Bình Giã, Phường Rạch Dừa, TP. Hồ Chí Minh; chi nhánh tại số 16 Ngõ 236 Lê Trọng Tấn, Phường Phương Liệt, TP. Hà Nội. Địa điểm dự án linh hoạt theo công việc tại TP. Hồ Chí Minh, Đồng Nai, Hà Nội và các tỉnh lân cận. Thời gian làm việc theo quy định và tính chất công việc; trao đổi cụ thể khi phỏng vấn.</p>"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Ấn phẩm tuyển dụng kỹ sư địa chất do công ty cung cấp",
+      "publishedAt": "2026-12-07T00:00:00Z"
+    }
+  ]
 }

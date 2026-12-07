@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ContentPagination, PAGE_SIZE } from "@/components/content-pagination";
 import { FilterTabs } from "@/components/filter-tabs";
 import { contentString, type SiteContent } from "@/lib/types";
@@ -35,9 +36,11 @@ export function JobExplorer({ items }: { items: SiteContent[] }) {
       <FilterTabs label="Lọc việc làm theo nhóm" options={jobGroups} value={group} onChange={updateGroup} />
       <p className="filter-result-count">{filtered.length} vị trí</p>
     </div>
-    <div className="container news-grid">{visibleItems.map((job) => <article className="service-card job-card" key={job.id}>
+    <div className="container news-grid job-grid">{visibleItems.map((job) => <article className="service-card job-card" key={job.id}>
+      {contentString(job, "imageUrl") && <Link className="job-card-poster" href={`/tuyen-dung/${job.slug}`} aria-label={`Xem tin ${job.title}`}><Image src={contentString(job, "imageUrl")} alt={`Thông tin tuyển dụng ${job.title}`} width={854} height={1280} unoptimized /></Link>}
       <div className="job-card-copy"><div className="eyebrow">{contentString(job, "department") || jobGroup(job)}{contentString(job, "location") && ` · ${contentString(job, "location")}`}</div>
       <h2><Link href={`/tuyen-dung/${job.slug}`}>{job.title}</Link></h2><p>{job.summary}</p>
+      <div className="job-card-facts">{contentString(job, "quantity") && <span>{contentString(job, "quantity")} vị trí</span>}{contentString(job, "salary") && <span>{contentString(job, "salary")}</span>}</div>
       <Link className="text-link" href={`/tuyen-dung/${job.slug}`}>XEM VỊ TRÍ ↗</Link></div>
     </article>)}{filtered.length === 0 && <p className="empty-state">{items.length === 0 ? "Hiện chưa có tin tuyển dụng đã xác minh và xuất bản." : "Không tìm thấy vị trí phù hợp."}</p>}</div>
     <div className="container"><ContentPagination page={page} pageCount={pageCount} totalItems={filtered.length} onPageChange={setPage} /></div>
