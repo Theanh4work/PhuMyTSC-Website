@@ -1393,8 +1393,9 @@
         "technicalSpecs": "Cần bổ sung dải đo, độ chia (ví dụ 0,01 mm hoặc 0,001 mm), kiểu chân đo và tình trạng hiệu chuẩn.",
         "verificationNote": "Chưa có thông số từng đồng hồ",
         "imagePlaceholderLabel": "Đồng hồ so",
-        "coverImageAlt": "Đồng hồ so",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Đồng hồ so là dụng cụ đo chuyển vị và biến dạng nhỏ, thường được lắp trên khung thí nghiệm để theo dõi độ lún, độ võng hoặc hành trình dịch chuyển.</p><h2>Chức năng / nguyên lý</h2><p>Đầu đo tiếp xúc với bề mặt cần đo; chuyển vị cơ học được khuếch đại qua cơ cấu bánh răng và hiển thị trên mặt số.</p><h2>Ứng dụng</h2><p>Đo biến dạng mẫu đất, theo dõi lún, kiểm tra chuyển vị trong các thí nghiệm cơ lý và thí nghiệm tải trọng.</p>"
+        "coverImageAlt": "Đồng hồ so — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Đồng hồ so là dụng cụ đo chuyển vị và biến dạng nhỏ, thường được lắp trên khung thí nghiệm để theo dõi độ lún, độ võng hoặc hành trình dịch chuyển.</p><h2>Chức năng / nguyên lý</h2><p>Đầu đo tiếp xúc với bề mặt cần đo; chuyển vị cơ học được khuếch đại qua cơ cấu bánh răng và hiển thị trên mặt số.</p><h2>Ứng dụng</h2><p>Đo biến dạng mẫu đất, theo dõi lún, kiểm tra chuyển vị trong các thí nghiệm cơ lý và thí nghiệm tải trọng.</p>",
+        "coverImageUrl": "/equipment/dong-ho-so.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1460,8 +1461,9 @@
         "technicalSpecs": "Danh mục ghi tải trọng danh định 300 tấn. Cần bổ sung hành trình piston, áp suất làm việc, đường kính piston, loại bơm và chứng chỉ kiểm định.",
         "verificationNote": "Xác nhận được tải trọng danh định theo danh mục; cần hồ sơ kiểm định",
         "imagePlaceholderLabel": "Kích thủy lực 300 tấn",
-        "coverImageAlt": "Kích thủy lực 300 tấn",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Kích thủy lực 300 tấn tạo lực nâng hoặc lực nén lớn thông qua áp suất dầu, thường được sử dụng trong các hệ thống thí nghiệm tải trọng tĩnh.</p><h2>Chức năng / nguyên lý</h2><p>Áp suất dầu tác động lên piston tạo lực dọc trục; lực thực tế cần được kiểm soát bằng đồng hồ áp lực hoặc load cell đã hiệu chuẩn.</p><h2>Ứng dụng</h2><p>Tạo tải trong thí nghiệm nén tĩnh cọc, thử tải kết cấu và các công việc nâng – kích chuyên dụng.</p>"
+        "coverImageAlt": "Kích thủy lực 300 tấn — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Kích thủy lực 300 tấn tạo lực nâng hoặc lực nén lớn thông qua áp suất dầu, thường được sử dụng trong các hệ thống thí nghiệm tải trọng tĩnh.</p><h2>Chức năng / nguyên lý</h2><p>Áp suất dầu tác động lên piston tạo lực dọc trục; lực thực tế cần được kiểm soát bằng đồng hồ áp lực hoặc load cell đã hiệu chuẩn.</p><h2>Ứng dụng</h2><p>Tạo tải trong thí nghiệm nén tĩnh cọc, thử tải kết cấu và các công việc nâng – kích chuyên dụng.</p>",
+        "coverImageUrl": "/equipment/kich-thuy-luc-300-tan.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -2038,8 +2040,9 @@
         "technicalSpecs": "Danh mục xác nhận động cơ diesel 10,5 kW. Cần bổ sung đường kính khoan, độ sâu tối đa, tốc độ quay, hành trình cấp cần và phương thức lấy mẫu.",
         "verificationNote": "Chỉ xác nhận được công suất động cơ từ danh mục",
         "imagePlaceholderLabel": "Máy khoan XY-1 gắn động cơ diesel 10.5kw",
-        "coverImageAlt": "Máy khoan XY-1 gắn động cơ diesel 10.5kw",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy khoan địa chất XY-1 sử dụng động cơ diesel công suất 10,5 kW, phục vụ khoan thăm dò và khảo sát địa chất công trình.</p><h2>Chức năng / nguyên lý</h2><p>Động cơ truyền công suất đến cụm quay và cơ cấu cấp cần khoan; dụng cụ khoan phá đất đá và hỗ trợ thu hồi mẫu theo phương án khoan.</p><h2>Ứng dụng</h2><p>Khoan lỗ khảo sát, lấy mẫu đất đá và phục vụ khảo sát địa chất nền móng.</p>"
+        "coverImageAlt": "Máy khoan XY-1 gắn động cơ diesel 10.5 kW — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy khoan địa chất XY-1 sử dụng động cơ diesel công suất 10,5 kW, phục vụ khoan thăm dò và khảo sát địa chất công trình.</p><h2>Chức năng / nguyên lý</h2><p>Động cơ truyền công suất đến cụm quay và cơ cấu cấp cần khoan; dụng cụ khoan phá đất đá và hỗ trợ thu hồi mẫu theo phương án khoan.</p><h2>Ứng dụng</h2><p>Khoan lỗ khảo sát, lấy mẫu đất đá và phục vụ khảo sát địa chất nền móng.</p>",
+        "coverImageUrl": "/equipment/ii-03-xy-1-diesel-10-5-kw.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -2070,8 +2073,9 @@
         "technicalSpecs": "Danh mục ghi động cơ 12,5 kW và phụ kiện đi kèm. Cần xác nhận độ sâu khoan, đường kính khoan, tốc độ quay, lực nâng và cấu hình cần khoan.",
         "verificationNote": "Chỉ xác nhận được công suất động cơ và phụ kiện từ danh mục",
         "imagePlaceholderLabel": "Máy khoan XY-1A-4 Kinh Thám gắn động cơ diesel 12.5kw (có 1 cần chủ đạo, 1 cuộn tuy ô, 1 hòm phụ tùng theo máy)",
-        "coverImageAlt": "Máy khoan XY-1A-4 Kinh Thám gắn động cơ diesel 12.5kw (có 1 cần chủ đạo, 1 cuộn tuy ô, 1 hòm phụ tùng theo máy)",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy khoan địa chất XY-1A-4 động cơ diesel 12,5 kW, trang bị phụ kiện khoan đồng bộ, phục vụ công tác khoan khảo sát địa chất tại công trường.</p><h2>Chức năng / nguyên lý</h2><p>Cụm truyền động quay cần khoan kết hợp bộ cấp cần và phụ kiện khoan để tạo lỗ khoan, thu hồi mẫu và ghi nhận địa tầng.</p><h2>Ứng dụng</h2><p>Khoan khảo sát địa chất công trình, lấy mẫu phục vụ thí nghiệm và lập báo cáo khảo sát nền móng.</p>"
+        "coverImageAlt": "Máy khoan XY-1A-4 Kinh Thám gắn động cơ diesel 12.5 kW — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy khoan địa chất XY-1A-4 động cơ diesel 12,5 kW, trang bị phụ kiện khoan đồng bộ, phục vụ công tác khoan khảo sát địa chất tại công trường.</p><h2>Chức năng / nguyên lý</h2><p>Cụm truyền động quay cần khoan kết hợp bộ cấp cần và phụ kiện khoan để tạo lỗ khoan, thu hồi mẫu và ghi nhận địa tầng.</p><h2>Ứng dụng</h2><p>Khoan khảo sát địa chất công trình, lấy mẫu phục vụ thí nghiệm và lập báo cáo khảo sát nền móng.</p>",
+        "coverImageUrl": "/equipment/ii-04-xy-1a-4-diesel-12-5-kw.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -2102,8 +2106,9 @@
         "technicalSpecs": "Cần bổ sung chiều dài cáp, độ chia, độ chính xác, loại đầu dò và model.",
         "verificationNote": "Chưa có model",
         "imagePlaceholderLabel": "Dụng cụ đo mực nước ngầm",
-        "coverImageAlt": "Dụng cụ đo mực nước ngầm",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Dụng cụ đo mực nước ngầm dùng xác định độ sâu mực nước trong lỗ khoan hoặc ống quan trắc, hỗ trợ đánh giá điều kiện thủy địa chất tại khu vực khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Đầu dò điện tiếp xúc với mặt nước phát tín hiệu âm thanh/ánh sáng; chiều dài cáp đã thả được đọc để xác định độ sâu mực nước.</p><h2>Ứng dụng</h2><p>Khảo sát nước ngầm, theo dõi biến động mực nước và phục vụ đánh giá điều kiện thi công móng, hố đào.</p>"
+        "coverImageAlt": "Dụng cụ đo mực nước ngầm — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Dụng cụ đo mực nước ngầm dùng xác định độ sâu mực nước trong lỗ khoan hoặc ống quan trắc, hỗ trợ đánh giá điều kiện thủy địa chất tại khu vực khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Đầu dò điện tiếp xúc với mặt nước phát tín hiệu âm thanh/ánh sáng; chiều dài cáp đã thả được đọc để xác định độ sâu mực nước.</p><h2>Ứng dụng</h2><p>Khảo sát nước ngầm, theo dõi biến động mực nước và phục vụ đánh giá điều kiện thi công móng, hố đào.</p>",
+        "coverImageUrl": "/equipment/ii-07-water-level-meter-ch-a-ghi-model.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -2134,8 +2139,9 @@
         "technicalSpecs": "Cần xác nhận model, số kênh, dải dòng/điện áp, độ chính xác, sơ đồ Wenner/Schlumberger hỗ trợ và số điện cực.",
         "verificationNote": "Chưa có model",
         "imagePlaceholderLabel": "Máy đo điện trở của đất",
-        "coverImageAlt": "Máy đo điện trở của đất",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy đo điện trở suất đất phục vụ khảo sát sự phân bố điện trở suất theo chiều sâu và theo mặt bằng, hỗ trợ nhận diện các lớp đất đá và điều kiện địa chất.</p><h2>Chức năng / nguyên lý</h2><p>Thiết bị cấp dòng điện qua các điện cực và đo hiệu điện thế giữa các điện cực; từ đó tính điện trở suất biểu kiến theo sơ đồ bố trí điện cực.</p><h2>Ứng dụng</h2><p>Khảo sát địa vật lý, tìm kiếm tầng chứa nước, phân vùng địa chất và đánh giá điều kiện nền đất.</p>"
+        "coverImageAlt": "Máy đo điện trở của đất — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy đo điện trở suất đất phục vụ khảo sát sự phân bố điện trở suất theo chiều sâu và theo mặt bằng, hỗ trợ nhận diện các lớp đất đá và điều kiện địa chất.</p><h2>Chức năng / nguyên lý</h2><p>Thiết bị cấp dòng điện qua các điện cực và đo hiệu điện thế giữa các điện cực; từ đó tính điện trở suất biểu kiến theo sơ đồ bố trí điện cực.</p><h2>Ứng dụng</h2><p>Khảo sát địa vật lý, tìm kiếm tầng chứa nước, phân vùng địa chất và đánh giá điều kiện nền đất.</p>",
+        "coverImageUrl": "/equipment/ii-08-earth-resistivity-meter-ch-a-ghi-model.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -2166,8 +2172,9 @@
         "technicalSpecs": "Cần bổ sung hãng/model, loại nguồn phát, số kênh đầu thu, khoảng đo, dải tần, độ sâu làm việc và phần mềm xử lý.",
         "verificationNote": "Chưa có model",
         "imagePlaceholderLabel": "Máy đo địa chấn hố khoan",
-        "coverImageAlt": "Máy đo địa chấn hố khoan",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống đo địa chấn hố khoan ghi nhận thời gian truyền sóng địa chấn trong đất đá, phục vụ xác định vận tốc truyền sóng và đặc trưng động lực học của nền.</p><h2>Chức năng / nguyên lý</h2><p>Nguồn phát tạo xung địa chấn; đầu thu đặt trong hố khoan ghi nhận sóng P/S theo chiều sâu để xử lý vận tốc truyền sóng.</p><h2>Ứng dụng</h2><p>Khảo sát địa chấn hố khoan, đánh giá phân lớp nền, xác định vận tốc sóng và hỗ trợ phân loại nền đất phục vụ thiết kế.</p>"
+        "coverImageAlt": "Máy đo địa chấn hố khoan — ảnh thiết bị cung cấp trong yêu cầu",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống đo địa chấn hố khoan ghi nhận thời gian truyền sóng địa chấn trong đất đá, phục vụ xác định vận tốc truyền sóng và đặc trưng động lực học của nền.</p><h2>Chức năng / nguyên lý</h2><p>Nguồn phát tạo xung địa chấn; đầu thu đặt trong hố khoan ghi nhận sóng P/S theo chiều sâu để xử lý vận tốc truyền sóng.</p><h2>Ứng dụng</h2><p>Khảo sát địa chấn hố khoan, đánh giá phân lớp nền, xác định vận tốc sóng và hỗ trợ phân loại nền đất phục vụ thiết kế.</p>",
+        "coverImageUrl": "/equipment/ii-09-downhole-borehole-seismic-system-ch-a-ghi-model.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
