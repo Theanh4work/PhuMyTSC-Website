@@ -2005,6 +2005,111 @@
   "PARTNER": [],
   "NEWS": [
     {
+      "id": 88,
+      "contentType": "NEWS",
+      "slug": "hinh-anh-du-an-cau-thu-thiem-4",
+      "title": "Hình ảnh khảo sát tại dự án Cầu Thủ Thiêm 4",
+      "summary": "Album hình ảnh tư liệu tại dự án Cầu Thủ Thiêm 4 do công ty cung cấp.",
+      "content": {
+        "category": "Dự án",
+        "bodyHtml": "<p>Album tập hợp hình ảnh tư liệu tại dự án Cầu Thủ Thiêm 4 do công ty cung cấp. Nội dung bài viết giới thiệu hình ảnh; thông tin chi tiết về phạm vi và thời gian thực hiện sẽ được bổ sung sau khi xác nhận.</p>",
+        "coverImageUrl": "/news/thuthiem4-1.webp",
+        "coverImageAlt": "Tư liệu công việc khảo sát tại dự án Cầu Thủ Thiêm 4",
+        "galleryImages": [
+          {
+            "src": "/news/thuthiem4-1.webp",
+            "alt": "Hình ảnh công việc tại dự án Cầu Thủ Thiêm 4"
+          },
+          {
+            "src": "/news/thuthiem4-2.webp",
+            "alt": "Hình ảnh khảo sát và lấy mẫu tại dự án Cầu Thủ Thiêm 4"
+          },
+          {
+            "src": "/news/thuthiem4-3.webp",
+            "alt": "Hình ảnh công trường thuộc dự án Cầu Thủ Thiêm 4"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Hình ảnh dự án Cầu Thủ Thiêm 4 do người dùng cung cấp",
+      "verifiedAt": "2026-12-08T12:00:00+07:00",
+      "publishedAt": "2026-12-08T12:00:00+07:00",
+      "createdAt": "2026-12-08T12:00:00+07:00",
+      "updatedAt": "2026-12-08T12:00:00+07:00"
+    },
+    {
+      "id": 89,
+      "contentType": "NEWS",
+      "slug": "phong-thi-nghiem-van-phong-mien-bac",
+      "title": "Phòng thí nghiệm tại văn phòng miền Bắc",
+      "summary": "Một số hình ảnh thiết bị và không gian phòng thí nghiệm tại văn phòng miền Bắc.",
+      "content": {
+        "category": "Phòng thí nghiệm",
+        "bodyHtml": "<p>Bài viết giới thiệu hình ảnh thiết bị và không gian phòng thí nghiệm tại văn phòng miền Bắc, theo tư liệu do công ty cung cấp. Các thông tin về phạm vi hoạt động và tình trạng chứng nhận được cập nhật riêng theo hồ sơ đã xác minh.</p>",
+        "coverImageUrl": "/news/labmienbac-1.webp",
+        "coverImageAlt": "Thiết bị thí nghiệm tại văn phòng miền Bắc",
+        "galleryImages": [
+          {
+            "src": "/news/labmienbac-1.webp",
+            "alt": "Thiết bị thí nghiệm tại văn phòng miền Bắc"
+          },
+          {
+            "src": "/news/labmienbac-2.webp",
+            "alt": "Thiết bị thí nghiệm chuyên ngành tại phòng thí nghiệm miền Bắc"
+          },
+          {
+            "src": "/news/labmienbac-3.webp",
+            "alt": "Không gian làm việc tại phòng thí nghiệm miền Bắc"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Hình ảnh Phòng TN VP miền Bắc do người dùng cung cấp",
+      "verifiedAt": "2026-12-08T12:00:00+07:00",
+      "publishedAt": "2026-12-08T12:00:00+07:00",
+      "createdAt": "2026-12-08T12:00:00+07:00",
+      "updatedAt": "2026-12-08T12:00:00+07:00"
+    },
+    {
+      "id": 90,
+      "contentType": "NEWS",
+      "slug": "hinh-anh-cao-toc-vinh-thanh-thuy",
+      "title": "Hình ảnh khảo sát cao tốc Vinh – Thanh Thủy",
+      "summary": "Album hình ảnh tư liệu tại dự án cao tốc Vinh – Thanh Thủy do công ty cung cấp.",
+      "content": {
+        "category": "Dự án",
+        "bodyHtml": "<p>Album hình ảnh tư liệu khảo sát tại dự án cao tốc Vinh – Thanh Thủy, do công ty cung cấp. Bài viết tập trung giới thiệu hình ảnh; thông tin chi tiết về phạm vi và thời gian thực hiện sẽ được bổ sung sau khi xác nhận.</p>",
+        "coverImageUrl": "/news/vinhthanhthuy-1.webp",
+        "coverImageAlt": "Hình ảnh khảo sát tại dự án cao tốc Vinh – Thanh Thủy",
+        "galleryImages": [
+          {
+            "src": "/news/vinhthanhthuy-1.webp",
+            "alt": "Hình ảnh công tác khảo sát tại dự án cao tốc Vinh – Thanh Thủy"
+          },
+          {
+            "src": "/news/vinhthanhthuy-2.webp",
+            "alt": "Thiết bị khảo sát tại dự án cao tốc Vinh – Thanh Thủy"
+          },
+          {
+            "src": "/news/vinhthanhthuy-3.webp",
+            "alt": "Tư liệu khảo sát địa chất tại dự án cao tốc Vinh – Thanh Thủy"
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Hình ảnh Vinh–Thanh Thủy do người dùng cung cấp",
+      "verifiedAt": "2026-12-08T12:00:00+07:00",
+      "publishedAt": "2026-12-08T12:00:00+07:00",
+      "createdAt": "2026-12-08T12:00:00+07:00",
+      "updatedAt": "2026-12-08T12:00:00+07:00"
+    },
+    {
       "id": 65,
       "contentType": "NEWS",
       "slug": "hinh-anh-hoat-dong-cong-ty",
