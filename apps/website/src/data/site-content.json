@@ -3448,6 +3448,95 @@
   "PARTNER": [],
   "NEWS": [
     {
+      "id": 91,
+      "contentType": "NEWS",
+      "slug": "khao-sat-dia-chat-cao-toc-ho-tram-long-thanh",
+      "title": "Phú Mỹ tham gia khảo sát địa chất dự án cao tốc Hồ Tràm – Long Thành",
+      "summary": "Phú Mỹ phối hợp cùng TEDI thực hiện công tác khảo sát địa chất tại các phân đoạn tuyến và nút giao thuộc dự án cao tốc Hồ Tràm – Long Thành.",
+      "content": {
+        "category": "Tin tức",
+        "coverImageUrl": "/news/cao-toc-ho-tram-long-thanh-cover.webp",
+        "coverImageAlt": "Phối cảnh tuyến cao tốc Hồ Tràm – Long Thành",
+        "bodyHtml": "<h2>Thông tin dự án</h2><ul><li><strong>Cấp công trình:</strong> Công trình giao thông cấp đặc biệt.</li><li><strong>Quy mô:</strong> 42,07 km; 6 làn xe; tốc độ thiết kế tuyến chính 100 km/h.</li><li><strong>Nhà đầu tư / đơn vị tham gia đầu tư:</strong> Công ty Cổ phần Masterise Hạ tầng Cao tốc Long Thành – Hồ Tràm.</li><li><strong>Đối tác trực tiếp:</strong> Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI).</li><li><strong>Vai trò Phú Mỹ:</strong> Khảo sát địa chất tuyến cao tốc và nút giao.</li><li><strong>Năm tham gia:</strong> 2026.</li></ul><h2>Tổng quan dự án</h2><p>Dự án đường cao tốc đô thị Hồ Tràm – Cảng hàng không quốc tế Long Thành có ý nghĩa chiến lược đối với mạng lưới giao thông Đông Nam Bộ. Với chiều dài khoảng 42,07 km, quy mô 6 làn xe và tốc độ thiết kế tuyến chính 100 km/h, đây là công trình giao thông cấp đặc biệt được triển khai theo phương thức đối tác công tư (PPP). Tuyến đường được kỳ vọng tăng cường kết nối sân bay Long Thành với khu vực ven biển, thúc đẩy thương mại, du lịch và phát triển đô thị.</p><h2>Vai trò và phạm vi tham gia của Phú Mỹ</h2><p>Trong năm 2026, Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ được Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI) giao đảm nhận một phần công tác khảo sát địa chất phục vụ thiết kế kỹ thuật. Phạm vi bao gồm nút giao kết nối ĐT.991 và Vành đai 4 TP.HCM, cùng các phân đoạn tuyến được giao. Công tác khảo sát hướng đến thu thập, tổng hợp dữ liệu về điều kiện địa chất, phục vụ đánh giá nền đất và lựa chọn giải pháp thiết kế phù hợp.</p><h2>Hợp tác và giá trị đóng góp</h2><p>Dự án có sự tham gia của Công ty Cổ phần Masterise Hạ tầng Cao tốc Long Thành – Hồ Tràm với vai trò nhà đầu tư; TEDI là đối tác trực tiếp của Phú Mỹ. Nguồn dữ liệu khảo sát là cơ sở hỗ trợ đơn vị tư vấn nghiên cứu giải pháp nền móng, nhận diện rủi ro địa chất và nâng cao tính khả thi của thiết kế. Việc tham gia dự án thể hiện kinh nghiệm của Phú Mỹ trong lĩnh vực khảo sát địa chất công trình giao thông quy mô lớn, đồng thời mở rộng cơ hội hợp tác với các đơn vị tư vấn, chủ đầu tư và nhà thầu chuyên ngành.</p><p><em>Hình ảnh trong bài là phối cảnh minh họa dự án, không phải ảnh thi công thực tế của Phú Mỹ.</em></p>",
+        "galleryImages": [
+          {
+            "src": "/news/cao-toc-ho-tram-long-thanh-inline-1.webp",
+            "alt": "Phối cảnh mặt cắt và hướng tuyến cao tốc",
+            "caption": "Phối cảnh mặt cắt và hướng tuyến cao tốc."
+          },
+          {
+            "src": "/news/cao-toc-ho-tram-long-thanh-inline-2.webp",
+            "alt": "Phối cảnh nút giao ĐT.994 (đường ven biển), minh họa tổng thể dự án, không phải phạm vi khảo sát được xác nhận của Phú Mỹ",
+            "caption": "Phối cảnh nút giao ĐT.994 (đường ven biển), minh họa tổng thể dự án, không phải phạm vi khảo sát được xác nhận của Phú Mỹ."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "PhuMy_Codex/articles/khao-sat-dia-chat-cao-toc-ho-tram-long-thanh.md; manifest.json; user-authorized publication 2026-12-08",
+      "verifiedAt": "2026-12-08T08:22:44.018Z",
+      "publishedAt": "2026-12-08T08:22:44.018Z",
+      "createdAt": "2026-12-08T08:22:44.018Z",
+      "updatedAt": "2026-12-08T08:22:44.018Z"
+    },
+    {
+      "id": 92,
+      "contentType": "NEWS",
+      "slug": "khao-sat-dia-chat-cau-can-gio",
+      "title": "Phú Mỹ tham gia khảo sát địa chất cầu Cần Giờ – Kiến tạo nền tảng cho công trình trọng điểm",
+      "summary": "Phú Mỹ phối hợp cùng TEDI đảm nhận công tác khảo sát và thí nghiệm địa chất cầu dẫn phía bờ Bình Khánh thuộc dự án cầu Cần Giờ.",
+      "content": {
+        "category": "Tin tức",
+        "coverImageUrl": "/news/cau-can-gio-cover.webp",
+        "coverImageAlt": "Phối cảnh kiến trúc cầu Cần Giờ nhìn từ mặt sông",
+        "bodyHtml": "<h2>Thông tin dự án</h2><ul><li><strong>Cấp công trình:</strong> Phần cầu: cấp đặc biệt.</li><li><strong>Quy mô:</strong> Phần cầu khoảng 3 km; quy mô 6 làn xe theo chủ trương đầu tư.</li><li><strong>Nhà đầu tư / đơn vị tham gia đầu tư:</strong> Công ty Cổ phần Masterise Hạ tầng Cần Giờ.</li><li><strong>Đối tác trực tiếp:</strong> Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI).</li><li><strong>Vai trò Phú Mỹ:</strong> Khảo sát, thí nghiệm địa chất cầu dẫn bờ Bình Khánh (07 vị trí lỗ khoan được giao).</li><li><strong>Năm tham gia:</strong> 2026.</li></ul><h2>Tổng quan dự án</h2><p>Cầu Cần Giờ là công trình giao thông quan trọng trong định hướng phát triển phía Nam TP.HCM. Công trình vượt sông Soài Rạp, kết nối Nhà Bè với Bình Khánh, hướng đến thay thế phương thức lưu thông qua phà Bình Khánh. Phần cầu được xác định là cấp đặc biệt trong hồ sơ đề xuất, với quy mô 6 làn xe theo chủ trương đầu tư. Dự án được kỳ vọng tạo động lực cho phát triển kinh tế, du lịch và dịch vụ, đồng thời nâng cao năng lực kết nối giao thông của khu vực.</p><h2>Vai trò và phạm vi tham gia của Phú Mỹ</h2><p>Trong năm 2026, Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ hợp tác cùng Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI) thực hiện nhiệm vụ khảo sát, thí nghiệm địa chất thuộc Dự án thành phần 02 – Xây dựng cầu Cần Giờ theo phương thức PPP. Phạm vi được giao gồm 07 vị trí lỗ khoan tại cầu dẫn phía bờ Bình Khánh. Dữ liệu địa tầng và các chỉ tiêu địa chất thu được từ khảo sát, thí nghiệm là cơ sở để nghiên cứu phương án nền móng và đánh giá điều kiện xây dựng công trình.</p><h2>Hợp tác và giá trị đóng góp</h2><p>Dự án có sự tham gia của Công ty Cổ phần Masterise Hạ tầng Cần Giờ; TEDI là đơn vị tư vấn trực tiếp hợp tác với Phú Mỹ. Đối với công trình cầu vượt sông, công tác đánh giá địa chất có ý nghĩa quan trọng trong lựa chọn giải pháp nền móng, tính toán khả năng chịu lực và kiểm soát rủi ro kỹ thuật. Việc đảm nhận nhiệm vụ khảo sát tại dự án là một dấu mốc trong hồ sơ kinh nghiệm của Phú Mỹ, thể hiện định hướng phát triển dịch vụ kỹ thuật phục vụ các công trình giao thông có yêu cầu chuyên môn cao.</p><p><em>Hình ảnh trong bài là phối cảnh minh họa dự án, không phải ảnh thi công thực tế của Phú Mỹ.</em></p>",
+        "galleryImages": [
+          {
+            "src": "/news/cau-can-gio-inline-1.webp",
+            "alt": "Phối cảnh cầu Cần Giờ trong ánh hoàng hôn",
+            "caption": "Phối cảnh cầu Cần Giờ trong ánh hoàng hôn."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "PhuMy_Codex/articles/khao-sat-dia-chat-cau-can-gio.md; manifest.json; user-authorized publication 2026-12-08",
+      "verifiedAt": "2026-12-08T08:22:44.018Z",
+      "publishedAt": "2026-12-08T08:22:44.018Z",
+      "createdAt": "2026-12-08T08:22:44.018Z",
+      "updatedAt": "2026-12-08T08:22:44.018Z"
+    },
+    {
+      "id": 93,
+      "contentType": "NEWS",
+      "slug": "khao-sat-dia-chat-cau-cat-lai",
+      "title": "Phú Mỹ tham gia khảo sát địa chất cầu Cát Lái – Kết nối hạ tầng giao thông liên vùng",
+      "summary": "Phú Mỹ tham gia khảo sát địa chất và thí nghiệm mẫu các hạng mục nền đường, cống và cầu thuộc dự án cầu Cát Lái kết nối TP.HCM và Đồng Nai.",
+      "content": {
+        "category": "Tin tức",
+        "coverImageUrl": "/news/cau-cat-lai-cover.webp",
+        "coverImageAlt": "Phối cảnh kiến trúc cầu Cát Lái trong ánh hoàng hôn",
+        "bodyHtml": "<h2>Thông tin dự án</h2><ul><li><strong>Cấp công trình:</strong> Công trình giao thông cấp đặc biệt; dự án nhóm A.</li><li><strong>Quy mô:</strong> Khẩu độ nhịp chính 450 m; tĩnh không thông thuyền 55 m theo phương án công bố.</li><li><strong>Nhà đầu tư / đơn vị tham gia đầu tư:</strong> Tổng Công ty Xây dựng Số 1 – CTCP (CC1), thành viên liên danh nhà đầu tư.</li><li><strong>Đối tác trực tiếp:</strong> Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI).</li><li><strong>Vai trò Phú Mỹ:</strong> Khảo sát địa chất, thí nghiệm mẫu nền đường, cống và công trình cầu.</li><li><strong>Năm tham gia:</strong> 2026.</li></ul><h2>Tổng quan dự án</h2><p>Cầu Cát Lái có vai trò quan trọng trong việc tăng cường kết nối giữa TP.HCM và Đồng Nai, góp phần hoàn thiện mạng lưới giao thông liên vùng Đông Nam Bộ. Dự án thuộc nhóm A, công trình giao thông cấp đặc biệt; phương án công bố sử dụng kết cấu cầu dây văng với khẩu độ nhịp chính 450 m và tĩnh không thông thuyền 55 m. Công trình được kỳ vọng giảm áp lực giao thông tại khu vực phà Cát Lái, tạo thuận lợi cho vận tải hàng hóa, logistics và kết nối các khu công nghiệp, cảng biển, đô thị.</p><h2>Vai trò và phạm vi tham gia của Phú Mỹ</h2><p>Trong năm 2026, Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ phối hợp cùng Tổng Công ty Tư vấn Thiết kế Giao thông Vận tải – CTCP (TEDI) đảm nhận hạng mục khảo sát địa chất và thí nghiệm mẫu phục vụ các hạng mục nền đường, cống và công trình cầu tại những phân đoạn tuyến được giao. Dữ liệu khảo sát hỗ trợ đơn vị tư vấn đánh giá đặc điểm nền đất, nghiên cứu phương án xử lý nền và lựa chọn kết cấu phù hợp với điều kiện địa chất thực tế.</p><h2>Hợp tác và giá trị đóng góp</h2><p>Tổng Công ty Xây dựng Số 1 – CTCP (CC1) là đơn vị tham gia liên danh nhà đầu tư; TEDI là đối tác trực tiếp của Phú Mỹ. Thông qua phạm vi công việc được giao, Phú Mỹ hướng đến cung cấp nguồn dữ liệu kỹ thuật phục vụ quá trình thiết kế, nhận diện và kiểm soát rủi ro liên quan đến nền móng. Việc tham gia dự án bổ sung kinh nghiệm của Phú Mỹ đối với công trình cầu và hạ tầng giao thông liên vùng, thể hiện định hướng hợp tác lâu dài với các chủ đầu tư, nhà thầu và đơn vị tư vấn chuyên ngành.</p><p><em>Hình ảnh trong bài là phối cảnh minh họa dự án, không phải ảnh thi công thực tế của Phú Mỹ.</em></p>",
+        "galleryImages": [
+          {
+            "src": "/news/cau-cat-lai-inline-1.webp",
+            "alt": "Phối cảnh cầu Cát Lái với kết cấu dây văng",
+            "caption": "Phối cảnh cầu Cát Lái với kết cấu dây văng."
+          }
+        ]
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "PhuMy_Codex/articles/khao-sat-dia-chat-cau-cat-lai.md; manifest.json; user-authorized publication 2026-12-08",
+      "verifiedAt": "2026-12-08T08:22:44.018Z",
+      "publishedAt": "2026-12-08T08:22:44.018Z",
+      "createdAt": "2026-12-08T08:22:44.018Z",
+      "updatedAt": "2026-12-08T08:22:44.018Z"
+    },
+    {
       "id": 88,
       "contentType": "NEWS",
       "slug": "hinh-anh-du-an-cau-thu-thiem-4",
