@@ -986,8 +986,9 @@
         "technicalSpecs": "Brochure i80 mô tả bộ thu 220 kênh, theo dõi GPS, GLONASS, Galileo và BeiDou; màn hình LCD 128 × 64; hỗ trợ các chế độ radio, NTRIP và ghi dữ liệu thô. Không dùng thông số độ chính xác của model khác.",
         "verificationNote": "Có brochure đúng model; brochure tương đối cũ, cần xác nhận cấu hình thực tế",
         "imagePlaceholderLabel": "Máy định vị vệ tinh RTK GNSS I80, CHC",
-        "coverImageAlt": "GNSS RTK CHC I80",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ thu GNSS RTK CHCNAV i80 hỗ trợ định vị vệ tinh đa hệ thống, thiết kế tích hợp cho công tác đo đạc địa hình và bố trí công trình tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Tiếp nhận tín hiệu vệ tinh và dữ liệu hiệu chỉnh RTK; kết hợp bộ điều khiển và phần mềm đo đạc để ghi nhận tọa độ, cao độ và stake-out.</p><h2>Ứng dụng</h2><p>Khảo sát địa hình, đo điểm chi tiết, bố trí tim tuyến – cọc mốc và kiểm tra vị trí thi công.</p>"
+        "coverImageAlt": "GNSS RTK CHC I80 — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ thu GNSS RTK CHCNAV i80 hỗ trợ định vị vệ tinh đa hệ thống, thiết kế tích hợp cho công tác đo đạc địa hình và bố trí công trình tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Tiếp nhận tín hiệu vệ tinh và dữ liệu hiệu chỉnh RTK; kết hợp bộ điều khiển và phần mềm đo đạc để ghi nhận tọa độ, cao độ và stake-out.</p><h2>Ứng dụng</h2><p>Khảo sát địa hình, đo điểm chi tiết, bố trí tim tuyến – cọc mốc và kiểm tra vị trí thi công.</p>",
+        "coverImageUrl": "/equipment/gnss-rtk-chc-i80.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1019,8 +1020,9 @@
         "technicalSpecs": "Brochure T300 SE phiên bản 2020 nêu 572 kênh; RTK ngang 8 mm + 1 ppm, đứng 15 mm + 1 ppm; tĩnh ngang 2,5 mm + 0,5 ppm, đứng 5 mm + 0,5 ppm; IP67; bộ nhớ 8 GB; pin kép dùng điển hình đến 9 giờ. Cần đối chiếu phiên bản.",
         "verificationNote": "Có brochure đúng model T300 SE",
         "imagePlaceholderLabel": "Máy định vị vệ tinh GNSS model T300 SE, Comnav",
-        "coverImageAlt": "GNSS Comnav T300 SE",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ thu GNSS RTK ComNav T300 SE là thiết bị định vị vệ tinh đa hệ thống, thiết kế nhỏ gọn, hỗ trợ đo đạc động và tĩnh trong các dự án khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Thu tín hiệu GNSS đa chòm vệ tinh, nhận hiệu chỉnh qua radio/UHF, mạng di động hoặc NTRIP để tính nghiệm vị trí RTK.</p><h2>Ứng dụng</h2><p>Đo tọa độ địa hình, bố trí điểm, đo tĩnh – tĩnh nhanh và khảo sát công trình.</p>"
+        "coverImageAlt": "GNSS Comnav T300 SE — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ thu GNSS RTK ComNav T300 SE là thiết bị định vị vệ tinh đa hệ thống, thiết kế nhỏ gọn, hỗ trợ đo đạc động và tĩnh trong các dự án khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Thu tín hiệu GNSS đa chòm vệ tinh, nhận hiệu chỉnh qua radio/UHF, mạng di động hoặc NTRIP để tính nghiệm vị trí RTK.</p><h2>Ứng dụng</h2><p>Đo tọa độ địa hình, bố trí điểm, đo tĩnh – tĩnh nhanh và khảo sát công trình.</p>",
+        "coverImageUrl": "/equipment/gnss-comnav-t300-se.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1052,8 +1054,9 @@
         "technicalSpecs": "Leica công bố độ chính xác đo cao 0,3 mm khi dùng mia Invar; 1,0 mm với mia tiêu chuẩn; khoảng đo 1,8–110 m; độ chính xác đo khoảng cách 15 mm tại 30 m. Cần nêu rõ điều kiện dùng mia.",
         "verificationNote": "Có datasheet chính hãng đúng model",
         "imagePlaceholderLabel": "Máy thủy chuẩn điện tử Model LS10 0.3mm",
-        "coverImageAlt": "Leica LS10",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy thủy chuẩn điện tử Leica LS10 hỗ trợ đo chênh cao tự động trên mia mã vạch, giúp nâng cao tốc độ và độ tin cậy khi truyền cao độ trong công trình.</p><h2>Chức năng / nguyên lý</h2><p>Đọc mia mã vạch bằng cảm biến điện tử, tự động tính chênh cao và khoảng cách; lưu trữ và chuyển dữ liệu đo.</p><h2>Ứng dụng</h2><p>Lập lưới khống chế độ cao, truyền cao độ, kiểm tra cao độ nền móng, đường và công trình.</p>"
+        "coverImageAlt": "Leica LS10 — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy thủy chuẩn điện tử Leica LS10 hỗ trợ đo chênh cao tự động trên mia mã vạch, giúp nâng cao tốc độ và độ tin cậy khi truyền cao độ trong công trình.</p><h2>Chức năng / nguyên lý</h2><p>Đọc mia mã vạch bằng cảm biến điện tử, tự động tính chênh cao và khoảng cách; lưu trữ và chuyển dữ liệu đo.</p><h2>Ứng dụng</h2><p>Lập lưới khống chế độ cao, truyền cao độ, kiểm tra cao độ nền móng, đường và công trình.</p>",
+        "coverImageUrl": "/equipment/leica-ls10.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1085,8 +1088,9 @@
         "technicalSpecs": "Tài liệu HydroTrac II nêu các tần số lựa chọn 24, 33, 40, 200, 210 và 340 kHz; độ sâu tối đa công bố 600 m; độ phân giải 0,01 m; độ chính xác phụ thuộc tần số và hiệu chỉnh vận tốc âm. Cần đối chiếu đầu dò đi kèm.",
         "verificationNote": "Có tài liệu thiết bị; cần xác nhận cấu hình đầu dò đang dùng",
         "imagePlaceholderLabel": "Máy đo sâu hồi âm Odom Hydrotrac II",
-        "coverImageAlt": "Odom Hydrotrac II",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy đo sâu hồi âm ODOM HydroTrac II xác định độ sâu nước bằng cách phát và thu xung âm phản xạ từ đáy, phục vụ khảo sát địa hình đáy sông, hồ, cảng và vùng ven biển.</p><h2>Chức năng / nguyên lý</h2><p>Đầu dò phát xung âm xuống đáy; hệ thống đo thời gian truyền – nhận và quy đổi thành độ sâu theo vận tốc âm trong nước.</p><h2>Ứng dụng</h2><p>Đo sâu tuyến, lập bình đồ đáy, khảo sát luồng tàu, bến cảng và phục vụ thiết kế công trình thủy.</p>"
+        "coverImageAlt": "Odom Hydrotrac II — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy đo sâu hồi âm ODOM HydroTrac II xác định độ sâu nước bằng cách phát và thu xung âm phản xạ từ đáy, phục vụ khảo sát địa hình đáy sông, hồ, cảng và vùng ven biển.</p><h2>Chức năng / nguyên lý</h2><p>Đầu dò phát xung âm xuống đáy; hệ thống đo thời gian truyền – nhận và quy đổi thành độ sâu theo vận tốc âm trong nước.</p><h2>Ứng dụng</h2><p>Đo sâu tuyến, lập bình đồ đáy, khảo sát luồng tàu, bến cảng và phục vụ thiết kế công trình thủy.</p>",
+        "coverImageUrl": "/equipment/odom-hydrotrac-ii.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1186,8 +1190,9 @@
         "technicalSpecs": "Datasheet GeoSwath Plus bản 125 kHz nêu độ sâu tối đa dưới đầu dò 200 m, bề rộng dải quét tối đa 780 m, độ phủ đến 12 lần độ sâu và độ phân giải độ sâu 6 mm. Giá trị thực tế phụ thuộc điều kiện khảo sát/cấu hình.",
         "verificationNote": "Có datasheet chính hãng đúng dòng và tần số",
         "imagePlaceholderLabel": "Thiết bị đo sâu đa tia Kongsberg Geoswath Plus 125kHz",
-        "coverImageAlt": "Kongsberg Geoswath Plus 125 kHz",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống GeoSwath Plus 125 kHz đo sâu đa tia kết hợp ảnh quét sườn, thu thập dữ liệu địa hình đáy trên dải rộng trong một lượt khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Cụm đầu dò kép phát – thu sóng âm, xử lý pha và tín hiệu phản xạ để tạo dải độ sâu và ảnh phản hồi âm có tham chiếu tọa độ.</p><h2>Ứng dụng</h2><p>Khảo sát địa hình đáy biển, đáy sông/cảng, lập bản đồ độ sâu, kiểm tra luồng và khảo sát công trình ven bờ.</p>"
+        "coverImageAlt": "Kongsberg Geoswath Plus 125 kHz — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống GeoSwath Plus 125 kHz đo sâu đa tia kết hợp ảnh quét sườn, thu thập dữ liệu địa hình đáy trên dải rộng trong một lượt khảo sát.</p><h2>Chức năng / nguyên lý</h2><p>Cụm đầu dò kép phát – thu sóng âm, xử lý pha và tín hiệu phản xạ để tạo dải độ sâu và ảnh phản hồi âm có tham chiếu tọa độ.</p><h2>Ứng dụng</h2><p>Khảo sát địa hình đáy biển, đáy sông/cảng, lập bản đồ độ sâu, kiểm tra luồng và khảo sát công trình ven bờ.</p>",
+        "coverImageUrl": "/equipment/kongsberg-geoswath-plus-125khz.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1252,8 +1257,9 @@
         "technicalSpecs": "Cần xác nhận độ sâu khoan tối đa, đường kính khoan, tốc độ quay, mô-men xoắn, lực kéo/nâng và công suất động cơ theo đúng cấu hình XY-1A-4 của công ty.",
         "verificationNote": "Chưa có catalogue đúng cấu hình Kinh Địa",
         "imagePlaceholderLabel": "Bộ máy khoan địa chất XY-1A-4 hiệu Kinh Địa gắn động cơ diesel, kèm linh kiện vật tư khoan",
-        "coverImageAlt": "Máy khoan XY-1A-4",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ máy khoan địa chất XY-1A-4 sử dụng động cơ diesel, phục vụ khoan khảo sát địa chất và lấy mẫu đất đá tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Cơ cấu truyền động quay cần khoan và bộ dụng cụ khoan tạo lỗ khoan theo chiều sâu; kết hợp cần, ống mẫu và phụ kiện để lấy mẫu, mô tả địa tầng.</p><h2>Ứng dụng</h2><p>Khoan khảo sát địa chất công trình, khảo sát nền móng, lấy mẫu đất đá và xác định mặt cắt địa chất.</p>"
+        "coverImageAlt": "Máy khoan XY-1A-4 — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Bộ máy khoan địa chất XY-1A-4 sử dụng động cơ diesel, phục vụ khoan khảo sát địa chất và lấy mẫu đất đá tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Cơ cấu truyền động quay cần khoan và bộ dụng cụ khoan tạo lỗ khoan theo chiều sâu; kết hợp cần, ống mẫu và phụ kiện để lấy mẫu, mô tả địa tầng.</p><h2>Ứng dụng</h2><p>Khoan khảo sát địa chất công trình, khảo sát nền móng, lấy mẫu đất đá và xác định mặt cắt địa chất.</p>",
+        "coverImageUrl": "/equipment/may-khoan-xy-1a-4.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1285,8 +1291,9 @@
         "technicalSpecs": "Geonor có nhiều model với dải đo/độ sâu khác nhau. Cần xác nhận model H-70, H-10 hay model khác trước khi ghi dải đo và độ sâu.",
         "verificationNote": "Đã xác minh chức năng của dòng Geonor; chưa xác minh model công ty sở hữu",
         "imagePlaceholderLabel": "Máy thí nghiệm cắt cánh hiện trường",
-        "coverImageAlt": "Máy cắt cánh hiện trường Geonor",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Thiết bị cắt cánh hiện trường Geonor dùng xác định sức kháng cắt không thoát nước của đất sét mềm đến dẻo mềm trực tiếp tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Cánh chữ thập được ấn vào đất và xoay với tốc độ quy định; mô-men xoắn cần thiết để phá hoại đất được chuyển đổi thành sức kháng cắt.</p><h2>Ứng dụng</h2><p>Khảo sát đất sét yếu, đánh giá sức kháng cắt không thoát nước và hỗ trợ phân tích ổn định nền đắp, móng và công trình đất.</p>"
+        "coverImageAlt": "Máy cắt cánh hiện trường Geonor — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Thiết bị cắt cánh hiện trường Geonor dùng xác định sức kháng cắt không thoát nước của đất sét mềm đến dẻo mềm trực tiếp tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Cánh chữ thập được ấn vào đất và xoay với tốc độ quy định; mô-men xoắn cần thiết để phá hoại đất được chuyển đổi thành sức kháng cắt.</p><h2>Ứng dụng</h2><p>Khảo sát đất sét yếu, đánh giá sức kháng cắt không thoát nước và hỗ trợ phân tích ổn định nền đắp, móng và công trình đất.</p>",
+        "coverImageUrl": "/equipment/may-cat-canh-geonor.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1318,8 +1325,9 @@
         "technicalSpecs": "Cần xác nhận model giàn ép, lực ép tối đa, loại cone, diện tích mũi, cảm biến, độ sâu khảo sát và hệ thống thu thập dữ liệu.",
         "verificationNote": "Đã xác minh Geomil là nhà sản xuất thiết bị CPT; chưa rõ model/cấu hình của công ty",
         "imagePlaceholderLabel": "Máy thí nghiệm xuyên tĩnh CPTu",
-        "coverImageAlt": "Thiết bị xuyên tĩnh CPTu Geomil",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống xuyên tĩnh có đo áp lực nước lỗ rỗng CPTu của Geomil phục vụ khảo sát địa tầng liên tục và đánh giá trạng thái cơ lý của đất tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Đầu xuyên hình nón được ép xuống đất với tốc độ kiểm soát; cảm biến ghi sức kháng mũi, ma sát thành và áp lực nước lỗ rỗng theo chiều sâu.</p><h2>Ứng dụng</h2><p>Khảo sát nền móng, phân lớp địa tầng, đánh giá sức kháng đất và cung cấp dữ liệu đầu vào cho thiết kế móng, nền đường và công trình ven biển.</p>"
+        "coverImageAlt": "Thiết bị xuyên tĩnh CPTu Geomil — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Hệ thống xuyên tĩnh có đo áp lực nước lỗ rỗng CPTu của Geomil phục vụ khảo sát địa tầng liên tục và đánh giá trạng thái cơ lý của đất tại hiện trường.</p><h2>Chức năng / nguyên lý</h2><p>Đầu xuyên hình nón được ép xuống đất với tốc độ kiểm soát; cảm biến ghi sức kháng mũi, ma sát thành và áp lực nước lỗ rỗng theo chiều sâu.</p><h2>Ứng dụng</h2><p>Khảo sát nền móng, phân lớp địa tầng, đánh giá sức kháng đất và cung cấp dữ liệu đầu vào cho thiết kế móng, nền đường và công trình ven biển.</p>",
+        "coverImageUrl": "/equipment/cptu-geomil.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1418,8 +1426,9 @@
         "technicalSpecs": "Danh mục xác nhận tải trọng danh định 2.000 kN. Cần kiểm tra hãng/model đầy đủ, cấp chính xác, kích thước bàn nén, hành trình piston, tốc độ gia tải và chứng chỉ hiệu chuẩn.",
         "verificationNote": "Có model và tải trọng trong danh mục; thông số chi tiết phụ thuộc nhà sản xuất/phiên bản",
         "imagePlaceholderLabel": "Máy nén bê tông 2000KN Model TYA-2000",
-        "coverImageAlt": "Máy nén bê tông 2000 kN",
-        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy nén bê tông TYA-2000 dùng tạo tải nén có kiểm soát lên mẫu bê tông và vật liệu xây dựng để xác định khả năng chịu nén.</p><h2>Chức năng / nguyên lý</h2><p>Mẫu được đặt giữa hai bàn nén; hệ thống thủy lực tăng tải theo quy trình và ghi nhận tải trọng phá hoại.</p><h2>Ứng dụng</h2><p>Thí nghiệm cường độ chịu nén bê tông, mẫu gạch và một số vật liệu xây dựng theo kích thước mẫu và tiêu chuẩn tương ứng.</p>"
+        "coverImageAlt": "Máy nén bê tông 2000 kN — ảnh thiết bị do công ty cung cấp",
+        "bodyHtml": "<h2>Mô tả thiết bị</h2><p>Máy nén bê tông TYA-2000 dùng tạo tải nén có kiểm soát lên mẫu bê tông và vật liệu xây dựng để xác định khả năng chịu nén.</p><h2>Chức năng / nguyên lý</h2><p>Mẫu được đặt giữa hai bàn nén; hệ thống thủy lực tăng tải theo quy trình và ghi nhận tải trọng phá hoại.</p><h2>Ứng dụng</h2><p>Thí nghiệm cường độ chịu nén bê tông, mẫu gạch và một số vật liệu xây dựng theo kích thước mẫu và tiêu chuẩn tương ứng.</p>",
+        "coverImageUrl": "/equipment/may-nen-be-tong-2000kn.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
