@@ -6,12 +6,23 @@ import { ContentPagination, PAGE_SIZE } from "@/components/content-pagination";
 import { FilterTabs } from "@/components/filter-tabs";
 import { contentString, type SiteContent } from "@/lib/types";
 
+const prioritySlugs = [
+  "giay-chung-nhan-dang-ky-doanh-nghiep",
+  "dang-ky-doanh-nghiep",
+  "cong-bo-nang-luc-hoat-dong-thi-nghiem-chuyen-nganh-xay-dung",
+];
+
 export function CertificateExplorer({ items }: { items: SiteContent[] }) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Tất cả");
   const [page, setPage] = useState(1);
-  const categories = useMemo(() => Array.from(new Set(items.map((item) => contentString(item, "category") || "Hồ sơ khác"))).sort((a, b) => a.localeCompare(b, "vi")), [items]);
-  const filtered = items.filter((item) => {
+  const orderedItems = useMemo(() => [...items].sort((left, right) => {
+    const leftPriority = prioritySlugs.indexOf(left.slug);
+    const rightPriority = prioritySlugs.indexOf(right.slug);
+    return (leftPriority < 0 ? prioritySlugs.length : leftPriority) - (rightPriority < 0 ? prioritySlugs.length : rightPriority);
+  }), [items]);
+  const categories = useMemo(() => Array.from(new Set(orderedItems.map((item) => contentString(item, "category") || "Hồ sơ khác"))).sort((a, b) => a.localeCompare(b, "vi")), [orderedItems]);
+  const filtered = orderedItems.filter((item) => {
     const itemCategory = contentString(item, "category") || "Hồ sơ khác";
     const searchable = `${item.title} ${item.summary || ""} ${itemCategory} ${contentString(item, "certificateNumber")} ${contentString(item, "issuingAuthority")}`.toLocaleLowerCase("vi");
     return (!query || searchable.includes(query.toLocaleLowerCase("vi"))) && (category === "Tất cả" || itemCategory === category);

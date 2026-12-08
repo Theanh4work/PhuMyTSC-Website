@@ -77,7 +77,7 @@ export function DocumentPreviewGallery({ title, images, mode = "grid", documentU
           {documentUrl && <a className="document-preview-download" href={documentUrl} target="_blank" rel="noreferrer">TẢI PDF ↗</a>}
           <button className="document-preview-close" type="button" onClick={close} aria-label="Đóng xem trước">×</button>
         </header>
-        <div className="document-preview-stage">
+        <div className={`document-preview-stage${images.length === 1 ? " single-page" : ""}`}>
           {images.length > 1 && <button className="document-preview-nav previous" type="button" onClick={() => move(-1)} aria-label="Trang trước">‹</button>}
           <div className="document-preview-page">
             {imageSrc(activeImage) ? <Image src={imageSrc(activeImage)!} alt={activeImage.alt || `${title} — trang ${activeIndex + 1}`} fill sizes="90vw" unoptimized priority /> : <span>Ảnh đang cập nhật</span>}

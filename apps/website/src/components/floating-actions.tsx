@@ -18,19 +18,10 @@ export function FloatingActions() {
 
   function scrollToTop() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, behavior: "instant" });
       return;
     }
-    const startingPosition = window.scrollY;
-    const startedAt = performance.now();
-    const duration = 1200;
-    const animate = (now: number) => {
-      const progress = Math.min((now - startedAt) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      window.scrollTo(0, Math.round(startingPosition * (1 - eased)));
-      if (progress < 1) requestAnimationFrame(animate);
-    };
-    requestAnimationFrame(animate);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   return <>
