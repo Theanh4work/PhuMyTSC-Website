@@ -1,4 +1,4 @@
-import { CmsImage } from "@/components/cms-image";
+import { DocumentPreviewGallery } from "@/components/document-preview-gallery";
 import type { SiteContent } from "@/lib/types";
 
 type GalleryImage = { src: string; alt?: string; caption?: string };
@@ -24,9 +24,6 @@ export function ContentGallery({ item }: { item: SiteContent }) {
   if (!images.length) return null;
   return <section className="content-gallery" aria-label={`Hình ảnh ${item.title}`}>
     <h2>Hình ảnh</h2>
-    <div className="content-gallery-grid">{images.map((image, index) => <figure className="content-gallery-item" key={`${image.src}-${index}`}>
-      <div className="content-gallery-image"><CmsImage source={image.src} alt={image.alt || item.title} sizes="(max-width: 700px) 100vw, 50vw" /></div>
-      {image.caption && <figcaption>{image.caption}</figcaption>}
-    </figure>)}</div>
+    <DocumentPreviewGallery title={item.title} images={images} mode="grid" />
   </section>;
 }

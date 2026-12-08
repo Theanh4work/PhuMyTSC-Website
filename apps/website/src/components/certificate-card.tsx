@@ -1,5 +1,5 @@
 import { contentString, type SiteContent } from "@/lib/types";
-import { CmsImage, resolveCmsImage } from "@/components/cms-image";
+import { DocumentPreviewGallery } from "@/components/document-preview-gallery";
 
 function displayDate(value: string) {
   const date = new Date(`${value.slice(0, 10)}T00:00:00`);
@@ -14,17 +14,13 @@ function scanPages(item: SiteContent) {
 
 export function CertificateCard({ item }: { item: SiteContent }) {
   const pages = scanPages(item);
-  const image = pages[0] || null;
-  const imageHref = resolveCmsImage(image);
+  const previewImages = pages.map((src, index) => ({ src, alt: `${contentString(item, "coverImageAlt") || item.title} — trang ${index + 1}`, caption: `Trang ${index + 1} / ${pages.length}` }));
   const issuer = contentString(item, "issuingAuthority");
   const issueDate = contentString(item, "issueDate");
   const expiryDate = contentString(item, "expiryDate");
 
   return <article className="certificate-card" key={item.id}>
-    <a className="certificate-image" href={imageHref || undefined} target={imageHref ? "_blank" : undefined} rel={imageHref ? "noreferrer" : undefined} aria-label={imageHref ? `Mở bản scan: ${item.title}` : undefined}>
-      <CmsImage source={image} alt={contentString(item, "coverImageAlt") || item.title} sizes="(max-width: 700px) 100vw, 50vw" />
-      {imageHref && <span className="certificate-image-action">XEM BẢN SCAN <span aria-hidden="true">↗</span></span>}
-    </a>
+    <div className="certificate-image"><DocumentPreviewGallery title={item.title} images={previewImages} mode="document" documentUrl={contentString(item, "documentUrl") || undefined} /></div>
     <div className="certificate-copy"><div className="certificate-meta"><span>{contentString(item, "category") || "HỒ SƠ PHÁP LÝ"}</span>{contentString(item, "certificateNumber") && <span>SỐ {contentString(item, "certificateNumber")}</span>}</div>
       <h2>{item.title}</h2><p>{item.summary}</p>
       {(issuer || issueDate || expiryDate) && <dl className="certificate-details">
@@ -32,15 +28,6 @@ export function CertificateCard({ item }: { item: SiteContent }) {
         {issueDate && <div><dt>Ngày cấp</dt><dd>{displayDate(issueDate)}</dd></div>}
         {expiryDate && <div><dt>Hiệu lực đến</dt><dd>{displayDate(expiryDate)}</dd></div>}
       </dl>}
-      {pages.length > 1 && <div className="certificate-scan-pages" aria-label={`Các trang scan của ${item.title}`}>
-        {pages.map((source, index) => {
-          const href = resolveCmsImage(source);
-          return <a className="certificate-scan-thumb" href={href || undefined} target={href ? "_blank" : undefined} rel={href ? "noreferrer" : undefined} key={source} aria-label={`Mở trang ${index + 1} của ${item.title}`}>
-            <CmsImage source={source} alt={`${item.title} — trang ${index + 1}`} sizes="120px" />
-            <span>TRANG {index + 1}</span>
-          </a>;
-        })}
-      </div>}
     </div>
   </article>;
 }

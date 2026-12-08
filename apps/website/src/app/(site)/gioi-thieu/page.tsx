@@ -41,7 +41,7 @@ export default async function AboutPage() {
           <h1>{contentString(company, "tradeName") || "Phú Mỹ TSC"}</h1>
           <p className="about-legal-name">{company?.title || "Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ"}</p>
           <p className="about-lead">{contentString(company, "mission") || "Thông tin giới thiệu đang được cập nhật từ hồ sơ công ty."}</p>
-          <div className="about-actions"><Link className="button button-orange" href="/du-an">XEM DỰ ÁN ↗</Link><a className="about-text-link" href="/documents/cong-bo-nang-luc-phong-thi-nghiem-25-09-2026.pdf" target="_blank" rel="noreferrer">HỒ SƠ NĂNG LỰC ↗</a></div>
+          <div className="about-actions"><Link className="button button-orange" href="/du-an">XEM DỰ ÁN ↗</Link><Link className="about-text-link" href="/chung-chi-phap-ly">HỒ SƠ NĂNG LỰC ↗</Link></div>
           <div className="about-establishment"><span className="about-establishment-mark" aria-hidden="true">PM</span><span><strong>Thành lập {contentString(company, "establishedOn") ? dateLabel(contentString(company, "establishedOn")) : ""}</strong><small>Theo hồ sơ doanh nghiệp</small></span></div>
         </div>
         <figure className="about-feature-image"><div className="about-feature-image-inner"><CmsImage source={image || null} alt={contentString(company, "coverImageAlt") || "Hoạt động khảo sát của Phú Mỹ TSC trong hồ sơ năng lực 2026"} sizes="(max-width: 900px) 100vw, 52vw" priority /></div><figcaption><span>HÌNH ẢNH DOANH NGHIỆP</span><span>Hồ sơ năng lực Phú Mỹ TSC · 2026</span></figcaption></figure>
