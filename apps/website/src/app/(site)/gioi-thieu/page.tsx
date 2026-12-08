@@ -4,6 +4,7 @@ import { getCompany, getContent } from "@/lib/api";
 import { contentString } from "@/lib/types";
 import { CmsImage } from "@/components/cms-image";
 import { CertificateExplorer } from "@/components/certificate-explorer";
+import { ContentBody } from "@/components/content-body";
 
 export const metadata: Metadata = { title: "Giới thiệu Phú Mỹ TSC" };
 
@@ -26,8 +27,12 @@ export default async function AboutPage() {
     ["Website", contentString(company, "website")],
   ].filter((fact) => fact[1]) : [];
   const image = contentString(company, "coverImageUrl");
-  const companyOverview = contentString(company, "companyOverview");
-  const businessFields = contentString(company, "businessFields");
+  const tradeName = contentString(company, "tradeName") || "PHU MY TSC CORP";
+  const aboutIntro = contentString(company, "aboutIntro") || contentString(company, "mission");
+  const tradeNameIndex = aboutIntro.indexOf(tradeName);
+  const aboutIntroBefore = tradeNameIndex >= 0 ? aboutIntro.slice(0, tradeNameIndex) : aboutIntro;
+  const aboutIntroAfter = tradeNameIndex >= 0 ? aboutIntro.slice(tradeNameIndex + tradeName.length) : "";
+  const welcomeLetterHtml = contentString(company, "welcomeLetterHtml");
   const principles = company ? ([
     ["vision", "Tầm nhìn", "01"],
     ["mission", "Sứ mệnh", "02"],
@@ -38,9 +43,8 @@ export default async function AboutPage() {
     <section className="about-hero">
       <div className="container about-hero-grid">
         <div className="about-intro-copy"><div className="eyebrow">HỒ SƠ DOANH NGHIỆP · PHÚ MỸ TSC</div>
-          <h1>{contentString(company, "tradeName") || "Phú Mỹ TSC"}</h1>
-          <p className="about-legal-name">{company?.title || "Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ"}</p>
-          <p className="about-lead">{contentString(company, "mission") || "Thông tin giới thiệu đang được cập nhật từ hồ sơ công ty."}</p>
+          <h1>{tradeName}</h1>
+          <p className="about-lead">{aboutIntroBefore}{tradeNameIndex >= 0 && <strong>{tradeName}</strong>}{aboutIntroAfter}</p>
           <div className="about-actions"><Link className="button button-orange" href="/du-an">XEM DỰ ÁN ↗</Link><Link className="about-text-link" href="/chung-chi-phap-ly">HỒ SƠ NĂNG LỰC ↗</Link></div>
           <div className="about-establishment"><span className="about-establishment-mark" aria-hidden="true">PM</span><span><strong>Thành lập {contentString(company, "establishedOn") ? dateLabel(contentString(company, "establishedOn")) : ""}</strong><small>Theo hồ sơ doanh nghiệp</small></span></div>
         </div>
@@ -48,7 +52,12 @@ export default async function AboutPage() {
       </div>
     </section>
 
-    <section className="about-overview-section"><div className="container about-overview-grid"><div><div className="eyebrow">TỔNG QUAN CÔNG TY</div><h2>Phú Mỹ TSC và các lĩnh vực chuyên môn</h2></div><div className="about-overview-copy">{companyOverview && <p>{companyOverview}</p>}{businessFields && <p>{businessFields}</p>}</div></div></section>
+    <section className="about-letter-section">
+      <div className="container">
+        <div className="about-letter-heading"><div className="eyebrow">LỜI TRI ÂN & CAM KẾT</div><h2>Thư ngỏ</h2></div>
+        <div className="about-letter-card"><ContentBody html={welcomeLetterHtml || "<p>Thư ngỏ đang được cập nhật.</p>"} /></div>
+      </div>
+    </section>
 
     <section className="about-principles-section"><div className="container"><div className="about-section-heading"><div><div className="eyebrow">ĐỊNH HƯỚNG PHÁT TRIỂN</div><h2>Giá trị được xây dựng từ chuyên môn</h2></div><p>Tầm nhìn, sứ mệnh và triết lý hoạt động của Phú Mỹ TSC theo hồ sơ năng lực năm 2026.</p></div>
       <div className="company-values about-principles">{principles.map((item) => <article key={item.number}><span className="principle-number">{item.number}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}{principles.length === 0 && <p className="empty-state">Thông tin định hướng đang được cập nhật trong CMS.</p>}</div>
