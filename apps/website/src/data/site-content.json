@@ -296,8 +296,8 @@
       "content": {
         "sortOrder": 6,
         "description": "Tư vấn quy hoạch, tư vấn xây dựng, thiết kế và thi công giải pháp xử lý nền móng trong phạm vi chứng chỉ hiện hành.",
-        "coverImageAlt": "Hoạt động kỹ thuật tại hiện trường, ảnh trích Phần III hồ sơ năng lực 2026",
-        "coverImageUrl": "dossier/image32.webp"
+        "coverImageAlt": "Máy khoan cọc và thiết bị thi công xử lý nền móng tại công trường do công ty cung cấp",
+        "coverImageUrl": "/services/foundation-consulting-site.webp"
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1709,7 +1709,7 @@
       "contentType": "CERTIFICATE",
       "slug": "dang-ky-doanh-nghiep",
       "title": "Xác nhận thay đổi nội dung đăng ký doanh nghiệp",
-      "summary": "Giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp, cấp ngày 08/06/2026.",
+      "summary": "Giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp ngày 08/06/2026, kèm các trang chi tiết ngành nghề đăng ký doanh nghiệp.",
       "content": {
         "category": "Pháp lý",
         "issueDate": "2026-06-08",
@@ -1717,7 +1717,13 @@
         "coverImageAlt": "Bản scan giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp ngày 08/06/2026 của Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ",
         "coverImageUrl": "dossier/legal/business-registration-update.webp",
         "issuingAuthority": "Phòng Đăng ký kinh doanh và tài chính doanh nghiệp, Sở Tài chính TP. Hồ Chí Minh",
-        "certificateNumber": "3501735681"
+        "certificateNumber": "3501735681",
+        "scanPageUrls": [
+          "dossier/legal/business-registration-update.webp",
+          "/documents/company-legal/registration-update-details-1.webp",
+          "/documents/company-legal/registration-update-details-2.webp",
+          "/documents/company-legal/registration-update-details-3.webp"
+        ]
       },
       "status": "PUBLISHED",
       "verificationStatus": "VERIFIED",
@@ -1726,7 +1732,7 @@
       "verifiedAt": "2026-12-02T07:07:47Z",
       "publishedAt": "2026-12-02T07:07:47Z",
       "createdAt": "2026-12-02T09:48:40Z",
-      "updatedAt": "2026-12-02T16:33:55Z"
+      "updatedAt": "2026-12-08T00:00:00Z"
     },
     {
       "id": 34,
@@ -1973,6 +1979,26 @@
       "verificationStatus": "VERIFIED",
       "visibility": "PUBLIC",
       "sourceDocument": "CÔNG BỐ NĂNG LỰC PHÒNG THÍ NGHIỆM 25.9.2026 - Copy.pdf",
+      "publishedAt": "2026-12-08T00:00:00Z"
+    },
+    {
+      "id": 9004,
+      "contentType": "CERTIFICATE",
+      "slug": "giay-chung-nhan-dang-ky-doanh-nghiep",
+      "title": "Giấy chứng nhận đăng ký doanh nghiệp",
+      "summary": "Giấy chứng nhận đăng ký doanh nghiệp Công ty Cổ phần, mã số doanh nghiệp 3501735681. Đăng ký lần đầu ngày 18/11/2010; đăng ký thay đổi lần thứ 13 ngày 21/11/2025.",
+      "content": {
+        "category": "Pháp lý",
+        "certificateNumber": "3501735681",
+        "issueDate": "2010-11-18",
+        "coverImageUrl": "/documents/company-legal/business-registration-certificate.webp",
+        "coverImageAlt": "Giấy chứng nhận đăng ký doanh nghiệp Công ty Cổ phần Xây dựng Dịch vụ Thương mại Phú Mỹ, mã số 3501735681",
+        "issuingAuthority": "Phòng Đăng ký kinh doanh, Sở Tài chính Thành phố Hồ Chí Minh"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Giấy chứng nhận đăng ký doanh nghiệp do công ty cung cấp",
       "publishedAt": "2026-12-08T00:00:00Z"
     }
   ],
@@ -2270,6 +2296,31 @@
       "visibility": "PUBLIC",
       "sourceDocument": "Ấn phẩm tuyển dụng kỹ sư địa chất do công ty cung cấp",
       "publishedAt": "2026-12-07T00:00:00Z"
+    },
+    {
+      "id": 9005,
+      "contentType": "JOB",
+      "slug": "nhan-vien-mo-ta-dia-chat-hai-phong",
+      "title": "Nhân viên mô tả địa chất hiện trường",
+      "summary": "Tuyển 25–30 nhân viên làm việc tại các công trình ở Hải Phòng. Mức lương 15 triệu đồng/tháng; không yêu cầu kinh nghiệm.",
+      "content": {
+        "department": "Khảo sát địa chất",
+        "location": "Các công trình tại Hải Phòng",
+        "quantity": "25–30",
+        "salary": "15 triệu đồng/tháng",
+        "otherIncome": "Hỗ trợ chỗ ở; đóng bảo hiểm theo quy định.",
+        "imageUrl": "/services/geology-field-staff-hai-phong.webp",
+        "contactName": "",
+        "contactPhone": "0989.313.215",
+        "description": "<ul><li>Làm việc tại các công trình ở Hải Phòng.</li><li>Lấy mẫu địa chất, mô tả địa chất và ghi chép thông tin tại hiện trường.</li></ul>",
+        "requirements": "<ul><li>Tốt nghiệp THCS trở lên.</li><li>Không yêu cầu kinh nghiệm; được đào tạo, bồi dưỡng.</li></ul>",
+        "benefits": "<ul><li>Mức lương 15 triệu đồng/tháng.</li><li>Đóng bảo hiểm theo quy định.</li><li>Hỗ trợ chỗ ở.</li><li>Hợp đồng 05 tháng.</li></ul>"
+      },
+      "status": "PUBLISHED",
+      "verificationStatus": "VERIFIED",
+      "visibility": "PUBLIC",
+      "sourceDocument": "Poster tuyển dụng nhân viên mô tả địa chất Hải Phòng do người dùng cung cấp",
+      "publishedAt": "2026-12-08T00:00:00Z"
     }
   ]
 }
