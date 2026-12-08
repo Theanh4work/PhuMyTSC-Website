@@ -4,7 +4,7 @@ export function resolveCmsImage(source: string | null) {
   if (!source) return null;
   if (/^https?:\/\//i.test(source)) return source;
   const normalized = source.replace(/^\/+/, "");
-  if (["documents/", "services/", "news/"].some((prefix) => normalized.startsWith(prefix))) return `/${normalized}`;
+  if (["documents/", "services/", "news/", "equipment/"].some((prefix) => normalized.startsWith(prefix))) return `/${normalized}`;
   const base = process.env.NEXT_PUBLIC_R2_PUBLIC_URL;
   // The verified dossier assets are bundled locally, so they work without an R2 host.
   if (!base && normalized.startsWith("dossier/")) return `/${normalized}`;

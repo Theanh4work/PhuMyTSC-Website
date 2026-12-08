@@ -40,6 +40,13 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .news-card h2 a,.content-card h2 a{color:var(--navy);text-decoration:none}
 .article-cover{position:relative;height:clamp(250px,44vw,520px);margin-top:32px;overflow:hidden;background:var(--paper)}
 .article-cover img{object-fit:cover}
+.equipment-detail-media{margin-top:28px}
+.equipment-detail-media .article-cover{margin-top:0;border-radius:18px}
+.equipment-image-pending{min-height:clamp(250px,34vw,420px);display:grid;place-items:center;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#f1f4f7,#e8edf2);color:var(--muted);font-size:14px}
+.equipment-spec-note,.equipment-verification-note{padding:20px 24px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);line-height:1.8}
+.equipment-spec-note h2{margin:0 0 8px;color:var(--navy);font-size:20px}
+.equipment-spec-note p,.equipment-verification-note{margin-bottom:0}
+.equipment-verification-note{margin-top:16px;color:var(--muted)}
 .project-facts{display:grid;grid-template-columns:220px 1fr;gap:0 24px;margin:0 0 32px;padding:22px 24px;background:var(--paper);border:1px solid var(--line)}
 .project-facts dt,.project-facts dd{padding:11px 0;border-bottom:1px solid var(--line)}
 .project-facts dt{font-size:12px;font-weight:750;color:var(--muted)}
