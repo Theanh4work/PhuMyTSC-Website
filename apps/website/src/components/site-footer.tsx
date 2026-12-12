@@ -4,14 +4,18 @@ import { contentString } from "@/lib/types";
 
 export function SiteFooter({ company }: { company: SiteContent | null }) {
   const address = contentString(company, "headOffice");
+  const northernAddress = contentString(company, "hanoiOffice");
+  const workingHours = contentString(company, "workingHours") || "Thứ 2 – Thứ 6: 7:30–11:30, 13:45–17:30. Thứ 7: 7:30–11:30.";
   const phone = contentString(company, "phone");
   const email = contentString(company, "email");
   const mapQuery = encodeURIComponent(address || "Phú Mỹ TSC, Việt Nam");
   return <footer className="site-footer"><div className="container footer-grid">
     <div className="footer-company"><div className="footer-brand">{(company?.title || "PHU MY TSC").toLocaleUpperCase("vi")}</div>
-      {address && <p className="footer-contact-line">{address}</p>}
+      {address && <div className="footer-office"><strong>Trụ sở chính</strong><p className="footer-contact-line">{address}</p></div>}
+      {northernAddress && <div className="footer-office"><strong>Chi nhánh miền Bắc</strong><p className="footer-contact-line">{northernAddress}</p></div>}
       {phone && <a className="footer-contact-line" href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a>}
       {email && <a className="footer-contact-line" href={`mailto:${email}`}>{email}</a>}
+      <div className="footer-office footer-hours"><strong>Giờ làm việc</strong><p className="footer-contact-line">{workingHours}</p></div>
       {company?.summary && <p className="footer-company-summary">{company.summary}</p>}
     </div>
     <div><h2>KHÁM PHÁ</h2><Link href="/gioi-thieu">Giới thiệu</Link><Link href="/linh-vuc-hoat-dong">Lĩnh vực hoạt động</Link><Link href="/du-an">Dự án</Link><Link href="/nang-luc-thiet-bi">Năng lực thiết bị</Link></div>

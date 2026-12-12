@@ -347,6 +347,10 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .footer-grid a,.footer-grid p{font-size:14px;line-height:1.8;color:#d0d9e3}
 .footer-grid>div:not(.footer-company)>a{width:max-content;max-width:100%;margin:0 0 7px}
 .footer-contact-line{margin:0 0 8px!important}
+.footer-office{margin:0 0 12px}
+.footer-office strong{display:block;margin:0 0 2px;color:#fff;font-size:13px;line-height:1.6;letter-spacing:.02em}
+.footer-hours{margin-top:16px;padding-top:12px;border-top:1px solid #ffffff20}
+.footer-hours p{max-width:390px}
 .footer-company-summary{max-width:390px;margin:16px 0 0!important;color:#aebbc9!important}
 .footer-map{height:190px;margin-top:0;border-radius:10px}
 .copyright{font-size:13px;line-height:1.6;color:#aab6c3}
