@@ -343,7 +343,10 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 /* Footer hierarchy, contact placement and map column. */
 .footer-grid{grid-template-columns:minmax(290px,1.45fr) minmax(145px,.9fr) minmax(165px,1fr) minmax(230px,1.1fr);gap:34px}
 .company-brand-name{font-family:var(--font-lexend),sans-serif;font-weight:200;letter-spacing:.015em}
-.company-brand-name strong{color:#FFC93C;font-weight:700}
+.company-brand-prefix{display:block;color:#fff}
+.company-brand-highlight{display:block;color:#FFC93C;white-space:nowrap}
+.company-brand-highlight>span{margin-right:.45em;color:#fff;font-weight:200}
+.company-brand-highlight strong{color:#FFC93C;font-weight:700}
 .topbar-company{flex:0 1 auto;color:#fff;font-size:12px;line-height:1.5;text-align:right}
 .footer-brand{max-width:360px;margin-bottom:14px;color:#fff;font-size:clamp(17px,1.45vw,21px);line-height:1.4;letter-spacing:.015em}
 .footer-brand .company-brand-name{display:inline}

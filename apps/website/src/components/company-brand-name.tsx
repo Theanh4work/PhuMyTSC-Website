@@ -8,7 +8,10 @@ export function CompanyBrandName({ name = "Công ty CP Xây dựng DV-TM Phú M�
   const position = name.lastIndexOf(highlight);
   if (position < 0) return <span className={`company-brand-name ${className}`.trim()}>{name}</span>;
 
+  const prefix = name.slice(0, position).trimEnd();
+  const suffix = name.slice(position + highlight.length);
   return <span className={`company-brand-name ${className}`.trim()}>
-    {name.slice(0, position)}<strong>{highlight}</strong>{name.slice(position + highlight.length)}
+    <span className="company-brand-prefix">{prefix}</span>
+    <span className="company-brand-highlight"><span aria-hidden="true">|</span><strong>{highlight}</strong>{suffix}</span>
   </span>;
 }
