@@ -376,6 +376,9 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .company-brand-highlight{display:block;color:#FFC93C;white-space:nowrap}
 .company-brand-highlight>span{margin-right:.45em;color:#fff;font-weight:200}
 .company-brand-highlight strong{color:#FFC93C;font-weight:700}
+.hero h1 .company-brand-prefix{color:#fff}
+.hero h1 .company-brand-highlight{color:#FFC93C}
+.hero h1 .company-brand-highlight>span{color:#fff}
 .topbar-company{flex:0 1 auto;color:#fff;font-size:12px;line-height:1.5;text-align:right}
 .footer-brand{max-width:360px;margin-bottom:14px;color:#fff;font-size:clamp(17px,1.45vw,21px);line-height:1.4;letter-spacing:.015em}
 .footer-brand .company-brand-name{display:inline}
@@ -401,3 +404,30 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .site-header .main-nav>a.nav-item:not(.nav-contact):hover,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible{position:relative;background:#fff5eb!important;color:#a95612!important;box-shadow:none!important;outline:none}
 .site-header .main-nav>a.nav-item:not(.nav-contact):hover::after,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--orange)}
 @media(max-width:900px){.site-header .main-nav>a.nav-item:not(.nav-contact):hover::after,.site-header .main-nav>a.nav-item:not(.nav-contact):focus-visible::after{left:12px;right:auto;bottom:2px;width:28px}}
+
+/* Keep the brand compact and reveal office locations from one map control. */
+.topbar{position:relative;z-index:30}
+.topbar-inner{display:block}
+.topbar-main{display:flex;align-items:center;justify-content:space-between;gap:18px;min-width:0}
+.topbar-brand-actions{display:flex;align-items:center;justify-content:flex-end;gap:20px;min-width:0}
+.topbar-company{white-space:nowrap}
+.topbar-company .company-brand-prefix,.topbar-company .company-brand-highlight{display:inline!important;white-space:nowrap}
+.topbar-company .company-brand-prefix{color:#fff}
+.topbar-company .company-brand-highlight{color:#FFC93C}
+.topbar-company .company-brand-highlight>span{display:inline!important;color:#fff}
+.topbar-location{position:relative;flex:0 0 auto}
+.topbar-location-trigger{display:inline-flex;align-items:center;gap:6px;padding:3px 0;border:0;background:transparent;color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.topbar-location-trigger svg{width:16px;height:16px;color:#FFC93C}
+.topbar-location-caret{color:#cbd4df;font-size:14px;transition:transform .18s ease}
+.topbar-location.is-open .topbar-location-caret{transform:rotate(180deg)}
+.topbar-location-menu{display:none;position:absolute;top:100%;right:0;z-index:50;width:min(390px,calc(100vw - 30px));padding-top:8px}
+.topbar-location:hover .topbar-location-menu,.topbar-location:focus-within .topbar-location-menu,.topbar-location.is-open .topbar-location-menu{display:block}
+.topbar-location-menu a{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 38px 14px 15px;border:1px solid #e3e8ee;background:#fff;color:#101f32;text-decoration:none;box-shadow:0 12px 28px #0b17252b}
+.topbar-location-menu a+a{border-top:0}
+.topbar-location-menu a:hover,.topbar-location-menu a:focus-visible{background:#fff7ef;color:#a95612;outline:0}
+.topbar-location-menu a span{font-size:12px;font-weight:800}
+.topbar-location-menu a small{grid-column:1/-1;color:#647386;font-size:11px;line-height:1.5}
+.topbar-location-menu a b{position:absolute;top:13px;right:14px;color:#f28b32;font-size:14px}
+.service-card-copy h3 a{color:inherit;text-decoration:none}
+.service-card-copy h3 a:hover{color:var(--orange)}
+@media(max-width:680px){.topbar-main{align-items:flex-start;flex-direction:column;gap:5px}.topbar-brand-actions{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}.topbar-company{text-align:left}.topbar-location-menu{left:0;right:auto}.topbar-inner .topbar-company .company-brand-highlight{display:inline!important}}

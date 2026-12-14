@@ -7,8 +7,17 @@ import projectData from "@/data/company-projects.json";
 
 type Project = (typeof projectData.projects)[number];
 type Category = (typeof projectData.categories)[number];
+type CategoryTabValue = Category["id"] | "all";
 
 const PAGE_SIZES = [10, 20, 50] as const;
+const CATEGORY_TABS: { value: CategoryTabValue; label: string }[] = [
+  { value: "all", label: "Tất cả" },
+  { value: "geotechnical", label: "Địa kỹ thuật" },
+  { value: "topographic", label: "Địa hình" },
+  { value: "hydrographic", label: "Hải văn" },
+  { value: "testing", label: "Thí nghiệm & Kiểm định" },
+  { value: "construction", label: "Tư vấn" },
+];
 
 function yearSortValue(value: string | null) {
   if (!value) return Number.NEGATIVE_INFINITY;
@@ -20,8 +29,8 @@ function displayValue(value: string | null | undefined) {
   return value?.trim() || "—";
 }
 
-export function CompanyProjectDirectory() {
-  const [categoryId, setCategoryId] = useState<Category["id"]>(projectData.categories[0].id);
+export function CompanyProjectDirectory({ categoryId: initialCategoryId }: { categoryId?: Category["id"] }) {
+  const [categoryId, setCategoryId] = useState<CategoryTabValue>(initialCategoryId ?? "all");
   const [query, setQuery] = useState("");
   const [year, setYear] = useState("");
   const [grade, setGrade] = useState("");
@@ -29,9 +38,11 @@ export function CompanyProjectDirectory() {
   const [page, setPage] = useState(1);
   const [activeGradeHelp, setActiveGradeHelp] = useState<string | null>(null);
 
-  const category = projectData.categories.find((item) => item.id === categoryId) ?? projectData.categories[0];
+  const category = projectData.categories.find((item) => item.id === categoryId);
+  const activeCategoryTab = CATEGORY_TABS.find((item) => item.value === categoryId) ?? CATEGORY_TABS[0];
+  const categoryLabel = category?.label ?? "Tất cả lĩnh vực";
   const categoryProjects = useMemo(() => projectData.projects
-    .filter((item) => item.categoryIds.includes(categoryId))
+    .filter((item) => categoryId === "all" || item.categoryIds.includes(categoryId))
     .map((item, index) => ({ item, index }))
     .sort((a, b) => yearSortValue(b.item.year) - yearSortValue(a.item.year) || a.index - b.index)
     .map(({ item }) => item), [categoryId]);
@@ -55,9 +66,9 @@ export function CompanyProjectDirectory() {
   const resetPage = () => setPage(1);
 
   const changeCategory = (label: string) => {
-    const next = projectData.categories.find((item) => item.label === label);
+    const next = CATEGORY_TABS.find((item) => item.label === label);
     if (!next) return;
-    setCategoryId(next.id);
+    setCategoryId(next.value);
     setYear("");
     setGrade("");
     setPage(1);
@@ -71,14 +82,14 @@ export function CompanyProjectDirectory() {
           <div className="eyebrow">KINH NGHIỆM THỰC HIỆN</div>
           <h2 id="company-projects-title">Danh sách công trình theo lĩnh vực</h2>
         </div>
-        <p>{projectData.projects.length} hồ sơ công trình được nhóm theo lĩnh vực chuyên môn. Một mã công trình có thể thuộc nhiều lĩnh vực.</p>
+        <p>{category ? `${categoryProjects.length} công trình thuộc lĩnh vực ${category.label}.` : `${projectData.projects.length} hồ sơ công trình duy nhất trong 5 lĩnh vực. Một mã công trình có thể thuộc nhiều lĩnh vực.`}</p>
       </div>
 
       <div className="project-directory-controls">
         <FilterTabs
           label="Chọn danh mục công trình"
-          options={projectData.categories.map((item) => item.label)}
-          value={category.label}
+          options={CATEGORY_TABS.map((item) => item.label)}
+          value={activeCategoryTab.label}
           onChange={changeCategory}
         />
         <div className="project-directory-filters">
@@ -104,7 +115,7 @@ export function CompanyProjectDirectory() {
             </select>
           </label>
         </div>
-        <p className="filter-result-count" aria-live="polite">{filteredProjects.length} công trình trong danh mục “{category.label}”</p>
+        <p className="filter-result-count" aria-live="polite">{filteredProjects.length} công trình trong danh mục “{activeCategoryTab.label}”</p>
         {gradeText && <div className="project-grade-help" role="status">
           <p>{gradeText.tooltip}</p>
           <a href={gradeReference.url} target="_blank" rel="noreferrer">Nguồn: Bộ Xây dựng, Thông tư {gradeReference.document} ↗</a>
@@ -112,9 +123,9 @@ export function CompanyProjectDirectory() {
         </div>}
       </div>
 
-      <div className="project-directory-table-wrap" role="region" aria-label={`Bảng công trình: ${category.label}`} tabIndex={0}>
+      <div className="project-directory-table-wrap" role="region" aria-label={`Bảng công trình: ${categoryLabel}`} tabIndex={0}>
         <table className="project-directory-table">
-          <caption>{category.label} · {filteredProjects.length} công trình</caption>
+          <caption>{categoryLabel} · {filteredProjects.length} công trình</caption>
           <thead><tr>
             <th scope="col">STT</th>
             <th scope="col">Tên công trình</th>

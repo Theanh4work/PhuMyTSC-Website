@@ -16,14 +16,34 @@ function internalHref(href?: string) {
 
 export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteContent | null }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [locationOpen, setLocationOpen] = useState(false);
   const pathname = usePathname();
   const email = contentString(company, "email");
   const phone = contentString(company, "phone");
+  const headOffice = contentString(company, "headOffice");
+  const northernOffice = contentString(company, "hanoiOffice");
   const brandName = contentString(company, "brandName") || company?.title || "";
   const hasContactMenuItem = menu.some((item) => internalHref(item.content.href).replace(/\/$/, "") === "/lien-he");
   return (
     <>
-      {(email || phone) && <div className="topbar"><div className="container topbar-inner"><span>{email && <>✉ {email}</>}{email && phone && " · "}{phone && <>☎ {phone}</>}</span><CompanyBrandName name={brandName} className="topbar-company" /></div></div>}
+      {(email || phone || headOffice || northernOffice || brandName) && <div className="topbar"><div className="container topbar-inner">
+        <div className="topbar-main">
+          <span className="topbar-contact">{email && <>✉ {email}</>}{email && phone && " · "}{phone && <>☎ {phone}</>}</span>
+          <div className="topbar-brand-actions">
+            {brandName && <CompanyBrandName name={brandName} className="topbar-company" />}
+            {(headOffice || northernOffice) && <div className={`topbar-location${locationOpen ? " is-open" : ""}`} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setLocationOpen(false); }}>
+              <button className="topbar-location-trigger" type="button" aria-haspopup="true" aria-expanded={locationOpen} onClick={() => setLocationOpen((open) => !open)}>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M19 10.2c0 5.1-7 11.1-7 11.1s-7-6-7-11.1a7 7 0 1 1 14 0Z" stroke="currentColor" strokeWidth="1.8"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" strokeWidth="1.8"/></svg>
+                <span>Vị trí</span><span className="topbar-location-caret" aria-hidden="true">⌄</span>
+              </button>
+              <div className="topbar-location-menu" role="menu" aria-label="Chọn địa điểm công ty">
+                {headOffice && <a role="menuitem" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(headOffice)}`} target="_blank" rel="noopener noreferrer" onClick={() => setLocationOpen(false)}><span>Trụ sở chính</span><small>{headOffice}</small><b aria-hidden="true">↗</b></a>}
+                {northernOffice && <a role="menuitem" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(northernOffice)}`} target="_blank" rel="noopener noreferrer" onClick={() => setLocationOpen(false)}><span>VP miền Bắc</span><small>{northernOffice}</small><b aria-hidden="true">↗</b></a>}
+              </div>
+            </div>}
+          </div>
+        </div>
+      </div></div>}
       <header className="site-header"><div className="container header-inner">
         <Link className="brand" href="/" aria-label="Phú Mỹ TSC - Trang chủ"><Image className="brand-logo" src="/logo-phumy-tsc.png" alt="Phú Mỹ TSC Corp" width={255} height={190} priority unoptimized /></Link>
         <button className="mobile-menu-toggle" type="button" aria-label={menuOpen ? "Đóng điều hướng" : "Mở điều hướng"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>{menuOpen ? "×" : "☰"}</button>

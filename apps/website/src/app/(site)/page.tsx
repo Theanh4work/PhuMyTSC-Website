@@ -5,6 +5,7 @@ import { getCompany, getContent, getContentBySlug } from "@/lib/api";
 import { contentString } from "@/lib/types";
 import { HomeContentCarousel } from "@/components/home-content-carousel";
 import { CompanyBrandName } from "@/components/company-brand-name";
+import { mergeTestingServiceCards } from "@/lib/service-display";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -15,9 +16,10 @@ export default async function HomePage() {
     getCompany(), getContentBySlug("PAGE", "trang-chu"), getContent("SERVICE"), getContent("PROJECT"),
     getContent("EQUIPMENT"), getContent("CERTIFICATE"), getContent("NEWS"),
   ]);
+  const serviceCards = mergeTestingServiceCards(services);
   const brandName = contentString(company, "brandName");
   const heroTitle = contentString(home, "heroTitle") || brandName || company?.title || "Hồ sơ năng lực";
-  const usesCompanyBrand = !contentString(home, "heroTitle") && Boolean(brandName);
+  const usesCompanyBrand = heroTitle.toLocaleLowerCase("vi").includes("công ty") && heroTitle.toLocaleLowerCase("vi").includes("phú mỹ");
   const heroSummary = home?.summary || company?.summary || "Nội dung đang chờ doanh nghiệp xác minh và xuất bản.";
   const heroImage = contentString(home, "coverImageUrl") || contentString(company, "coverImageUrl");
   return <>
@@ -27,7 +29,7 @@ export default async function HomePage() {
         <div className="hero-actions"><Link className="button button-orange" href="/linh-vuc-hoat-dong">KHÁM PHÁ LĨNH VỰC ↗</Link><Link className="button button-outline" href="/lien-he">LIÊN HỆ</Link></div>
       </div>
     </section>
-    {services.length > 0 && <section className="section"><div className="container section-heading"><div><div className="eyebrow">LĨNH VỰC</div><h2>Dịch vụ chuyên môn</h2></div><Link className="text-link" href="/linh-vuc-hoat-dong">XEM TẤT CẢ ↗</Link></div><div className="container service-grid">{services.slice(0, 6).map((item) => <article className="service-card" key={item.id}><Link className="service-card-media" href={`/linh-vuc-hoat-dong/${item.slug}`}><CmsImage source={contentString(item,"coverImageUrl")} alt={contentString(item,"coverImageAlt")||item.title} sizes="(max-width:700px) 100vw, 33vw"/></Link><div className="service-card-copy"><span className="service-icon" aria-hidden="true">⌖</span><h3>{item.title}</h3><p>{item.summary}</p><Link className="text-link" href={`/linh-vuc-hoat-dong/${item.slug}`}>TÌM HIỂU ↗</Link></div></article>)}</div></section>}
+    {serviceCards.length > 0 && <section className="section"><div className="container section-heading"><div><div className="eyebrow">LĨNH VỰC</div><h2>Dịch vụ chuyên môn</h2></div><Link className="text-link" href="/linh-vuc-hoat-dong">XEM TẤT CẢ ↗</Link></div><div className="container service-grid">{serviceCards.slice(0, 6).map((item) => <article className="service-card" key={item.id}><Link className="service-card-media" href={`/linh-vuc-hoat-dong/${item.slug}`}><CmsImage source={contentString(item,"coverImageUrl")} alt={contentString(item,"coverImageAlt")||item.title} sizes="(max-width:700px) 100vw, 33vw"/></Link><div className="service-card-copy"><span className="service-icon" aria-hidden="true">⌖</span><h3><Link href={`/linh-vuc-hoat-dong/${item.slug}`}>{item.title}</Link></h3><p>{item.summary}</p><Link className="text-link" href={`/linh-vuc-hoat-dong/${item.slug}`}>TÌM HIỂU ↗</Link></div></article>)}</div></section>}
     {projects.length > 0 && <section className="section section-soft"><div className="container section-heading"><div><div className="eyebrow">KINH NGHIỆM DỰ ÁN</div><h2>Dự án tiêu biểu</h2></div><Link className="text-link" href="/du-an">TẤT CẢ DỰ ÁN ↗</Link></div><div className="container news-grid">{projects.slice(0, 6).map((item) => <article className="news-card" key={item.id}><Link className="news-image" href={`/du-an/${item.slug}`}><CmsImage source={contentString(item, "coverImageUrl")} alt={contentString(item, "coverImageAlt") || item.title} sizes="(max-width: 700px) 100vw, 33vw" /></Link><div className="news-copy"><div className="eyebrow">{item.summary || ""}</div><h2><Link href={`/du-an/${item.slug}`}>{item.title}</Link></h2><Link className="text-link" href={`/du-an/${item.slug}`}>XEM CHI TIẾT ↗</Link></div></article>)}</div></section>}
     {equipment.length > 0 && <section className="section home-carousel-section"><div className="container section-heading"><div><div className="eyebrow">NĂNG LỰC</div><h2>Thiết bị & phòng thí nghiệm</h2></div><Link className="text-link" href="/nang-luc-thiet-bi">XEM THIẾT BỊ ↗</Link></div><div className="container"><HomeContentCarousel items={equipment} type="equipment" /></div></section>}
     {certificates.length > 0 && <section className="section section-soft home-carousel-section"><div className="container section-heading"><div><div className="eyebrow">PHÁP LÝ & NĂNG LỰC</div><h2>Chứng chỉ</h2></div><Link className="text-link" href="/chung-chi-phap-ly">XEM HỒ SƠ ↗</Link></div><div className="container"><HomeContentCarousel items={certificates} type="certificate" /></div></section>}
