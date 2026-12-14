@@ -260,6 +260,35 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .service-card>.text-link{display:inline-flex;margin-top:10px}
 @media(max-width:680px){.filter-tab{min-height:40px;padding:8px 15px}.content-filters{gap:14px}}
 
+/* Company project archive: retain the site's type, palette and section rhythm. */
+.project-directory-controls{display:grid;gap:16px;margin-bottom:18px}
+.project-directory-controls .filter-tabs{display:flex;flex-wrap:wrap}
+.project-directory-filters{display:grid;grid-template-columns:minmax(260px,1fr) minmax(150px,.35fr) minmax(160px,.38fr) minmax(130px,.3fr);align-items:end;gap:14px}
+.project-directory-filters .content-search,.project-select-label{display:grid;gap:8px;color:#526174;font-size:12px;font-weight:700}
+.project-directory-filters input,.project-directory-filters select{width:100%;min-height:46px;padding:10px 13px;border:1px solid #dce3ea;border-radius:5px;background:#fff;color:#24364a;font:inherit;font-weight:450}
+.project-directory-filters input:focus-visible,.project-directory-filters select:focus-visible,.project-grade-trigger:focus-visible{outline:3px solid #f28b3266;outline-offset:2px;border-color:#f28b32}
+.project-directory-controls .filter-result-count{margin:0;color:#667487;font-size:12px}
+.project-directory-table-wrap{width:100%;overflow:auto;border:1px solid #dce3ea;border-radius:8px;background:#fff;overscroll-behavior-x:contain}
+.project-directory-table{width:100%;min-width:1040px;border-collapse:collapse;color:#344253;font-size:13px;line-height:1.6}
+.project-directory-table caption{padding:15px 17px;background:#fff;color:#101f32;text-align:left;font-size:14px;font-weight:800}
+.project-directory-table th{padding:13px 14px;background:#101f32;color:#fff;text-align:left;font-size:11px;letter-spacing:.025em;vertical-align:top}
+.project-directory-table td{padding:13px 14px;border-top:1px solid #e5eaf0;vertical-align:top}
+.project-directory-table tbody tr:nth-child(even){background:#f8fafb}
+.project-directory-table tbody tr:hover{background:#fff8f1}
+.project-directory-table th:first-child,.project-directory-table td:first-child{width:58px;text-align:center}
+.project-directory-table th:nth-child(5),.project-directory-table td:nth-child(5),.project-directory-table th:nth-child(6),.project-directory-table td:nth-child(6){white-space:nowrap}
+.project-name-cell{min-width:240px;color:#101f32;font-weight:700}
+.project-grade-trigger{display:inline-flex;align-items:center;gap:6px;padding:3px 0;border:0;background:transparent;color:#344253;font:inherit;font-weight:750;cursor:help}
+.project-grade-trigger span{color:#f28b32;font-size:12px}
+.project-empty{text-align:center!important;padding:30px!important;color:#667487}
+.project-grade-help{position:relative;display:grid;gap:7px;padding:13px 45px 13px 15px;border:1px solid #f2d2b5;border-left:3px solid #f28b32;border-radius:5px;background:#fff8f1;color:#344253;font-size:12px;line-height:1.6}
+.project-grade-help p{margin:0}
+.project-grade-help a{width:fit-content;color:#a95612;font-weight:750}
+.project-grade-help button{position:absolute;top:8px;right:10px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:#526174;font-size:20px;cursor:pointer}
+.project-directory>.container>.content-pagination{margin-top:18px}
+@media(max-width:900px){.project-directory-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.project-directory-filters{grid-template-columns:1fr}.project-directory-table{min-width:980px}.project-directory-table th,.project-directory-table td{padding:11px 12px}}
+
 /* Catalog cards keep one rounded frame; leave a clear gap below the image for the category chip. */
 .service-grid>.service-card{padding:0 0 22px;border-radius:14px;overflow:hidden}
 .service-grid>.service-card .catalog-card-image{height:230px;margin:0;border-radius:0}

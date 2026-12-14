@@ -1,0 +1,2444 @@
+{
+  "categories": [
+    {
+      "id": "geotechnical",
+      "label": "Khảo sát địa kỹ thuật",
+      "count": 141
+    },
+    {
+      "id": "topographic",
+      "label": "Khảo sát địa hình",
+      "count": 76
+    },
+    {
+      "id": "hydrographic",
+      "label": "Khảo sát thủy hải văn",
+      "count": 6
+    },
+    {
+      "id": "testing",
+      "label": "Thí nghiệm vật liệu & Kiểm định chất lượng",
+      "count": 26
+    },
+    {
+      "id": "construction",
+      "label": "Tư vấn xây dựng và xử lý nền móng",
+      "count": 7
+    }
+  ],
+  "gradeReference": {
+    "document": "34/2026/TT-BXD",
+    "issued": "2026-06-25",
+    "effective": "2026-07-01",
+    "url": "https://vanban.chinhphu.vn/?classid=1&docid=218637&pageid=27160",
+    "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/34-bxd.pdf",
+    "principle": "Cấp xây dựng được xác định theo mức độ quan trọng, quy mô công suất và/hoặc quy mô kết cấu, theo loại công trình.",
+    "grades": {
+      "special": {
+        "label": "Cấp đặc biệt",
+        "tooltip": "Cấp đặc biệt — cấp cao nhất. Ví dụ riêng theo tiêu chí số tầng cao của nhà: trên 50 tầng. Cấp thực tế còn phụ thuộc các tiêu chí áp dụng. Nguồn: Điều 2, Phụ lục II, Bảng 2, mục 2.1, Thông tư 34/2026/TT-BXD."
+      },
+      "I": {
+        "label": "Cấp I",
+        "tooltip": "Cấp I — cấp xếp sau cấp đặc biệt. Ví dụ riêng theo tiêu chí số tầng cao của nhà: 25–50 tầng. Cấp thực tế còn phụ thuộc các tiêu chí áp dụng. Nguồn: Điều 2, Phụ lục II, Bảng 2, mục 2.1, Thông tư 34/2026/TT-BXD."
+      },
+      "II": {
+        "label": "Cấp II",
+        "tooltip": "Cấp II — cấp xếp sau cấp I. Ví dụ riêng theo tiêu chí số tầng cao của nhà: 8–24 tầng. Cấp thực tế còn phụ thuộc các tiêu chí áp dụng. Nguồn: Điều 2, Phụ lục II, Bảng 2, mục 2.1, Thông tư 34/2026/TT-BXD."
+      },
+      "III": {
+        "label": "Cấp III",
+        "tooltip": "Cấp III — cấp xếp sau cấp II. Ví dụ riêng theo tiêu chí số tầng cao của nhà: 2–7 tầng. Cấp thực tế còn phụ thuộc các tiêu chí áp dụng. Nguồn: Điều 2, Phụ lục II, Bảng 2, mục 2.1, Thông tư 34/2026/TT-BXD."
+      },
+      "IV": {
+        "label": "Cấp IV",
+        "tooltip": "Cấp IV — cấp thấp nhất trong hệ thống 5 cấp. Ví dụ riêng theo tiêu chí số tầng cao của nhà: 1 tầng. Cấp thực tế còn phụ thuộc các tiêu chí áp dụng. Nguồn: Điều 2, Phụ lục II, Bảng 2, mục 2.1, Thông tư 34/2026/TT-BXD."
+      },
+      "unknown": {
+        "label": "—",
+        "tooltip": "Hồ sơ năng lực chưa ghi cấp công trình; không suy đoán."
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "KS-167",
+      "name": "Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
+      "investor": "Ban Quản lý dự án đường sắt",
+      "work": "Khảo sát địa chất",
+      "year": "2026",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-168",
+      "name": "Dự án thành phần 02: Xây dựng cầu Cần Giờ theo phương thức đối tác công tư (PPP)",
+      "investor": "Công ty Cổ phần Masterise Hạ tầng Cần Giờ",
+      "work": "Khảo sát địa chất",
+      "year": "2026",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-169",
+      "name": "Đầu tư xây dựng cầu Cát Lái theo phương thức đối tác công tư",
+      "investor": "Tổng công ty xây dựng số 1 - CTCP (CC1)",
+      "work": "Khảo sát địa chất",
+      "year": "2026",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-170",
+      "name": "Dự án thành phần 3, thuộc dự án đầu tư xây dựng đường bộ cao tốc Biên Hòa - Vũng Tàu giai đoạn 1",
+      "investor": "Ban Quản lý dự án Giao thông khu vực và Chuyên ngành Nông nghiệp tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2026",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-171",
+      "name": "Dự án nâng cấp đường 991 đoạn từ Quốc lộ 51 tới Vành đai 4 Thành phố Hồ Chí Minh",
+      "investor": "Ban Quản lý dự án Giao thông khu vực và Chuyên ngành Nông nghiệp tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2026",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-172",
+      "name": "Dự án thành phần 1 thuộc Dự án Đầu tư xây dựng đường bộ cao tốc Vinh - Thanh Thủy",
+      "investor": "Ban Quản lý dự án công trình giao thông Nghệ An",
+      "work": "Khảo sát địa chất",
+      "year": "2026",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-173",
+      "name": "Dự án thành phần 1: Xây dựng nút giao kết nối ĐT.991 và Vành đai 4 Hồ Chí Minh (không bao gồm các hạng mục thuộc dự án đường Vành đai 4 Hồ Chí Minh với ĐT.991) thuộc Dự án Đường cao tốc đô thị Hồ Tràm - Cảng hàng không quốc tế Long Thành theo pt đối tác công tư (PPP)",
+      "investor": "Công ty Cổ phần MASTERISE hạ tầng tốc Long Thành – Hồ Tràm",
+      "work": "Khảo sát địa chất",
+      "year": "2026",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "NM-2",
+      "name": "Khu đô thị Mipeco – Nha Trang (P. Vĩnh Nguyên, TP Nha Trang, tỉnh Khánh Hoà)",
+      "investor": "Công ty TNHH Thương mại Xây dựng Hoàng Tín Long",
+      "work": "Thi công khoan cọc khoan nhồi D800, D1000, D1200",
+      "year": "2026",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-155",
+      "name": "Khảo sát đo sâu, rà quét chướng ngại vật khu nước trước cảng Phú Mỹ Cái Mép giai đoạn 1",
+      "investor": "Công ty cổ phần thương mại dịch vụ Cảng Phú Mỹ Cái Mép",
+      "work": "Khảo sát lập bình đồ độ sâu, khu nước dưới biển",
+      "year": "2025",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KS-156",
+      "name": "Khảo sát đo sâu hồi âm, rà quét chướng ngại vật khu nước trước cảng thủy nội địa và kho bãi tổng hợp Bàn Thạch (Cảng Bàn Thạch)",
+      "investor": "Công ty TNHH Kho Vận cảng Bàn Thạch",
+      "work": "Khảo sát lập bình đồ độ sâu, khu nước dưới biển",
+      "year": "2025",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KS-161",
+      "name": "Lập quy hoạch chi tiết tỷ lệ 1/500 Khu dân cư – tái định cư Kim Long, huyện Châu Đức, tỉnh Bà Rịa – Vũng Tàu",
+      "investor": "Phòng Kinh tế và Hạ tầng huyện Châu Đức",
+      "work": "Tư vấn khảo sát địa hình, lập quy hoạch chi tiết tỷ lệ 1/500",
+      "year": "2025",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic",
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-162",
+      "name": "Tư vấn khảo sát lập bản đồ địa hình và lập Quy hoạch chung tỷ lệ 1/5000 Đô thị mới Phước Hải, huyện Long Đất đến năm 2050 (quy mô 2.892ha)",
+      "investor": "Sở Xây dựng tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Tư vấn khảo sát lập bản đồ địa hình và lập Quy hoạch chung tỷ lệ 1/5000",
+      "year": "2025",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "topographic",
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-163",
+      "name": "Quy hoạch chi tiết xây dựng tỷ lệ 1/500 Cơ sở chăm sóc người cao tuổi tại xã Phước Thuận, huyện Xuyên Mộc",
+      "investor": "Phòng Kinh tế, Hạ tầng và Đô thị huyện Xuyên Mộc",
+      "work": "Tư vấn lập nhiệm vụ khảo sát và khảo sát địa hình",
+      "year": "2025",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-164",
+      "name": "Quy hoạch chi tiết xây dựng tỷ lệ 1/500 Khu đất 26,55ha tại xã Phước Thuận, huyện Xuyên Mộc",
+      "investor": "Phòng Kinh tế, Hạ tầng và Đô thị huyện Xuyên Mộc",
+      "work": "Tư vấn lập nhiệm vụ khảo sát và khảo sát địa hình",
+      "year": "2025",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-165",
+      "name": "Quy hoạch chi tiết xây dựng tỷ lệ 1/500 Khu nhà ở xã hội tại xã Phước Thuận, huyện Xuyên Mộc",
+      "investor": "Phòng Kinh tế, Hạ tầng và Đô thị huyện Xuyên Mộc",
+      "work": "Tư vấn lập nhiệm vụ khảo sát và khảo sát địa hình",
+      "year": "2025",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-166",
+      "name": "Quy hoạch chi tiết xây dựng tỷ lệ 1/500 trung tâm dịch vụ thương mại, du lịch, thể thao, giải trí xuyên mộc tại xã Hòa Bình, huyện Xuyên Mộc",
+      "investor": "Phòng Kinh tế, Hạ tầng và Đô thị huyện Xuyên Mộc",
+      "work": "Tư vấn lập nhiệm vụ khảo sát và khảo sát địa hình",
+      "year": "2025",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-153",
+      "name": "Khảo sát địa hình vị trí tiếp nhận vật chất nạo vét trước bến Cảng Gò Dầu của Công ty CP Cảng Đồng Nai",
+      "investor": "Công ty CP Cảng Đồng Nai",
+      "work": "Khảo sát lập bình đồ độ sâu, khu nước dưới biển",
+      "year": "2024",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KS-154",
+      "name": "Khảo sát lập bình đồ độ sâu, khu nước trước cảng Tổng hợp Khu công nghiệp Ông Kèo",
+      "investor": "Công ty Cổ phần Đầu tư Long Thuận",
+      "work": "Khảo sát lập bình đồ độ sâu, khu nước dưới biển",
+      "year": "2024",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KS-157",
+      "name": "Đường nối vào cao tốc Biên Hòa - Vũng Tàu (từ QL.56 đến nút giao Vũng Vằn).",
+      "investor": "Ban QLDA chuyên ngành giao thông tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023-2024",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-158",
+      "name": "Đường nối vào cao tốc Biên Hòa - Vũng Tàu (từ nút giao Vũng Vằn đến đường ven biển ĐT994)",
+      "investor": "Ban QLDA chuyên ngành giao thông tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023-2024",
+      "grade": "special",
+      "sourceGrade": "Đặc biệt",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-160",
+      "name": "Lập quy hoạch phân khu xây dựng tỷ lệ 1/2.000 Khu công nghiệp Long Đức 3 tại xã Long Đức, xã Lộc An, huyện Long Thành, tỉnh Đồng Nai",
+      "investor": "Ban Quản lý các Khu công nghiệp Đồng Nai",
+      "work": "Khảo sát địa hình",
+      "year": "2024",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-141",
+      "name": "Khối nhà thấp tầng thuộc khu Bắc VT",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất",
+      "year": "2023",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-142",
+      "name": "Khối HH3 thuộc khu Bắc VT",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất",
+      "year": "2023",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-143",
+      "name": "Xây dựng Hải đội dân quân thường trực tỉnh ủy",
+      "investor": "Bộ Chỉ huy Quân sự tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất",
+      "year": "2023",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-144",
+      "name": "Xây dựng trụ sở làm việc TAND Bình Dương",
+      "investor": "TAND Tỉnh Bình Dương",
+      "work": "Khảo sát địa chất",
+      "year": "2023",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-145",
+      "name": "Xây dựng trụ sở làm việc TAND Cái Bè",
+      "investor": "TAND Tỉnh Tiền Giang",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-146",
+      "name": "Xây dựng trụ sở làm việc VKSND Cái Bè",
+      "investor": "TAND Tỉnh Tiền Giang",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-148",
+      "name": "Nâng cấp, cải tạo đường Láng Cát – Long Sơn (đường Hoàng Sa)",
+      "investor": "Ban QLDA chuyên ngành giao thông tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-149",
+      "name": "Nâng cấp, cải tạo tỉnh lộ 328",
+      "investor": "Ban QLDA chuyên ngành giao thông tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-152",
+      "name": "Khảo sát địa hình, lập bình đồ độ sâu khu nước trước Cầu cảng 2.000DWT (Cầu cảng A1), Cầu cảng số 3 (Cầu cảng A3 – 25.000DWT) – Cảng Gò Dầu A và Cầu cảng số 3 (Cầu cảng B3 – 30.000DWT) – Cảng Gò Dầu B",
+      "investor": "Công ty CP Cảng Đồng Nai",
+      "work": "Khảo sát lập bình đồ độ sâu, khu nước dưới biển",
+      "year": "2023",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KS-159",
+      "name": "Công trình nạo vét duy tu luồng hàng hải Sài Gòn – Vũng Tàu năm 2022",
+      "investor": "Tổng công ty Bảo đảm an toàn hàng hải miền Nam",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2023",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "NM-1",
+      "name": "Trạm xử lý nước thải Chung cư 584 (tại xã Tân Kiên, huyện Bình Chánh, TP. HCM)",
+      "investor": "Công ty Cổ phần Thưong mại Dịch vụ thi công nền móng Nam Bình Định",
+      "work": "Cung cấp và thi công ép cọc D350A, Mác 600, Pmax=1400 kN",
+      "year": "2023",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-120",
+      "name": "Khu tái định cư xã Tân Hưng",
+      "investor": "Ban QLDA ĐT XD 1",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2022",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-125",
+      "name": "Khu nghỉ dưỡng sinh thái hiểu về trái tim Côn Đảo",
+      "investor": "Công ty Khu nghỉ dưỡng sinh thái Côn Đảo",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-126",
+      "name": "Xây dựng trạm quản lý luồng Dung Quất",
+      "investor": "Công ty CP TVXD Cảng - Đường thủy",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-127",
+      "name": "Tổ hợp khu du lịch thung lũng đại dương NOVAWORLD PHAN THIẾT",
+      "investor": "Công ty CP TVXD Cảng – Đường thủy",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-128",
+      "name": "Nạo vét duy tu luồng hàng hải Vũng Tàu – Thị Vải (bao gồm luồng hàng hải Sông Dinh) năm 2021",
+      "investor": "Tổng công ty Bảo đảm an toàn hàng hải miền Nam",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-135",
+      "name": "Xây dựng trụ sở Công An TX Phú Mỹ",
+      "investor": "Công An Thị xã Phú Mỹ",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-136",
+      "name": "Đường Hồ Xuân Hương",
+      "investor": "Ban ĐTDA XD TX Phú Mỹ",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-137",
+      "name": "Đường N29",
+      "investor": "Ban ĐTDA XD TX Phú Mỹ",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2022",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-138",
+      "name": "Trụ sở 36 xã Công An",
+      "investor": "Công An tỉnh BRVT",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2022",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-139",
+      "name": "Nạo vét duy tu luồng hàng hải Soài Rạp năm 2021",
+      "investor": "Tổng công ty Bảo đảm an toàn hàng hải miền Nam",
+      "work": "Khảo sát địa chất, địa hình",
+      "year": "2022",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-140",
+      "name": "Nguyễn Trãi Plaza",
+      "investor": "Công ty BĐS Sài Gòn – Vũng Tàu",
+      "work": "Khảo sát địa chất",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-147",
+      "name": "Lan Anh 11",
+      "investor": "Công ty TNHH Lan Anh",
+      "work": "Khảo sát địa chất",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-150",
+      "name": "Đường tuần tra kết nối hệ thống cột mốc ranh giới đất rừng Vườn quốc gia Côn Đảo",
+      "investor": "BQL Vườn Quốc gia Côn Đảo",
+      "work": "Khảo sát địa chất",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-151",
+      "name": "Vũng Tàu Marina City",
+      "investor": "Công ty TNHH Âu Lạc Quảng Ninh",
+      "work": "Khảo sát địa chất, địa hình dưới biển",
+      "year": "2022",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical",
+        "topographic",
+        "hydrographic"
+      ]
+    },
+    {
+      "id": "KD-22",
+      "name": "Nhà máy Nhựa & hóa chất Phú Mỹ.",
+      "investor": "Công ty TNHH Hóa chất AGC Việt Nam",
+      "work": "Quan trắc chuyển vị lún và chuyển vị ngang",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-23",
+      "name": "Khối căn hộ Dic phoenix – Giai đoạn II (block A – block B)",
+      "investor": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (Dic Corp)",
+      "work": "Quan trắc lún công trình",
+      "year": "2021",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-24",
+      "name": "Văn phòng kết hợp chung cư – TDC (Ruby Tower)",
+      "investor": "Công ty CP DIC số 4",
+      "work": "Quan trắc chuyển dịch công trình",
+      "year": "2021",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-110",
+      "name": "Điều chỉnh quy hoạch chung tỉ lệ 1/5000 thị trấn Ngãi Giao, huyện Châu Đức, tỉnh Bà Rịa - Vũng Tàu đến năm 2035",
+      "investor": "Ủy ban nhân dân huyện Châu Đức",
+      "work": "Khảo sát địa hình tỷ lệ 1/5000, lập đồ án điều chỉnh quy hoạch chung tỉ lệ 1/5000 thị trấn Ngãi Giao, huyện châu đức, tỉnh Bà Rịa - Vũng Tàu đến năm 2035",
+      "year": "2021",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic",
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-112",
+      "name": "Kè chống sạt lở bờ sông khu vực phía Bắc dự án: Khu đô thị du lịch Long Tân GĐ 1 & GĐ 2",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2020-2021",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-115",
+      "name": "Các bể chứa nước dung tích trên 200m3/Bể thuộc lâm phần BQL Rừng phòng hộ - giai đoạn BCNCKT và thiết kế bản vẽ thi công – Tổng dự toán",
+      "investor": "Ban QLDA Chuyên ngành Dân dụng và Công nghiệp tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020-2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-116",
+      "name": "Xây dựng mới trụ sở làm việc Tòa án Nhân dân huyện Tánh Linh, tỉnh Bình Thuận",
+      "investor": "Tòa án Nhân dân tỉnh Bình Thuận",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-117",
+      "name": "Xây dựng mới trụ sở làm việc Tòa án Nhân dân huyện Long Thành, tỉnh Đồng Nai",
+      "investor": "Tòa án Nhân dân tỉnh Đồng Nai",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-118",
+      "name": "Xây dựng mới trụ sở làm việc Tòa án Nhân dân tỉnh An Giang",
+      "investor": "Tòa án Nhân dân tỉnh An Giang",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-119",
+      "name": "Xây dựng mới trụ sở làm việc Tòa án Nhân dân tỉnh Bình Dương",
+      "investor": "Tòa án Nhân dân tỉnh Bình Dương",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-129",
+      "name": "Nhà ở doanh trại Công An Huyện Xuyên Mộc",
+      "investor": "Công An tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-130",
+      "name": "Nhà ở doanh trại Công An Huyện Châu Đức",
+      "investor": "Công An tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-131",
+      "name": "Trung tâm thống nhất chỉ huy tỉnh BRVT",
+      "investor": "Công An tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-132",
+      "name": "Xây dựng trụ sở VKSND Huyện Đất Đỏ",
+      "investor": "VKSND tỉnh Bà Rịa - Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-133",
+      "name": "Xây dựng trụ sở VKSND Huyện Tánh Linh",
+      "investor": "VKSND tỉnh Bình Thuận",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2021",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-134",
+      "name": "Đường dây 110KV đấu nối LSP",
+      "investor": "Công ty CP Xây dựng khảo sát số 5",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2021",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-19",
+      "name": "Khu du lịch dịch vụ cộng đồng Biển Quê Hương",
+      "investor": "Công ty Khoa Học Và Công Nghệ Busadco – Chi Nhánh Công Ty TNHH Thoát Nước Và Phát Triển Đô Thị tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Thí nghiệm vật liệu, kiểm định chất lượng cấu kiện kè bê tông cốt sợi đúc sẵn",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-20",
+      "name": "Nạo vét Hồ Quang Trung I huyện Côn Đảo",
+      "investor": "Ban QLDA Chuyên Ngành Nông Nghiệp Và PTNT tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Tư vấn kiểm tra vật liệu, cấu kiện, thiết bị và kiểm định chất lượng",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-21",
+      "name": "Khối văn phòng, khách sạn DIC Phoenix – Giai đoạn 1 (Block C)",
+      "investor": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng (Dic Corp)",
+      "work": "Quan trắc lún công trình",
+      "year": "2020",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-100",
+      "name": "Trụ sở sinh hoạt các ấp – xã Hòa Hiệp",
+      "investor": "UBND xã Hòa Hiệp",
+      "work": "Khảo sát địa hình công trình",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-101",
+      "name": "Vũng Tàu Marina City",
+      "investor": "Công ty TNHH Âu Lạc Quảng Ninh",
+      "work": "Khảo sát địa hình",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-102",
+      "name": "Dự án Khu nhà ở Thương mại - Dịch vụ - Du lịch Phước Hải",
+      "investor": "Công ty Cổ phần Thủy Hải sản Đại Thành",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-103",
+      "name": "Kiên cố hóa kênh mương xã Long Phước, TP Bà Rịa",
+      "investor": "Ban QLDA Chuyên Nghành Nông Nghiệp Và Phát Triển Nông Thôn",
+      "work": "khoan khảo sát địa chất công trình tuyến mương N2-17",
+      "year": "2020",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-104",
+      "name": "Nhà ở Xã Hội",
+      "investor": "Ban QLDA H. Côn Đảo",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-105",
+      "name": "Xây dựng hàng rào bảo vệ rừng và đường tuần tra PCCC rừng phía Bắc quốc lộ 55 khu bảo tồn thiên nhiên Bình Châu – Phước Bửu giai đoạn 2019 – 2023",
+      "investor": "Ban quản lý Khu bảo tồn thiên nhiên Bình Châu – Phước Bửu",
+      "work": "Khảo sát địa chất, địa hình và thiết kế",
+      "year": "2019-2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic",
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-106",
+      "name": "Lan Anh 7,10",
+      "investor": "Công ty TNHH MTV Lan Anh",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-107",
+      "name": "Hồ Xuyên Mộc",
+      "investor": "Ban QLDA Chuyên Nghành Nông Nghiệp Và Phát Triển Nông Thôn",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-108",
+      "name": "Ổn định khu dân cư cấp bách",
+      "investor": "Ban QLDA Chuyên Nghành Nông Nghiệp Và Phát Triển Nông Thôn",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-109",
+      "name": "Hệ thống camera an ninh tỉnh BRVT",
+      "investor": "Công An tỉnh BRVT",
+      "work": "Khảo sát địa hình",
+      "year": "2020",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-113",
+      "name": "Chung cư tại lô đất A4, A5",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-114",
+      "name": "Khu phức hợp Cap Saint Jacques – Giai đoạn 2 & Khối C4 thuộc dự án: Khu phức hợp Cap Saint Jacques, thành phố Vũng Tàu",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2020",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-13",
+      "name": "Trường tiểu học Phường 12, tp Vũng Tàu",
+      "investor": "Công ty CP Đầu tư Xây dựng OSC",
+      "work": "Kiểm định chất lượng thi công",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-14",
+      "name": "Kiểm định các sản phẩm bê tông thành mỏng",
+      "investor": "Công Ty Khoa học & Công nghệ Busadco",
+      "work": "Kiểm định chất lượng thi công",
+      "year": "2019",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-16",
+      "name": "Kiểm định chất lượng cọc xi măng đất",
+      "investor": "Công ty Liên hợp xây dựng Vạn Cường",
+      "work": "Kiểm định chất lượng thi công",
+      "year": "2019",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-17",
+      "name": "Kiểm định – Thí nghiệm chất lượng công trình",
+      "investor": "Công ty CP Xây dựng Nhà Gia ĐỊNH",
+      "work": "Kiểm định chất lượng thi công",
+      "year": "2019",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-18",
+      "name": "Khu vực neo tàu tự nâng Liftboat H0706",
+      "investor": "Công ty CP Chế tạo Giàn khoan Dầu khí",
+      "work": "Kiểm tra sức chịu tải của nền đất (seabed) dưới tải trọng 4.950 tấn",
+      "year": "2019",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical",
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-64",
+      "name": "Chí Linh Center",
+      "investor": "Công ty CP DIC số 4",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-71",
+      "name": "Trụ sở Công an PCCC Tỉnh BRVT",
+      "investor": "Cảnh sát PCCC Tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-84",
+      "name": "Đường Bình Ba – Bình Trung huyện Châu Đức",
+      "investor": "Ban QLDA ĐTXD huyện Châu Đức",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-89",
+      "name": "The Long Hải",
+      "investor": "Công ty CP Thương mại Du lịch Tân Thành",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-91",
+      "name": "Sữa chữa đường tuần tra bảo vệ và phòng chống cháy thuộc khu bảo tồn thiên nhiên Bình Châu – Phước Bửu",
+      "investor": "BQL Khu bảo tồn thiên nhiên Bình Châu – Phước Bửu",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500",
+      "year": "2019",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-92",
+      "name": "Hồ chứa nước Lò Vôi huyện Côn Đảo",
+      "investor": "Ban Quản lý dự án chuyên ngành nông nghiệp và phát triển nông thôn",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-93",
+      "name": "Sữa chữa, nâng cấp hồ chứa nước Kim Long, xã Kim Long, huyện Châu Đức",
+      "investor": "Ban Quản lý dự án chuyên ngành nông nghiệp và phát triển nông thôn",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-94",
+      "name": "Bia tưởng niệm tại Ấp 1, xã Bàu Lâm",
+      "investor": "UBND xã Bàu Lâm",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-96",
+      "name": "Đầu tư hệ thống giao thông thông minh, giám sát tự động bằng camera trên địa bàn tỉnh Bà Rịa – Vũng Tàu",
+      "investor": "Công An tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500",
+      "year": "2019",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-97",
+      "name": "Nâng cấp TT Y tế huyện Long Điền cũ thành Bệnh viện Lao và bệnh Phổi",
+      "investor": "Ban QLDA Chuyên ngành Dân dụng và Công nghiệp tỉnh Bà Rịa – Vũng Tàu",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-98",
+      "name": "Trường quân sự tỉnh gắn với Trung tâm giáo dục quốc phòng và an ninh tỉnh Bà Rịa - Vũng Tàu",
+      "investor": "Bộ CHQS tỉnh BR-VT",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-99",
+      "name": "Cải tạo, nâng cấp 02 nhà làm việc Trạm Kiểm lâm Cỏ Ống và Bến Đầm",
+      "investor": "Ban quản lý Vườn quốc gia Côn Đảo",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2019",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-11",
+      "name": "Cải tạo Vỉa hè Đường Trần Hưng Đạo TP Vũng tàu",
+      "investor": "Công ty Cp Đầu tư Xây dựng Kim Sơn",
+      "work": "Kiểm định vật liệu",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-12",
+      "name": "Cụm công nghiệp khoáng sản Thắng Hải",
+      "investor": "Công ty TNHH Phúc Lộc",
+      "work": "Kiểm định vật liệu",
+      "year": "2018",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-63",
+      "name": "Khối căn hộ Dic Phioenix- Giai đoạn 2",
+      "investor": "Tổng Công ty CP Đầu tư Phát triển Xây dựng (Dic Corp)",
+      "work": "Quan trắc lún công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-69",
+      "name": "Đồn Biên phòng Bình Châu",
+      "investor": "Bộ Chỉ huy Bộ đội Biên Phòng tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-75",
+      "name": "Văn phòng chi nhánh Phú Mỹ",
+      "investor": "Công ty CP CNG Việt Nam",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-80",
+      "name": "Xây dựng Trụ sở VKSND huyện Châu Thành tỉnh Đồng Tháp",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Đồng Tháp",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-81",
+      "name": "Xây dựng Trụ sở VKSND TP Mỹ Tho",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Tiền Giang",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-82",
+      "name": "Xây dựng Trụ sở VKSND TP Bạc Liêu",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Bạc Liêu",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-83",
+      "name": "Đường Trần Hưng Đạo nối dài",
+      "investor": "Ban QLDA ĐTXD huyện Châu Đức",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-85",
+      "name": "Công trình Xử lý ô nhiễm tại mương thoát nước thuộc Khu phố 6, phường 5, thành phố Vũng Tàu.",
+      "investor": "Ban Quản lý dự án Đầu tư Xây dựng 2 thành phố Vũng Tàu.",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-87",
+      "name": "Điều chỉnh quy hoạch chi tiết tỷ lệ 1/500 Khu tái định cư Chí Linh, phường 10, thành phố Vũng Tàu.",
+      "investor": "Phòng Quản lý đô thị TP. Vũng Tàu",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-88",
+      "name": "Khu đô thị mới Bắc Vũng Tàu",
+      "investor": "Tổng công ty CP Đầu tư Phát triển Xây dựng",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-90",
+      "name": "Trường Đào Tạo Bồi Dưỡng Nghiệp Vụ Kiểm Sát",
+      "investor": "Phân hiệu trường đào tạo – Bồi dưỡng nghiệp vụ kiểm sát tại TP. Hồ Chí Minh",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-95",
+      "name": "Hệ thống kho bãi cụm dịch vụ hàng hải Hưng Thái",
+      "investor": "Công ty CP Dịch vụ Hàng hải – Dầu khí Hưng Thái",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2018",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-10",
+      "name": "Cụm Công nghiệp Khoáng sản Thắng hải",
+      "investor": "Công ty TNHH Phúc Lộc",
+      "work": "Kiểm định vật liệu",
+      "year": "2017",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-15",
+      "name": "Thi công xây lắp nhà làm việc & sửa chữa cải tạo nhà ăn, nhà bếp san nên",
+      "investor": "Công ty CP ACC – 243",
+      "work": "Kiểm định vật liệu",
+      "year": "2017",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-55",
+      "name": "Đường Cao tốc Bến Lức Long Thành",
+      "investor": "Công ty Liên Hợp Xây dựng Vạn Cường",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-56",
+      "name": "Xây dựng Trụ sở VKSND huyện Mỏ Cày Bắc tỉnh Bến Tre",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Bến Tre",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-57",
+      "name": "Nâng cấp đường vào bãi Đầm Trầu huyện Côn Đảo, tỉnh Bà Rịa- Vũng Tàu",
+      "investor": "Ban Quản lý Công trình Công cộng huyện Côn Đảo",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-58",
+      "name": "Nâng cấp đường vào bãi Đầm Trầu huyện Côn Đảo, tỉnh Bà Rịa- Vũng Tàu",
+      "investor": "Ban Quản lý Công trình Công cộng huyện Côn Đảo",
+      "work": "Khảo sát đo vẽ, lập bản đồ địa hình tỷ lệ 1/500",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-59",
+      "name": "Khách sạn Mermaid Seaside",
+      "investor": "Công ty Cổ phần Bãi Biển Nàng Tiên Cá",
+      "work": "Khảo sát địa chất",
+      "year": "2017",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-61",
+      "name": "Xây dựng Trụ sở VKSND thị xã Cai Lậy tỉnh Tiền Giang",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Tiền Giang",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-62",
+      "name": "Nhà ở xã hội",
+      "investor": "Tổng Công ty CP Đầu tư Phát triển Xây dựng (Dic Corp)",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-65",
+      "name": "Đầu tư mở rộng trụ sở VKSND Huyện Tân Thành & VKSND Huyện Xuyên Mộc",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-68",
+      "name": "Đồn Biên phòng Côn Đảo",
+      "investor": "Bộ Chỉ huy Bộ đội Biên Phòng tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-70",
+      "name": "Trung tâm tìm kiếm cứu nạn cứu hộ",
+      "investor": "Bộ Chỉ huy Bộ đội Biên Phòng tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-72",
+      "name": "Chung cư A2",
+      "investor": "Công ty CP DIC số 4",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-76",
+      "name": "Nâng cấp đường đê bao Sông Ray xã Phước Tân – Phước Thuận",
+      "investor": "UBND Xã Phước Tân",
+      "work": "Khảo sát địa hình – địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-77",
+      "name": "Trụ sở Trạm kiểm lâm Long Sơn",
+      "investor": "Ban Quản lý chuyên ngành Nông nghiệp và Phát triển Nông Thôn",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-78",
+      "name": "Trụ sở Trạm kiểm lâm Tân Hải",
+      "investor": "Ban Quản lý chuyên ngành Nông nghiệp và Phát triển Nông Thôn",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-79",
+      "name": "Xây dựng Doanh trại và Thao trường huấn luyện Quân sự tại Trung Đoàn Minh Đạm",
+      "investor": "Bộ Chỉ huy Quân sự tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-86",
+      "name": "Xây dựng trụ sở Công An xã Long Sơn",
+      "investor": "Công an thành phố Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2017",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-9",
+      "name": "Khu nhà ở Khang Linh",
+      "investor": "Công ty TNHH Khang Linh",
+      "work": "Kiểm định vật liệu",
+      "year": "2016",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-49",
+      "name": "Trường tiểu học Bình Minh",
+      "investor": "Ban Quản lý DA ĐT XD thành phố Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-50",
+      "name": "Nâng cấp và kè mở rộng bãi tập kết vật liệu phục vụ xây dựng tại quần đảo Trường Sa/Hải đoàn 129",
+      "investor": "Hải đoàn 129- Quần chủng Hải Quân",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2016",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-51",
+      "name": "Khu du lịch Mipha- Hồ Tràm",
+      "investor": "Công ty TNHH Biển Ngọc Hồ Tràm",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-52",
+      "name": "Bến cập tàu Hải đội 2/Bộ Chỉ huy Bộ đội Biên phòng tỉnh Bà Rịa-Vũng Tàu",
+      "investor": "Công ty Cổ phần Tư vấn Đầu tư Xây dựng và Thương mại Đất Việt",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-53",
+      "name": "Xí nghiệp Lộc An",
+      "investor": "Công ty CP tư vấn QLDA và XD Phú Thọ",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-54",
+      "name": "Khách sạn 4 sao PEARL ISLAND Côn Đảo",
+      "investor": "Công ty CP Vật tư Thiết bị Vũng Tàu (Mepasco)",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-66",
+      "name": "Đồn Biên phòng Bến Đá",
+      "investor": "Bộ Chỉ huy Bộ đội Biên Phòng tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-67",
+      "name": "Đồn Biên phòng Long Sơn",
+      "investor": "Bộ Chỉ huy Bộ đội Biên Phòng tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2016",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-73",
+      "name": "KDC Nam Sài Gòn xã Long Hậu, huyện Cần Giuộc, tỉnh Long An",
+      "investor": "Công Ty TNHH Tư Vấn Thiết Kế - Đầu Tư Xây Dựng Hưng Công",
+      "work": "Khảo sát địa hình công trình",
+      "year": "2016",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-74",
+      "name": "Cấp điện bằng nguồn điện mặt trời cho Huyện Côn Đảo, tỉnh Bà Rịa – Vũng Tàu giai đoạn 2016-2020",
+      "investor": "Công ty TNHH Kỹ thuật Ứng dụng Việt Nam (VATEC)",
+      "work": "Khảo sát địa hình – địa chất công trình",
+      "year": "2016",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KD-8",
+      "name": "Kiểm định hào kỹ thuật Busadco",
+      "investor": "Công ty Khoa học và Công nghệ Busadco",
+      "work": "Kiểm định sản phẩm",
+      "year": "2015",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-39",
+      "name": "Khu khách sạn cao cấp và resort tại 54-60 đường Hạ Long, TP. Vũng Tàu",
+      "investor": "Công ty CP Quốc Tế Song Khuê",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-40",
+      "name": "Xây dựng Trụ sở làm việc Viện Kiểm sát nhân dân Bảo Lộc",
+      "investor": "Viện Kiểm sát Nhân dân Tỉnh Lâm Đồng",
+      "work": "Khảo sát địa chất, địa hình công trình",
+      "year": "2015",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-41",
+      "name": "Xây dựng Trụ sở làm việc Viện Kiểm sát nhân dân huyện Đả Tẻh",
+      "investor": "Viện Kiểm sát Nhân dân Tỉnh Lâm Đồng",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-42",
+      "name": "Khu du lịch nghỉ mát Việt Nga (Côn Đảo)",
+      "investor": "Công ty TNHH Việt Nga",
+      "work": "Khảo sát địa hình tỷ lệ 1/1000",
+      "year": "2015",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-43",
+      "name": "Xây dựng Nhà điều hành điện lực Côn Đảo, Tỉnh Bà Rịa-Vũng Tàu",
+      "investor": "Công ty Điện lực Bà Rịa-Vũng Tàu",
+      "work": "Khảo sát địa chính địa hình tỷ lệ 1/500",
+      "year": "2015",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-44",
+      "name": "Khu du lịch San hô xanh Côn Đảo",
+      "investor": "Công ty TNHH Xây dựng- Thương mại Duy Thân",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-45",
+      "name": "Khu du lịch nghỉ mát Việt Nga",
+      "investor": "Công ty TNHH Việt Nga",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500",
+      "year": "2015",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-46",
+      "name": "Mở rộng Trụ sở VKSND tỉnh Bà Rịa - Vũng Tàu",
+      "investor": "Viện kiểm sát nhân dân tỉnh BR-VT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-47",
+      "name": "Xây dựng Nhà điều hành điện lực Côn Đảo, Tỉnh Bà Rịa-Vũng Tàu",
+      "investor": "Công ty Điện lực Bà Rịa-Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-48",
+      "name": "Cải tạo, nâng cấp báo hiệu hàng hải, xây dựng nhà trạm quản lý luồng hàng hải Côn Sơn và nhà ở cho CBNV tại Huyện Côn Đảo",
+      "investor": "Chi nhánh Tổng Công ty bảo đảm an toàn hàng hải Miền Nam – Công ty bảo đảm an toàn hàng hải Đông Nam Bộ",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2015",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-6",
+      "name": "Trụ sở làm việc Trung tâm Công nghệ thông tin và truyền thông",
+      "investor": "Sở thông tin và truyền thông tỉnh BR-VT",
+      "work": "Tư vấn kiểm tra chứng nhận đủ điều kiện đảm bảo an toàn chịu lực và kiểm tra sự phù hợp về chất lượng công trình",
+      "year": "2014",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-7",
+      "name": "Đường Liên cảng Cái mép Thị vải 8",
+      "investor": "Công ty Cp Tư vấn Đầu tư Xây dựng Giao thông BR-VT",
+      "work": "Thí nghiệm cắt cánh",
+      "year": "2014",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical",
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-27",
+      "name": "Trường mầm non Xuân Sơn, Huyện Châu Đức",
+      "investor": "Công ty CP Tư vấn Xây dựng Liên Hiệp",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-28",
+      "name": "Trung tâm Đào tạo An toàn Dầu Khí (120. Trần Phú. Phường 5. TP Vũng Tàu)",
+      "investor": "Công ty CP Xây dựng Công nghiệp & Dân dụng Dầu khí",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-29",
+      "name": "Xây dựng mở rộng, sữa chữa nâng cấp Đoàn an – Điều dưỡng 28 (106. Trần Phú. Phường 5. TP Vũng Tàu)",
+      "investor": "Cục Chính Trị Quân khu 7",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-30",
+      "name": "Mở rộng xưởng cơ khí composite và dịch vụ dầu khí",
+      "investor": "Công ty CP Thương mại Xây dựng Đông Á",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-31",
+      "name": "Nâng cấp tỉnh lộ 765 huyện Châu Đức",
+      "investor": "Công ty CP Tư vấn Hội Cầu đường cảng Tỉnh Bà Rịa-Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-32",
+      "name": "Đường liên Cảng cái mép – thị Vải, Đoạn 7",
+      "investor": "Trung tâm Kiểm định Chất lượng Công trình Giao Thông",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-33",
+      "name": "Đường vào du lịch hậu cần của dự án Khu neo đậu tránh trú bão cho tàu cá cửa sông Dinh",
+      "investor": "Công ty CP Tư vấn Hội Cầu đường cảng Tỉnh Bà Rịa-Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-34",
+      "name": "Công viên năng lượng mặt trời kết hợp khu nông nghiệp công nghiệp cao – giai đoạn 1 (huyện Côn Đảo)",
+      "investor": "Công ty CP Năng lượng Dầu khí Châu Á",
+      "work": "Khảo sát địa chính tỷ lệ 1/1000, địa hình tỷ lệ 1/500 công trình",
+      "year": "2014",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-35",
+      "name": "Xây dựng Trụ sở làm việc Trạm cung cấp nước Côn Đảo",
+      "investor": "Trạm cung cấp nước huyện Côn Đảo",
+      "work": "Khảo sát địa chính, địa hình tỷ lệ 1/500, địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-36",
+      "name": "Xây dựng nhà làm việc cho đài truyền thanh – truyền hình (huyện Côn Đảo)",
+      "investor": "Đài truyền thanh truyền hình huyện Côn Đảo",
+      "work": "Khảo sát địa chính, địa hình tỷ lệ 1/500, địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-37",
+      "name": "Siêu thị hoa quả, rau sạch và dịch vụ du lịch Hoa Hồng Vàng (huyện Côn Đảo)",
+      "investor": "Công ty CP Thương mại, Dịch vụ Hoa Hồng Vàng",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2014",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-4",
+      "name": "Nhà hàng YEEBO (Di Bửu)",
+      "investor": "Doanh nghiệp tư nhân Di Bửu",
+      "work": "Tư vấn kiểm tra chứng nhận đủ điều kiện đảm bảo an toàn chịu lực công trình",
+      "year": "2013",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-5",
+      "name": "Trung tâm thương mại Lam Sơn (Lam Sơn Square)",
+      "investor": "Công ty Cp Đầu tư Thịnh Vượng",
+      "work": "Tư vấn kiểm tra chứng nhận đủ điều kiện đảm bảo an toàn chịu lực và kiểm tra sự phù hợp về chất lượng công trình",
+      "year": "2013",
+      "grade": null,
+      "sourceGrade": null,
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-18",
+      "name": "Nhà Xưởng Cảng cá Lộc An, Xã Lộc An, Huyện Đất Đỏ, Tỉnh Bà Rịa Vũng Tàu",
+      "investor": "Cảng Cá Lộc An, xã Lộc An, Huyện Đất Đỏ, Tỉnh BRVT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-19",
+      "name": "Sửa chữa, mở rộng trụ sở Viện Kiểm Sát Nhân dân, Huyện Xuyên Mộc, Tỉnh BR-VT.",
+      "investor": "Viện Kiểm Sát Nhân dân tỉnh BR-VT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-20",
+      "name": "Cải tạo, sửa chữa, hoàn thiện cơ sở vật chất Trường Cao Đẳng Sư Phạm Tỉnh BR-VT",
+      "investor": "Trường Cao Đẳng Sư Phạm Tỉnh BR-VT",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-21",
+      "name": "Trụ sở Khu phố 1, khu phố 2, phường 12, TPVT, tỉnh BRVT",
+      "investor": "Ủy Ban Nhân Dân phường 12, TP Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-22",
+      "name": "Mở rộng nâng cấp đường Ngãi Giao – Mỹ Xuân, Châu Đức, tỉnh BR-VT",
+      "investor": "Trung Tâm Kiểm Định Chất Lượng Công trình Giao thông",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-23",
+      "name": "Bia tưởng niệm Trung Đoàn 4, Quân khu 7- Huyện Châu Đức",
+      "investor": "Công ty Cổ phần Thiết kế & Xây dựng Nhà Biển",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-24",
+      "name": "Nhà xưởng cơ khí Huy Minh",
+      "investor": "Công ty CP Xây dựng TM Đông Á",
+      "work": "Khảo sát địa hình công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-25",
+      "name": "Khu biệt thự cao cấp The Regal",
+      "investor": "Công ty Cổ phần Trùng Dương",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-26",
+      "name": "Hội trường – Nhà truyền thống Công ty trực thăng miền Nam",
+      "investor": "Công ty CP Thiết kế và Xây dựng Nhà Biển",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2013",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-3",
+      "name": "Trại heo giống tỉnh Bà Rịa - Vũng Tàu",
+      "investor": "Liên danh Công ty TNHH Tư vấn Đầu tư Xây dựng Hoàng Ngân và Công ty CP Xây dựng DV-TM Phú Mỹ",
+      "work": "Tư vấn kiểm tra chứng nhận đủ điều kiện đảm bảo an toàn chịu lực và kiểm tra sự phù hợp về chất lượng công trình",
+      "year": "2012",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-6",
+      "name": "Chung cư Quang Trung",
+      "investor": "Công ty TNHH Tây Sơn",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-7",
+      "name": "Đầu tư xây dựng trang trại chăn nuôi 3.600 heo nái sinh sản",
+      "investor": "Công ty CP Dịch vụ Thương Mại Thiên Phát",
+      "work": "Thiết kế, khảo sát địa hình, địa chất",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic",
+        "construction"
+      ]
+    },
+    {
+      "id": "KS-8",
+      "name": "Khu du lịch Trúc Phương",
+      "investor": "Công ty CP Kiến trúc Bộ Ba",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-9",
+      "name": "Khu vực neo tàu tự nâng Liftboat H0706",
+      "investor": "Công ty CP Chế tạo Giàn khoan Dầu khí",
+      "work": "Kiểm tra sức chịu tải của nền đất (seabed) dưới tải trọng 4.950 tấn",
+      "year": "2012",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical",
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-10",
+      "name": "Đầu tư xây dựng khu nhà ở tại Xã Long Phước",
+      "investor": "Công ty CP Dịch vụ Xây lắp Hạ tầng Bà Rịa Vũng Tàu",
+      "work": "Khảo sát lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-11",
+      "name": "Trung tâm diễn giải Tài nguyên môi trường của Vườn Quốc gia Côn Đảo",
+      "investor": "Công ty CP Thương mại Xây dựng Đông Á",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-12",
+      "name": "Đường vào khu Công nghiệp Dầu khí Long Sơn nối dài (đoạn từ khu lọc hóa dầu)",
+      "investor": "Công ty Cổ phần Tư vấn Đầu tư Công chính",
+      "work": "Khoan khảo sát địa chất",
+      "year": "2012",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-13",
+      "name": "Khu Biệt Thự Bảo Phát",
+      "investor": "Công ty TNHH du lịch Bảo Phát",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-14",
+      "name": "Đầu tư hoàn chỉnh Trường Cao đẳng nghề Tỉnh Bà Rịa Vũng Tàu",
+      "investor": "Trường Cao đẳng nghề Tỉnh Bà Rịa Vũng Tàu",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-15",
+      "name": "Khách sạn và căn hộ nghỉ dưỡng du lịch Valley mountain",
+      "investor": "Công ty TNHH Tư vấn Thiết kế Hưng Công",
+      "work": "Khảo sát đo vẽ lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa kỹ thuật",
+      "year": "2012",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-16",
+      "name": "Thái dương complex",
+      "investor": "Công ty TNHH Tư vấn Thiết kế Hưng Công",
+      "work": "Khảo sát đo vẽ lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa kỹ thuật",
+      "year": "2012",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-17",
+      "name": "Nhà xưởng và văn phòng",
+      "investor": "Công ty TNHH Liên Doanh PVD Tech-Oil States Inducstries",
+      "work": "Tư vấn khảo sát địa chất công trình",
+      "year": "2012",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KD-1",
+      "name": "Trường mầm non Xã Suối Rao, Huyện Châu Đức",
+      "investor": "Ban Quản Lý DA Đầu tư Xây dựng Huyện Châu Đức",
+      "work": "Tư vấn kiểm tra chứng nhận đủ điều kiện đảm bảo an toàn chịu lực và kiểm tra sự phù hợp về chất lượng công trình",
+      "year": "2011",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KD-2",
+      "name": "Trường mầm non Hoà Hội, Huyện Xuyên Mộc",
+      "investor": "Ban Quản Lý DA Đầu tư Xây dựng Huyện Châu Đức",
+      "work": "Tư vấn kiểm tra sự phù hợp về chất lượng công trình",
+      "year": "2011",
+      "grade": "IV",
+      "sourceGrade": "Cấp IV",
+      "categoryIds": [
+        "testing"
+      ]
+    },
+    {
+      "id": "KS-1",
+      "name": "Khu du lịch nghỉ dưỡng Vũ Kiều",
+      "investor": "Công ty cổ phần Kiến trúc Bộ Ba",
+      "work": "Khảo sát đo vẽ lập bản đồ địa chính tỷ lệ 1/1000, địa hình tỷ lệ 1/500 công trình",
+      "year": "2011",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-2",
+      "name": "Cải tạo, mở rộng VKS ND Huyện Châu Đức",
+      "investor": "Viện Kiểm Sát Nhân Dân Tỉnh BR-VT",
+      "work": "Khảo sát địa hình tỷ lệ 1/500, khảo sát địa chất",
+      "year": "2011",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-3",
+      "name": "Trụ sở làm việc công ty TNHH Một thành viên Hoa tiêu hàng hải k.v IX",
+      "investor": "Công ty TNHH Một thành viên Hoa tiêu Hàng Hải Khu vực IX",
+      "work": "Khảo sát đo vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo địa chất công trình",
+      "year": "2011",
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-4",
+      "name": "Khu du lịch nghỉ dưỡng và giải trí cao cấp rừng sinh thái xã Lộc An",
+      "investor": "Công ty CP Kiến trúc Bộ Ba",
+      "work": "Khảo sát đo vẽ lập bản đồ lập bản đồ địa chính 1/1000, địa hình tỷ lệ 1/500",
+      "year": "2011",
+      "grade": "II",
+      "sourceGrade": "Cấp II",
+      "categoryIds": [
+        "topographic"
+      ]
+    },
+    {
+      "id": "KS-5",
+      "name": "Cảng Khu Công nghiệp Đông Xuyên",
+      "investor": "Công ty CP Cảng Đông Xuyên",
+      "work": "Khảo sát địa chất công trình",
+      "year": "2011",
+      "grade": "I",
+      "sourceGrade": "Cấp I",
+      "categoryIds": [
+        "geotechnical"
+      ]
+    },
+    {
+      "id": "KS-60",
+      "name": "Xây dựng Trụ sở VKSND huyện Hồng Ngự tỉnh Đồng Tháp",
+      "investor": "Viện Kiểm sát Nhân dân tỉnh Đồng Tháp",
+      "work": "Khảo sát đo, vẽ, lập bản đồ địa hình tỷ lệ 1/500, khảo sát địa chất công trình",
+      "year": null,
+      "grade": "III",
+      "sourceGrade": "Cấp III",
+      "categoryIds": [
+        "geotechnical",
+        "topographic"
+      ]
+    }
+  ]
+}
