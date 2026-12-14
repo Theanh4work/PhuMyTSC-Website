@@ -1,5 +1,13 @@
 import type { Metadata } from "next";
+import { Lexend } from "next/font/google";
 import "./site.css";
+
+const lexend = Lexend({
+  variable: "--font-lexend",
+  weight: "variable",
+  subsets: ["latin", "vietnamese"],
+  display: "swap",
+});
 
 const siteTitle = "Phú Mỹ TSC | Khảo sát · Thí nghiệm · Tư vấn kỹ thuật";
 const siteDescription = "Khảo sát xây dựng, thí nghiệm chuyên ngành và tư vấn kỹ thuật công trình.";
@@ -32,5 +40,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="vi"><body>{children}</body></html>;
+  return <html lang="vi" className={lexend.variable}><body>{children}</body></html>;
 }

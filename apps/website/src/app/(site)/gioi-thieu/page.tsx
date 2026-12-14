@@ -5,6 +5,7 @@ import { contentString } from "@/lib/types";
 import { CmsImage } from "@/components/cms-image";
 import { CertificateExplorer } from "@/components/certificate-explorer";
 import { ContentBody } from "@/components/content-body";
+import { CompanyBrandName } from "@/components/company-brand-name";
 
 export const metadata: Metadata = { title: "Giới thiệu Phú Mỹ TSC" };
 
@@ -28,6 +29,7 @@ export default async function AboutPage() {
   ].filter((fact) => fact[1]) : [];
   const image = contentString(company, "coverImageUrl");
   const tradeName = contentString(company, "tradeName") || "PHU MY TSC CORP";
+  const brandName = contentString(company, "brandName");
   const aboutIntro = contentString(company, "aboutIntro") || contentString(company, "mission");
   const tradeNameIndex = aboutIntro.indexOf(tradeName);
   const aboutIntroBefore = tradeNameIndex >= 0 ? aboutIntro.slice(0, tradeNameIndex) : aboutIntro;
@@ -43,7 +45,7 @@ export default async function AboutPage() {
     <section className="about-hero">
       <div className="container about-hero-grid">
         <div className="about-intro-copy"><div className="eyebrow">HỒ SƠ DOANH NGHIỆP · PHÚ MỸ TSC</div>
-          <h1>{tradeName}</h1>
+          <h1>{brandName ? <CompanyBrandName name={brandName} /> : tradeName}</h1>
           <p className="about-lead">{aboutIntroBefore}{tradeNameIndex >= 0 && <strong>{tradeName}</strong>}{aboutIntroAfter}</p>
           <div className="about-actions"><Link className="button button-orange" href="/du-an">XEM DỰ ÁN ↗</Link><Link className="about-text-link" href="/chung-chi-phap-ly">HỒ SƠ NĂNG LỰC ↗</Link></div>
           <div className="about-establishment"><span className="about-establishment-mark" aria-hidden="true">PM</span><span><strong>Thành lập {contentString(company, "establishedOn") ? dateLabel(contentString(company, "establishedOn")) : ""}</strong><small>Theo hồ sơ doanh nghiệp</small></span></div>

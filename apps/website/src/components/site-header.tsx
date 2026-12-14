@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import type { MenuItem, SiteContent } from "@/lib/types";
 import { contentString } from "@/lib/types";
+import { CompanyBrandName } from "@/components/company-brand-name";
 
 function internalHref(href?: string) {
   if (!href || href === "#") return "/";
@@ -18,10 +19,11 @@ export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteC
   const pathname = usePathname();
   const email = contentString(company, "email");
   const phone = contentString(company, "phone");
+  const brandName = contentString(company, "brandName") || company?.title || "";
   const hasContactMenuItem = menu.some((item) => internalHref(item.content.href).replace(/\/$/, "") === "/lien-he");
   return (
     <>
-      {(email || phone) && <div className="topbar"><div className="container topbar-inner"><span>{email && <>✉ {email}</>}{email && phone && " · "}{phone && <>☎ {phone}</>}</span><span>{company?.title || ""}</span></div></div>}
+      {(email || phone) && <div className="topbar"><div className="container topbar-inner"><span>{email && <>✉ {email}</>}{email && phone && " · "}{phone && <>☎ {phone}</>}</span><CompanyBrandName name={brandName} className="topbar-company" /></div></div>}
       <header className="site-header"><div className="container header-inner">
         <Link className="brand" href="/" aria-label="Phú Mỹ TSC - Trang chủ"><Image className="brand-logo" src="/logo-phumy-tsc.png" alt="Phú Mỹ TSC Corp" width={255} height={190} priority unoptimized /></Link>
         <button className="mobile-menu-toggle" type="button" aria-label={menuOpen ? "Đóng điều hướng" : "Mở điều hướng"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>{menuOpen ? "×" : "☰"}</button>

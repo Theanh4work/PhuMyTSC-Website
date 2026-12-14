@@ -4,6 +4,7 @@ import { CmsImage } from "@/components/cms-image";
 import { getCompany, getContent, getContentBySlug } from "@/lib/api";
 import { contentString } from "@/lib/types";
 import { HomeContentCarousel } from "@/components/home-content-carousel";
+import { CompanyBrandName } from "@/components/company-brand-name";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -14,13 +15,15 @@ export default async function HomePage() {
     getCompany(), getContentBySlug("PAGE", "trang-chu"), getContent("SERVICE"), getContent("PROJECT"),
     getContent("EQUIPMENT"), getContent("CERTIFICATE"), getContent("NEWS"),
   ]);
-  const heroTitle = contentString(home, "heroTitle") || company?.title || "Hồ sơ năng lực";
+  const brandName = contentString(company, "brandName");
+  const heroTitle = contentString(home, "heroTitle") || brandName || company?.title || "Hồ sơ năng lực";
+  const usesCompanyBrand = !contentString(home, "heroTitle") && Boolean(brandName);
   const heroSummary = home?.summary || company?.summary || "Nội dung đang chờ doanh nghiệp xác minh và xuất bản.";
   const heroImage = contentString(home, "coverImageUrl") || contentString(company, "coverImageUrl");
   return <>
     <section className="hero">
       {heroImage && <div className="hero-image-wrap"><CmsImage source={heroImage} alt={contentString(home, "coverImageAlt") || heroTitle} priority sizes="100vw" /></div>}
-      <div className="container hero-content"><div className="eyebrow">PHU MY TSC · HỒ SƠ NĂNG LỰC</div><h1>{heroTitle}</h1><p>{heroSummary}</p>
+      <div className="container hero-content"><div className="eyebrow">PHU MY TSC · HỒ SƠ NĂNG LỰC</div><h1>{usesCompanyBrand ? <CompanyBrandName name={heroTitle} /> : heroTitle}</h1><p>{heroSummary}</p>
         <div className="hero-actions"><Link className="button button-orange" href="/linh-vuc-hoat-dong">KHÁM PHÁ LĨNH VỰC ↗</Link><Link className="button button-outline" href="/lien-he">LIÊN HỆ</Link></div>
       </div>
     </section>
