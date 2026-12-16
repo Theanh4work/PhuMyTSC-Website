@@ -9,7 +9,15 @@ import { contentString, type SiteContent } from "@/lib/types";
 const prioritySlugs = [
   "giay-chung-nhan-dang-ky-doanh-nghiep",
   "dang-ky-doanh-nghiep",
+  "nang-luc-hoat-dong-xay-dung",
   "cong-bo-nang-luc-hoat-dong-thi-nghiem-chuyen-nganh-xay-dung",
+  "giay-phep-do-dac-ban-do",
+  "chung-nhan-thi-nghiem-chuyen-nganh",
+  "quyet-dinh-iso-17025-ban-chi-dao",
+  "quyet-dinh-ap-dung-tcvn-iso-17025",
+  "quyet-dinh-thanh-lap-phong-thi-nghiem",
+  "quyet-dinh-bo-nhiem-truong-phong-thi-nghiem",
+  "giay-chung-nhan-dang-ky-hoat-dong-chi-nhanh-mien-bac",
 ];
 
 export function CertificateExplorer({ items }: { items: SiteContent[] }) {
