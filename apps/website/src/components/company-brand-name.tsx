@@ -15,6 +15,7 @@ export function CompanyBrandName({ name = "Công ty CP Xây dựng DV-TM Phú M�
   const suffix = name.slice(position + highlight.length);
   return <span className={`company-brand-name ${className}`.trim()}>
     <span className="company-brand-prefix">{prefix}</span>
-    <span className="company-brand-highlight"><span aria-hidden="true">|</span><strong>{highlight}</strong>{suffix}</span>
+    {" "}
+    <span className="company-brand-highlight"><strong>{highlight}</strong>{suffix}</span>
   </span>;
 }

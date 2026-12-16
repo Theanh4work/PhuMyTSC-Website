@@ -38,7 +38,7 @@ export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteC
               </button>
               <div className="topbar-location-menu" role="menu" aria-label="Chọn địa điểm công ty">
                 {headOffice && <a role="menuitem" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(headOffice)}`} target="_blank" rel="noopener noreferrer" onClick={() => setLocationOpen(false)}><span>Trụ sở chính</span><small>{headOffice}</small><b aria-hidden="true">↗</b></a>}
-                {northernOffice && <a role="menuitem" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(northernOffice)}`} target="_blank" rel="noopener noreferrer" onClick={() => setLocationOpen(false)}><span>VP miền Bắc</span><small>{northernOffice}</small><b aria-hidden="true">↗</b></a>}
+                {northernOffice && <a role="menuitem" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(northernOffice)}`} target="_blank" rel="noopener noreferrer" onClick={() => setLocationOpen(false)}><span>Chi nhánh miền Bắc</span><small>{northernOffice}</small><b aria-hidden="true">↗</b></a>}
               </div>
             </div>}
           </div>
@@ -52,7 +52,20 @@ export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteC
             const href = internalHref(item.content.href);
             const active = href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
             const isContact = href.replace(/\/$/, "") === "/lien-he";
-            return <Link className={`nav-item${active ? " active" : ""}${isContact ? " nav-contact" : ""}`} key={item.id} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}{isContact && <span className="nav-contact-arrow" aria-hidden="true">↗</span>}</Link>;
+            const isAbout = href.replace(/\/$/, "") === "/gioi-thieu";
+            const parentLink = <Link key={item.id} className={`nav-item${active ? " active" : ""}${isContact ? " nav-contact" : ""}`} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}{isContact && <span className="nav-contact-arrow" aria-hidden="true">↗</span>}</Link>;
+            if (isAbout) return <div className={`nav-menu-group${active ? " is-active" : ""}`} key={item.id}>
+              {parentLink}
+              <div className="nav-dropdown nav-about-dropdown" aria-label="Các trang giới thiệu">
+                <Link className="nav-subitem" href="/gioi-thieu/doi-ngu-nhan-su" aria-current={pathname === "/gioi-thieu/doi-ngu-nhan-su" ? "page" : undefined} onClick={() => setMenuOpen(false)}>
+                  <span>Đội ngũ nhân sự</span><small>Our People</small>
+                </Link>
+                <Link className="nav-subitem" href="/gioi-thieu/so-do-to-chuc" aria-current={pathname === "/gioi-thieu/so-do-to-chuc" ? "page" : undefined} onClick={() => setMenuOpen(false)}>
+                  <span>Sơ đồ tổ chức</span><small>Organization Chart</small>
+                </Link>
+              </div>
+            </div>;
+            return parentLink;
           })}
         </nav>
         {!hasContactMenuItem && <Link className="button button-orange header-cta" href="/lien-he" onClick={() => setMenuOpen(false)}>LIÊN HỆ <span aria-hidden="true">↗</span></Link>}

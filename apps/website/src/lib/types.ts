@@ -24,3 +24,10 @@ export function contentNumber(item: SiteContent | null | undefined, key: string)
   const value = item?.content?.[key];
   return typeof value === "number" && Number.isFinite(value) ? value : null;
 }
+
+export function isInternalPublicationNote(value: string | null | undefined): boolean {
+  const normalized = value?.toLocaleLowerCase("vi") ?? "";
+  return normalized.includes("cần công ty xác nhận trước khi công bố")
+    || normalized.includes("ghi chú nội bộ")
+    || normalized.includes("chưa được phê duyệt để công bố");
+}

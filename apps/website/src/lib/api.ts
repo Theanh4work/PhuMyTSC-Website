@@ -8,6 +8,20 @@ type ContentType = "COMPANY" | "PAGE" | "SERVICE" | "PROJECT" | "EQUIPMENT" | "C
 type PublicSnapshot = Record<ContentType, SiteContent[]>;
 const snapshot = snapshotJson as unknown as PublicSnapshot;
 
+function applyProjectVisualOverrides(item: SiteContent): SiteContent {
+  if (item.slug !== "cau-cat-lai-ppp") return item;
+  const fallbackProject = snapshot.PROJECT.find((candidate) => candidate.slug === item.slug);
+  if (!fallbackProject) return item;
+  return {
+    ...item,
+    content: {
+      ...item.content,
+      coverImageUrl: fallbackProject.content.coverImageUrl,
+      coverImageAlt: fallbackProject.content.coverImageAlt,
+    },
+  };
+}
+
 async function get<T>(path: string): Promise<{ available: boolean; data: T | null }> {
   if (staticBuild) return { available: false, data: null };
   try {
@@ -28,7 +42,8 @@ export async function getContent(type: ContentType) {
     EQUIPMENT: "/equipment", CERTIFICATE: "/certificates", PARTNER: "/partners", NEWS: "/news", JOB: "/jobs", MENU: "/site/menu",
   };
   const result = await get<SiteContent[]>(`/api/v1${routes[type]}`);
-  return result.available ? result.data ?? [] : snapshot[type] ?? [];
+  const items = result.available ? result.data ?? [] : snapshot[type] ?? [];
+  return type === "PROJECT" ? items.map(applyProjectVisualOverrides) : items;
 }
 
 export async function getStaticContentParams(type: ContentType, parameterName: "slug" | "id" = "slug") {
@@ -46,7 +61,10 @@ export async function getMenu() {
 
 export async function getCompany() {
   const items = await getContent("COMPANY");
-  return items[0] ?? null;
+  const company = items[0] ?? null;
+  const fallbackLetter = snapshot.COMPANY[0]?.content.welcomeLetterHtml;
+  if (!company || company.content.welcomeLetterHtml || typeof fallbackLetter !== "string") return company;
+  return { ...company, content: { ...company.content, welcomeLetterHtml: fallbackLetter } };
 }
 
 export async function getContentBySlug(type: "PAGE" | "SERVICE" | "PROJECT" | "EQUIPMENT" | "NEWS" | "JOB", slug: string) {
@@ -54,6 +72,6 @@ export async function getContentBySlug(type: "PAGE" | "SERVICE" | "PROJECT" | "E
     PAGE: "/site/pages", SERVICE: "/services", PROJECT: "/projects", EQUIPMENT: "/equipment", NEWS: "/news", JOB: "/jobs",
   };
   const result = await get<SiteContent>(`/api/v1${route[type]}/${encodeURIComponent(slug)}`);
-  if (result.available) return result.data;
-  return (snapshot[type] ?? []).find((item) => item.slug === slug) ?? null;
+  const item = result.available ? result.data : (snapshot[type] ?? []).find((candidate) => candidate.slug === slug) ?? null;
+  return item && type === "PROJECT" ? applyProjectVisualOverrides(item) : item;
 }

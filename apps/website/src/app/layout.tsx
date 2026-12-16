@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Lexend } from "next/font/google";
+import { IBM_Plex_Sans } from "next/font/google";
 import "./site.css";
 
-const lexend = Lexend({
-  variable: "--font-lexend",
-  weight: "variable",
+const ibmPlexSans = IBM_Plex_Sans({
+  variable: "--font-ibm-plex-sans",
+  weight: ["400", "500", "600"],
   subsets: ["latin", "vietnamese"],
   display: "swap",
 });
@@ -40,5 +40,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="vi" className={lexend.variable}><body>{children}</body></html>;
+  return <html lang="vi" className={ibmPlexSans.variable}><body>{children}</body></html>;
 }

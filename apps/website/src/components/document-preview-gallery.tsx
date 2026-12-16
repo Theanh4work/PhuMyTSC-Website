@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { createPortal } from "react-dom";
 import { useEffect, useRef, useState } from "react";
 import { resolveCmsImage } from "@/components/cms-image";
 
@@ -70,7 +71,7 @@ export function DocumentPreviewGallery({ title, images, mode = "grid", documentU
       </figure>)}
     </div>}
 
-    {activeImage && activeIndex !== null && <div className="document-preview-backdrop" onClick={(event) => { if (event.target === event.currentTarget) close(); }}>
+    {activeImage && activeIndex !== null && typeof document !== "undefined" && createPortal(<div className="document-preview-backdrop" onClick={(event) => { if (event.target === event.currentTarget) close(); }}>
       <section className="document-preview-modal" role="dialog" aria-modal="true" aria-label={`Xem ${title}`}>
         <header className="document-preview-header">
           <div><h2>{title}</h2><p>{activeImage.caption || `Trang ${activeIndex + 1} / ${images.length}`}</p></div>
@@ -93,6 +94,6 @@ export function DocumentPreviewGallery({ title, images, mode = "grid", documentU
           </div>}
         </footer>
       </section>
-    </div>}
+    </div>, document.body)}
   </>;
 }
