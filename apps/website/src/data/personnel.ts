@@ -36,14 +36,14 @@ export const personnel: Personnel[] = [
   },
   {
     id: "pham-viet-chung", slug: "pham-viet-chung", fullName: "Phạm Việt Chung",
-    positionVi: "Trưởng Văn phòng đại diện", positionEn: "Head of Representative Office", groupId: "hanoi-office", departmentId: null,
+    positionVi: "Trưởng Chi nhánh Hà Nội", positionEn: "Head of Hanoi Branch", groupId: "hanoi-office", departmentId: null,
     qualification: "Địa chất công trình & Địa kỹ thuật",
     education: ["Trường Đại học Mỏ - Địa chất."], certificates: [],
     imageUrl: null, imageAlt: "", biography: null, displayOrder: 3, isPublished: true,
   },
   {
     id: "dau-thanh-tu", slug: "dau-thanh-tu", fullName: "Đậu Thanh Tú",
-    positionVi: "Phó Văn phòng đại diện", positionEn: "Deputy Head of Representative Office", groupId: "hanoi-office", departmentId: null,
+    positionVi: "Phó Trưởng Chi nhánh Hà Nội", positionEn: "Deputy Head of Hanoi Branch", groupId: "hanoi-office", departmentId: null,
     qualification: "Địa chất công trình & Địa kỹ thuật",
     education: ["Trường Đại học Mỏ - Địa chất."], certificates: [],
     imageUrl: null, imageAlt: "", biography: null, displayOrder: 4, isPublished: true,
@@ -97,6 +97,6 @@ export const personnel: Personnel[] = [
 
 export const personnelGroups: { id: PersonnelGroup; title: string; englishTitle: string; description: string }[] = [
   { id: "executive", title: "Ban Giám đốc", englishTitle: "Executive Leadership", description: "Đội ngũ điều hành công ty." },
-  { id: "hanoi-office", title: "Chi nhánh công ty", englishTitle: "Company Branch", description: "Nhân sự phụ trách chi nhánh và hoạt động chuyên môn tại Hà Nội." },
+  { id: "hanoi-office", title: "Chi nhánh Hà Nội", englishTitle: "Hanoi Branch", description: "Nhân sự phụ trách chi nhánh và hoạt động chuyên môn tại Hà Nội." },
   { id: "department-management", title: "Đội ngũ quản lý chuyên môn", englishTitle: "Technical & Department Management", description: "Nhân sự quản lý các phòng chuyên môn và hoạt động hiện trường." },
 ];

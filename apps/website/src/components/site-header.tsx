@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { MenuItem, SiteContent } from "@/lib/types";
 import { contentString } from "@/lib/types";
 import { CompanyBrandName } from "@/components/company-brand-name";
@@ -16,8 +16,10 @@ function internalHref(href?: string) {
 
 export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteContent | null }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [aboutMenuOpen, setAboutMenuOpen] = useState(false);
   const [locationOpen, setLocationOpen] = useState(false);
   const pathname = usePathname();
+  useEffect(() => { setAboutMenuOpen(false); }, [pathname]);
   const email = contentString(company, "email");
   const phone = contentString(company, "phone");
   const headOffice = contentString(company, "headOffice");
@@ -53,14 +55,21 @@ export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteC
             const active = href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
             const isContact = href.replace(/\/$/, "") === "/lien-he";
             const isAbout = href.replace(/\/$/, "") === "/gioi-thieu";
-            const parentLink = <Link key={item.id} className={`nav-item${active ? " active" : ""}${isContact ? " nav-contact" : ""}`} href={href} aria-current={active ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.title}{isContact && <span className="nav-contact-arrow" aria-hidden="true">↗</span>}</Link>;
-            if (isAbout) return <div className={`nav-menu-group${active ? " is-active" : ""}`} key={item.id}>
+            const parentLink = <Link key={item.id} className={`nav-item${active ? " active" : ""}${isContact ? " nav-contact" : ""}`} href={href} aria-current={active ? "page" : undefined} onClick={() => { setMenuOpen(false); setAboutMenuOpen(false); }}>{item.title}{isContact && <span className="nav-contact-arrow" aria-hidden="true">↗</span>}</Link>;
+            if (isAbout) return <div
+              className={`nav-menu-group${active ? " is-active" : ""}${aboutMenuOpen ? " is-open" : ""}`}
+              key={item.id}
+              onMouseEnter={() => setAboutMenuOpen(true)}
+              onMouseLeave={() => setAboutMenuOpen(false)}
+              onFocusCapture={() => setAboutMenuOpen(true)}
+              onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setAboutMenuOpen(false); }}
+            >
               {parentLink}
               <div className="nav-dropdown nav-about-dropdown" aria-label="Các trang giới thiệu">
-                <Link className="nav-subitem" href="/gioi-thieu/doi-ngu-nhan-su" aria-current={pathname === "/gioi-thieu/doi-ngu-nhan-su" ? "page" : undefined} onClick={() => setMenuOpen(false)}>
+                <Link className="nav-subitem" href="/gioi-thieu/doi-ngu-nhan-su" aria-current={pathname === "/gioi-thieu/doi-ngu-nhan-su" ? "page" : undefined} onClick={(event) => { setMenuOpen(false); setAboutMenuOpen(false); event.currentTarget.blur(); }}>
                   <span>Đội ngũ nhân sự</span><small>Our People</small>
                 </Link>
-                <Link className="nav-subitem" href="/gioi-thieu/so-do-to-chuc" aria-current={pathname === "/gioi-thieu/so-do-to-chuc" ? "page" : undefined} onClick={() => setMenuOpen(false)}>
+                <Link className="nav-subitem" href="/gioi-thieu/so-do-to-chuc" aria-current={pathname === "/gioi-thieu/so-do-to-chuc" ? "page" : undefined} onClick={(event) => { setMenuOpen(false); setAboutMenuOpen(false); event.currentTarget.blur(); }}>
                   <span>Sơ đồ tổ chức</span><small>Organization Chart</small>
                 </Link>
               </div>

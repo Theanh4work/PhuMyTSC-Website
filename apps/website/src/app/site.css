@@ -651,6 +651,7 @@ html:has(.team-page){scroll-behavior:smooth}
 .personnel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .personnel-grid-executive{grid-template-columns:repeat(2,minmax(0,400px));justify-content:center;max-width:900px;margin-inline:auto;gap:32px}
 .personnel-grid-hanoi-office{grid-template-columns:repeat(4,minmax(0,1fr))}
+.personnel-grid-department-management{grid-template-columns:repeat(5,minmax(0,1fr))}
 .personnel-card{min-width:0;overflow:hidden;border:1px solid #e2e8ef;border-radius:8px;background:#fff;transition:border-color .25s,transform .25s,box-shadow .25s}
 .personnel-card:hover{transform:translateY(-3px);border-color:#b7c5d1;box-shadow:0 8px 22px #1423340b}
 .personnel-card-photo{overflow:hidden;aspect-ratio:4/5;background:var(--paper)}
@@ -785,7 +786,7 @@ html:has(.team-page){scroll-behavior:smooth}
 .nav-menu-group>.nav-item:hover,.nav-menu-group>.nav-item:focus-visible{background:#fff5eb!important;color:var(--orange-ink)!important}
 .nav-menu-group>.nav-item:hover::after,.nav-menu-group>.nav-item:focus-visible::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--orange)}
 .nav-about-dropdown{top:calc(100% - 1px);left:-10px;min-width:225px;padding:7px;visibility:hidden;opacity:0;transform:translateY(5px);transition:opacity .18s,transform .18s,visibility .18s}
-.nav-menu-group:hover .nav-about-dropdown,.nav-menu-group:focus-within .nav-about-dropdown{display:block;visibility:visible;opacity:1;transform:translateY(0)}
+.nav-menu-group.is-open .nav-about-dropdown{display:block;visibility:visible;opacity:1;transform:translateY(0)}
 .nav-about-dropdown .nav-subitem{display:grid;gap:1px;padding:11px 12px;border-radius:3px;color:var(--navy);font-size:14px;font-weight:500}
 .nav-about-dropdown .nav-subitem small{color:var(--muted);font-size:12px;font-weight:400}
 .nav-about-dropdown .nav-subitem:hover,.nav-about-dropdown .nav-subitem:focus-visible,.nav-about-dropdown .nav-subitem[aria-current="page"]{background:#f3f6f8;color:var(--orange-ink);outline:none}

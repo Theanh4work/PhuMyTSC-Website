@@ -22,7 +22,7 @@ export default async function AboutPage() {
     ["Mã số doanh nghiệp", contentString(company, "businessId")],
     ["Ngày thành lập", contentString(company, "establishedOn") ? dateLabel(contentString(company, "establishedOn")) : ""],
     ["Trụ sở", contentString(company, "headOffice")],
-    ["Văn phòng đại diện", contentString(company, "hanoiOffice")],
+    ["Chi nhánh Hà Nội", contentString(company, "hanoiOffice")],
     ["Điện thoại", contentString(company, "phone")],
     ["Email", contentString(company, "email")],
     ["Website", contentString(company, "website")],
