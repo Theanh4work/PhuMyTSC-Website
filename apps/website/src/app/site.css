@@ -393,7 +393,9 @@ h1,h2,h3,h4,p,figure{margin-top:0}
 .footer-hours p{max-width:390px}
 .footer-company-summary{max-width:390px;margin:16px 0 0!important;color:#aebbc9!important}
 .footer-map{height:190px;margin-top:0;border-radius:10px}
-.copyright{font-size:13px;line-height:1.6;color:#aab6c3}
+.copyright{display:flex;align-items:baseline;gap:.35em;white-space:nowrap;font-size:clamp(10px,1.7vw,13px);line-height:1.6;color:#aab6c3}
+.copyright .copyright-brand-name{white-space:nowrap}
+.copyright .company-brand-prefix,.copyright .company-brand-highlight{display:inline!important}
 @media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}}
 @media(max-width:580px){.footer-grid{grid-template-columns:1fr;gap:26px}.footer-brand{font-size:19px}.footer-grid h2{margin-bottom:12px}.footer-map{height:210px}}
 .footer-grid a{border-bottom:1px solid transparent;text-decoration:none;transition:color .18s ease,border-color .18s ease,transform .18s ease}

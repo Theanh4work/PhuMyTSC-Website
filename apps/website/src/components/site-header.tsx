@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { MenuItem, SiteContent } from "@/lib/types";
 import { contentString } from "@/lib/types";
 import { CompanyBrandName } from "@/components/company-brand-name";
@@ -15,11 +15,12 @@ function internalHref(href?: string) {
 }
 
 export function SiteHeader({ menu, company }: { menu: MenuItem[]; company: SiteContent | null }) {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [aboutMenuOpen, setAboutMenuOpen] = useState(false);
-  const [locationOpen, setLocationOpen] = useState(false);
   const pathname = usePathname();
-  useEffect(() => { setAboutMenuOpen(false); }, [pathname]);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [aboutMenuState, setAboutMenuState] = useState({ pathname, open: false });
+  const [locationOpen, setLocationOpen] = useState(false);
+  const aboutMenuOpen = aboutMenuState.pathname === pathname && aboutMenuState.open;
+  const setAboutMenuOpen = (open: boolean) => setAboutMenuState({ pathname, open });
   const email = contentString(company, "email");
   const phone = contentString(company, "phone");
   const headOffice = contentString(company, "headOffice");

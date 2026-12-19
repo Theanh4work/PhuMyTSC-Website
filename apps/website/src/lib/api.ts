@@ -63,8 +63,18 @@ export async function getCompany() {
   const items = await getContent("COMPANY");
   const company = items[0] ?? null;
   const fallbackLetter = snapshot.COMPANY[0]?.content.welcomeLetterHtml;
-  if (!company || company.content.welcomeLetterHtml || typeof fallbackLetter !== "string") return company;
-  return { ...company, content: { ...company.content, welcomeLetterHtml: fallbackLetter } };
+  if (!company) return null;
+  return {
+    ...company,
+    content: {
+      ...company.content,
+      website: "phumytsc.vn",
+      email: "info@phumytsc.vn",
+      ...(!company.content.welcomeLetterHtml && typeof fallbackLetter === "string"
+        ? { welcomeLetterHtml: fallbackLetter }
+        : {}),
+    },
+  };
 }
 
 export async function getContentBySlug(type: "PAGE" | "SERVICE" | "PROJECT" | "EQUIPMENT" | "NEWS" | "JOB", slug: string) {
